@@ -1,0 +1,663 @@
+[
+  {
+    "id": "581776",
+    "mode": "prompt",
+    "status": "ok",
+    "attempts": [
+      {
+        "seconds": 1.2962,
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "tokens": 531,
+        "input": 420,
+        "output": 111,
+        "raw": "{\"main_fact\":\"Sony отменила разработку мультиплеерного шутера Fairgames от Haven Studios, анонсированного в 2023 году.\",\"fact_kind\":\"event\",\"attribution\":\"Джейсон Шрайер\",\"evidence\":\"Джейсон Шрайер сообщает об отмене мультиплеерного шутера Fairgames от Haven Studios.\",\"must_keep\":[\"Fairgames\",\"Haven Studios\",\"Sony\"],\"has_number\":true}",
+        "json": true,
+        "valid": false,
+        "error": "1 validation error for Fact\n  Value error, has_number должен отражать наличие цифр в evidence [type=value_error, input_value={'main_fact': 'Sony от...y'], 'has_number': True}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error"
+      },
+      {
+        "seconds": 0.9073,
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "tokens": 734,
+        "input": 623,
+        "output": 111,
+        "raw": "{\"main_fact\":\"Sony отменила разработку мультиплеерного шутера Fairgames от Haven Studios, анонсированного в 2023 году.\",\"fact_kind\":\"event\",\"attribution\":\"Джейсон Шрайер\",\"evidence\":\"Джейсон Шрайер сообщает об отмене мультиплеерного шутера Fairgames от Haven Studios.\",\"must_keep\":[\"Fairgames\",\"Haven Studios\",\"Sony\"],\"has_number\":false}",
+        "json": true,
+        "valid": true
+      }
+    ],
+    "analysis": {
+      "main_fact": "Sony отменила разработку мультиплеерного шутера Fairgames от Haven Studios, анонсированного в 2023 году.",
+      "fact_kind": "event",
+      "attribution": "Джейсон Шрайер",
+      "evidence": "Джейсон Шрайер сообщает об отмене мультиплеерного шутера Fairgames от Haven Studios.",
+      "must_keep": [
+        "Fairgames",
+        "Haven Studios",
+        "Sony"
+      ]
+    },
+    "draft_usage": {
+      "seconds": 1.5694,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "tokens": 830,
+      "input": 714,
+      "output": 116
+    },
+    "draft": {
+      "headline": "Sony отменила шутер Fairgames",
+      "rewritten_text": "<b>Sony</b> прекратила разработку мультиплеерного шутера <b>Fairgames</b>, который <b>Haven Studios</b> анонсировала в 2023 году. Об отмене проекта сообщает журналист Джейсон Шрайер. По его данным, команда теперь сосредоточится на поддержке других подразделений внутри PlayStation Studios.",
+      "visible_chars": 268
+    }
+  },
+  {
+    "id": "581776",
+    "mode": "schema",
+    "status": "ok",
+    "attempts": [
+      {
+        "seconds": 1.5683,
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "tokens": 825,
+        "input": 712,
+        "output": 113,
+        "raw": "{\"main_fact\":\"Sony отменила разработку мультиплеерного шутера Fairgames от Haven Studios, анонсированного в 2023 году.\",\"fact_kind\":\"event\",\"attribution\":\"Джейсон Шрайер\",\"evidence\":\"Джейсон Шрайер сообщает об отмене мультиплеерного шутера Fairgames от Haven Studios.\",\"must_keep\":[\"Fairgames\",\"Haven Studios\",\"отмена разработки\"],\"has_number\":true}",
+        "json": true,
+        "valid": false,
+        "error": "1 validation error for Fact\n  Value error, has_number должен отражать наличие цифр в evidence [type=value_error, input_value={'main_fact': 'Sony от...'], 'has_number': True}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error"
+      },
+      {
+        "seconds": 1.1712,
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "tokens": 1028,
+        "input": 915,
+        "output": 113,
+        "raw": "{\"has_number\":false,\"main_fact\":\"Sony отменила разработку мультиплеерного шутера Fairgames от Haven Studios, анонсированного в 2023 году.\",\"fact_kind\":\"event\",\"attribution\":\"Джейсон Шрайер\",\"evidence\":\"Джейсон Шрайер сообщает об отмене мультиплеерного шутера Fairgames от Haven Studios.\",\"must_keep\":[\"Fairgames\",\"Haven Studios\",\"отмена разработки\"]}",
+        "json": true,
+        "valid": true
+      }
+    ],
+    "analysis": {
+      "main_fact": "Sony отменила разработку мультиплеерного шутера Fairgames от Haven Studios, анонсированного в 2023 году.",
+      "fact_kind": "event",
+      "attribution": "Джейсон Шрайер",
+      "evidence": "Джейсон Шрайер сообщает об отмене мультиплеерного шутера Fairgames от Haven Studios.",
+      "must_keep": [
+        "Fairgames",
+        "Haven Studios",
+        "отмена разработки"
+      ]
+    },
+    "draft_usage": {
+      "seconds": 1.0495,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "tokens": 813,
+      "input": 716,
+      "output": 97
+    },
+    "draft": {
+      "headline": "Sony отменила шутер Fairgames",
+      "rewritten_text": "<b>Джейсон Шрайер сообщает</b>, что Sony отменила разработку мультиплеерного шутера Fairgames от Haven Studios. Проект был анонсирован в 2023 году. Теперь разработчики сосредоточатся на поддержке других подразделений внутри PlayStation Studios.",
+      "visible_chars": 237
+    }
+  },
+  {
+    "id": "581777",
+    "mode": "prompt",
+    "status": "validated",
+    "attempts": [
+      {
+        "seconds": 1.4367,
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "tokens": 467,
+        "input": 382,
+        "output": 85,
+        "raw": "{\"main_fact\":\"PlayStation Store отмечает 20-летие: сервис цифровой дистрибуции запустили во времена PS3.\",\"fact_kind\":\"event\",\"attribution\":null,\"evidence\":\"PlayStation Store исполняется 20 лет\",\"must_keep\":[\"PlayStation Store\",\"20 лет\",\"запуск во времена PS3\"],\"has_number\":true}",
+        "json": true,
+        "valid": true
+      }
+    ],
+    "analysis": {
+      "main_fact": "PlayStation Store отмечает 20-летие: сервис цифровой дистрибуции запустили во времена PS3.",
+      "fact_kind": "event",
+      "attribution": null,
+      "evidence": "PlayStation Store исполняется 20 лет",
+      "must_keep": [
+        "PlayStation Store",
+        "20 лет",
+        "запуск во времена PS3"
+      ]
+    }
+  },
+  {
+    "id": "581777",
+    "mode": "schema",
+    "status": "validated",
+    "attempts": [
+      {
+        "seconds": 1.1855,
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "tokens": 763,
+        "input": 673,
+        "output": 90,
+        "raw": "{\"attribution\": null, \"evidence\": \"PlayStation Store исполняется 20 лет\", \"must_keep\": [\"PlayStation Store\", \"20 лет\", \"PS3\"], \"has_number\": true, \"main_fact\": \"PlayStation Store отмечает 20-летие: сервис цифровой дистрибуции запустили во времена консоли PS3.\", \"fact_kind\": \"event\"}",
+        "json": true,
+        "valid": true
+      }
+    ],
+    "analysis": {
+      "main_fact": "PlayStation Store отмечает 20-летие: сервис цифровой дистрибуции запустили во времена консоли PS3.",
+      "fact_kind": "event",
+      "attribution": null,
+      "evidence": "PlayStation Store исполняется 20 лет",
+      "must_keep": [
+        "PlayStation Store",
+        "20 лет",
+        "PS3"
+      ]
+    }
+  },
+  {
+    "id": "581778",
+    "mode": "prompt",
+    "status": "validated",
+    "attempts": [
+      {
+        "seconds": 0.9084,
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "tokens": 558,
+        "input": 457,
+        "output": 101,
+        "raw": "{\"main_fact\":\"Поставки PlayStation 5 превысили 100 миллионов штук примерно за шесть лет после запуска приставки.\",\"fact_kind\":\"event\",\"attribution\":\"Sony\",\"evidence\":\"Поставки PlayStation 5 превысили 100 миллионов штук\",\"must_keep\":[\"PlayStation 5\",\"100 миллионов штук\",\"отгрузки ритейлерам, а не продажи игрокам\"],\"has_number\":true}",
+        "json": true,
+        "valid": true
+      }
+    ],
+    "analysis": {
+      "main_fact": "Поставки PlayStation 5 превысили 100 миллионов штук примерно за шесть лет после запуска приставки.",
+      "fact_kind": "event",
+      "attribution": "Sony",
+      "evidence": "Поставки PlayStation 5 превысили 100 миллионов штук",
+      "must_keep": [
+        "PlayStation 5",
+        "100 миллионов штук",
+        "отгрузки ритейлерам, а не продажи игрокам"
+      ]
+    }
+  },
+  {
+    "id": "581778",
+    "mode": "schema",
+    "status": "validated",
+    "attempts": [
+      {
+        "seconds": 1.1788,
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "tokens": 898,
+        "input": 748,
+        "output": 150,
+        "raw": "{\"must_keep\":[\"PlayStation 5\",\"100 миллионов штук\",\"отгрузки ритейлерам\"],\"has_number\":true,\"main_fact\":\"Поставки PlayStation 5 превысили 100 миллионов штук примерно за шесть лет после запуска приставки.\",\"fact_kind\":\"event\",\"attribution\":\"Sony\",\"evidence\":\"Поставки PlayStation 5 превысили 100 миллионов штук. Этой отметки Sony достигла примерно за шесть лет после запуска приставки. На конец сентября показатель составлял 97,9 миллиона устройств, после чего за следующие сорок дней компания отгрузила более 2,1 миллиона систем.\"}",
+        "json": true,
+        "valid": false,
+        "error": "1 validation error for Fact\n  Value error, Опорный фрагмент отсутствует в исходнике [type=value_error, input_value={'must_keep': ['PlayStati...иона систем.'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error"
+      },
+      {
+        "seconds": 0.9492,
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "tokens": 1081,
+        "input": 988,
+        "output": 93,
+        "raw": "{\"fact_kind\":\"event\",\"attribution\":\"Sony\",\"evidence\":\"Поставки PlayStation 5 превысили 100 миллионов штук\",\"must_keep\":[\"PlayStation 5\",\"100 миллионов штук\",\"отгрузки ритейлерам\"],\"has_number\":true,\"main_fact\":\"Поставки PlayStation 5 превысили 100 миллионов штук примерно за шесть лет после запуска приставки.\"}",
+        "json": true,
+        "valid": true
+      }
+    ],
+    "analysis": {
+      "main_fact": "Поставки PlayStation 5 превысили 100 миллионов штук примерно за шесть лет после запуска приставки.",
+      "fact_kind": "event",
+      "attribution": "Sony",
+      "evidence": "Поставки PlayStation 5 превысили 100 миллионов штук",
+      "must_keep": [
+        "PlayStation 5",
+        "100 миллионов штук",
+        "отгрузки ритейлерам"
+      ]
+    }
+  },
+  {
+    "id": "581779",
+    "mode": "prompt",
+    "status": "validated",
+    "attempts": [
+      {
+        "seconds": 1.0078,
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "tokens": 539,
+        "input": 412,
+        "output": 127,
+        "raw": "{\"main_fact\":\"METRO 2039 собрала два миллиона вишлистов, коллекционные издания раскупили за неделю, релиз намечен на 4 февраля 2027 года без русского перевода.\",\"fact_kind\":\"event\",\"attribution\":\"Embracer Group\",\"evidence\":\"METRO 2039 собрала два миллиона вишлистов\",\"must_keep\":[\"два миллиона вишлистов\",\"коллекционные издания раскупили за неделю\",\"релиз 4 февраля 2027 года без русского перевода\"],\"has_number\":true}",
+        "json": true,
+        "valid": true
+      }
+    ],
+    "analysis": {
+      "main_fact": "METRO 2039 собрала два миллиона вишлистов, коллекционные издания раскупили за неделю, релиз намечен на 4 февраля 2027 года без русского перевода.",
+      "fact_kind": "event",
+      "attribution": "Embracer Group",
+      "evidence": "METRO 2039 собрала два миллиона вишлистов",
+      "must_keep": [
+        "два миллиона вишлистов",
+        "коллекционные издания раскупили за неделю",
+        "релиз 4 февраля 2027 года без русского перевода"
+      ]
+    }
+  },
+  {
+    "id": "581779",
+    "mode": "schema",
+    "status": "validated",
+    "attempts": [
+      {
+        "seconds": 1.1931,
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "tokens": 840,
+        "input": 704,
+        "output": 136,
+        "raw": "{\"main_fact\": \"METRO 2039 собрала два миллиона вишлистов, коллекционные издания раскупили за неделю, релиз намечен на 4 февраля 2027 года без русского перевода.\", \"fact_kind\": \"event\", \"attribution\": \"Embracer Group\", \"evidence\": \"METRO 2039 собрала два миллиона вишлистов\", \"must_keep\": [\"два миллиона вишлистов\", \"коллекционные издания раскупили за неделю\", \"релиз 4 февраля 2027 года без русского перевода\"], \"has_number\": true}",
+        "json": true,
+        "valid": true
+      }
+    ],
+    "analysis": {
+      "main_fact": "METRO 2039 собрала два миллиона вишлистов, коллекционные издания раскупили за неделю, релиз намечен на 4 февраля 2027 года без русского перевода.",
+      "fact_kind": "event",
+      "attribution": "Embracer Group",
+      "evidence": "METRO 2039 собрала два миллиона вишлистов",
+      "must_keep": [
+        "два миллиона вишлистов",
+        "коллекционные издания раскупили за неделю",
+        "релиз 4 февраля 2027 года без русского перевода"
+      ]
+    }
+  },
+  {
+    "id": "581784",
+    "mode": "prompt",
+    "status": "validated",
+    "attempts": [
+      {
+        "seconds": 1.1307,
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "tokens": 507,
+        "input": 409,
+        "output": 98,
+        "raw": "{\"main_fact\":\"В PS Store стал доступен бесплатный набор Free Starter Pack с вступительной главой 007 First Light для PS5.\",\"fact_kind\":\"event\",\"attribution\":null,\"evidence\":\"В цифровом магазине PS Store стал доступен набор Free Starter Pack.\",\"must_keep\":[\"Free Starter Pack\",\"вступительная глава\",\"прогресс сохраняется для полной версии\"],\"has_number\":false}",
+        "json": true,
+        "valid": true
+      }
+    ],
+    "analysis": {
+      "main_fact": "В PS Store стал доступен бесплатный набор Free Starter Pack с вступительной главой 007 First Light для PS5.",
+      "fact_kind": "event",
+      "attribution": null,
+      "evidence": "В цифровом магазине PS Store стал доступен набор Free Starter Pack.",
+      "must_keep": [
+        "Free Starter Pack",
+        "вступительная глава",
+        "прогресс сохраняется для полной версии"
+      ]
+    }
+  },
+  {
+    "id": "581784",
+    "mode": "schema",
+    "status": "validated",
+    "attempts": [
+      {
+        "seconds": 1.8542,
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "tokens": 793,
+        "input": 700,
+        "output": 93,
+        "raw": "{\"main_fact\":\"В PS Store стал доступен бесплатный набор Free Starter Pack с вступительной главой 007 First Light для PS5.\",\"fact_kind\":\"event\",\"attribution\":null,\"evidence\":\"В цифровом магазине PS Store стал доступен набор Free Starter Pack.\",\"must_keep\":[\"PS Store\",\"Free Starter Pack\",\"вступительная глава 007 First Light\"],\"has_number\":false}",
+        "json": true,
+        "valid": true
+      }
+    ],
+    "analysis": {
+      "main_fact": "В PS Store стал доступен бесплатный набор Free Starter Pack с вступительной главой 007 First Light для PS5.",
+      "fact_kind": "event",
+      "attribution": null,
+      "evidence": "В цифровом магазине PS Store стал доступен набор Free Starter Pack.",
+      "must_keep": [
+        "PS Store",
+        "Free Starter Pack",
+        "вступительная глава 007 First Light"
+      ]
+    }
+  },
+  {
+    "id": "581786",
+    "mode": "prompt",
+    "status": "validated",
+    "attempts": [
+      {
+        "seconds": 1.5903,
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "tokens": 490,
+        "input": 391,
+        "output": 99,
+        "raw": "{\"main_fact\":\"В цифровых магазинах появилась бесплатная демоверсия 007 First Light с первой миссией.\",\"fact_kind\":\"event\",\"attribution\":null,\"evidence\":\"В цифровых магазинах появилась бесплатная демоверсия 007 First Light.\",\"must_keep\":[\"бесплатная демоверсия\",\"007 First Light\",\"первая миссия\"],\"has_number\":false}",
+        "json": true,
+        "valid": false,
+        "error": "1 validation error for Fact\n  Value error, has_number должен отражать наличие цифр в evidence [type=value_error, input_value={'main_fact': 'В циф...'], 'has_number': False}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error"
+      },
+      {
+        "seconds": 1.2924,
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "tokens": 679,
+        "input": 580,
+        "output": 99,
+        "raw": "{\"main_fact\":\"В цифровых магазинах появилась бесплатная демоверсия 007 First Light с первой миссией.\",\"fact_kind\":\"event\",\"attribution\":null,\"evidence\":\"В цифровых магазинах появилась бесплатная демоверсия 007 First Light.\",\"must_keep\":[\"бесплатная демоверсия\",\"007 First Light\",\"первая миссия\"],\"has_number\":true}",
+        "json": true,
+        "valid": true
+      }
+    ],
+    "analysis": {
+      "main_fact": "В цифровых магазинах появилась бесплатная демоверсия 007 First Light с первой миссией.",
+      "fact_kind": "event",
+      "attribution": null,
+      "evidence": "В цифровых магазинах появилась бесплатная демоверсия 007 First Light.",
+      "must_keep": [
+        "бесплатная демоверсия",
+        "007 First Light",
+        "первая миссия"
+      ]
+    }
+  },
+  {
+    "id": "581786",
+    "mode": "schema",
+    "status": "validated",
+    "attempts": [
+      {
+        "seconds": 1.3796,
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "tokens": 785,
+        "input": 682,
+        "output": 103,
+        "raw": "{\"attribution\":null,\"evidence\":\"В цифровых магазинах появилась бесплатная демоверсия 007 First Light.\",\"must_keep\":[\"007 First Light\",\"бесплатная демоверсия\",\"первая миссия\"],\"has_number\":false,\"main_fact\":\"В цифровых магазинах появилась бесплатная демоверсия 007 First Light, позволяющая пройти первую миссию.\",\"fact_kind\":\"event\"}",
+        "json": true,
+        "valid": false,
+        "error": "1 validation error for Fact\n  Value error, has_number должен отражать наличие цифр в evidence [type=value_error, input_value={'attribution': None, 'ev...', 'fact_kind': 'event'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error"
+      },
+      {
+        "seconds": 1.3745,
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "tokens": 981,
+        "input": 878,
+        "output": 103,
+        "raw": "{\"fact_kind\":\"event\",\"attribution\":null,\"evidence\":\"В цифровых магазинах появилась бесплатная демоверсия 007 First Light.\",\"must_keep\":[\"007 First Light\",\"бесплатная демоверсия\",\"первая миссия\"],\"has_number\":true,\"main_fact\":\"В цифровых магазинах появилась бесплатная демоверсия 007 First Light, позволяющая пройти первую миссию.\"}",
+        "json": true,
+        "valid": true
+      }
+    ],
+    "analysis": {
+      "main_fact": "В цифровых магазинах появилась бесплатная демоверсия 007 First Light, позволяющая пройти первую миссию.",
+      "fact_kind": "event",
+      "attribution": null,
+      "evidence": "В цифровых магазинах появилась бесплатная демоверсия 007 First Light.",
+      "must_keep": [
+        "007 First Light",
+        "бесплатная демоверсия",
+        "первая миссия"
+      ]
+    }
+  },
+  {
+    "id": "581789",
+    "mode": "prompt",
+    "status": "validated",
+    "attempts": [
+      {
+        "seconds": 1.1289,
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "tokens": 623,
+        "input": 468,
+        "output": 155,
+        "raw": "{\"main_fact\": \"Фантастический экшен Exodus получил взрослые рейтинги 19+ в Южной Корее и M18 в Сингапуре из-за расчленения и грубой лексики.\", \"fact_kind\": \"event\", \"attribution\": null, \"evidence\": \"Расчленение и грубая лексика принесли фантастическому экшену Exodus взрослые рейтинги: 19+ в Южной Корее и M18 в Сингапуре.\", \"must_keep\": [\"Exodus\", \"19+ в Южной Корее\", \"M18 в Сингапуре\"], \"has_number\": true}",
+        "json": true,
+        "valid": true
+      }
+    ],
+    "analysis": {
+      "main_fact": "Фантастический экшен Exodus получил взрослые рейтинги 19+ в Южной Корее и M18 в Сингапуре из-за расчленения и грубой лексики.",
+      "fact_kind": "event",
+      "attribution": null,
+      "evidence": "Расчленение и грубая лексика принесли фантастическому экшену Exodus взрослые рейтинги: 19+ в Южной Корее и M18 в Сингапуре.",
+      "must_keep": [
+        "Exodus",
+        "19+ в Южной Корее",
+        "M18 в Сингапуре"
+      ]
+    }
+  },
+  {
+    "id": "581789",
+    "mode": "schema",
+    "status": "validated",
+    "attempts": [
+      {
+        "seconds": 1.8792,
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "tokens": 908,
+        "input": 760,
+        "output": 148,
+        "raw": "{\"fact_kind\":\"event\",\"attribution\":null,\"evidence\":\"Расчленение и грубая лексика принесли фантастическому экшену Exodus взрослые рейтинги: 19+ в Южной Корее и M18 в Сингапуре.\",\"must_keep\":[\"Exodus\",\"19+ в Южной Корее\",\"M18 в Сингапуре\"],\"has_number\":true,\"main_fact\":\"Фантастический экшен Exodus получил взрослые рейтинги 19+ в Южной Корее и M18 в Сингапуре из-за расчленения и грубой лексики.\"}",
+        "json": true,
+        "valid": true
+      }
+    ],
+    "analysis": {
+      "main_fact": "Фантастический экшен Exodus получил взрослые рейтинги 19+ в Южной Корее и M18 в Сингапуре из-за расчленения и грубой лексики.",
+      "fact_kind": "event",
+      "attribution": null,
+      "evidence": "Расчленение и грубая лексика принесли фантастическому экшену Exodus взрослые рейтинги: 19+ в Южной Корее и M18 в Сингапуре.",
+      "must_keep": [
+        "Exodus",
+        "19+ в Южной Корее",
+        "M18 в Сингапуре"
+      ]
+    }
+  },
+  {
+    "id": "581790",
+    "mode": "prompt",
+    "status": "validated",
+    "attempts": [
+      {
+        "seconds": 0.8838,
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "tokens": 481,
+        "input": 394,
+        "output": 87,
+        "raw": "{\"main_fact\":\"GTA VI собрала десять миллионов предзаказов\",\"fact_kind\":\"estimate\",\"attribution\":\"Sensor Tower\",\"evidence\":\"Десять миллионов копий новой части криминального боевика уже забронировали игроки.\",\"must_keep\":[\"GTA VI\",\"десять миллионов предзаказов\",\"Sensor Tower\"],\"has_number\":true}",
+        "json": true,
+        "valid": false,
+        "error": "1 validation error for Fact\n  Value error, has_number должен отражать наличие цифр в evidence [type=value_error, input_value={'main_fact': 'GTA VI с...r'], 'has_number': True}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error"
+      },
+      {
+        "seconds": 1.1523,
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "tokens": 661,
+        "input": 574,
+        "output": 87,
+        "raw": "{\"main_fact\":\"GTA VI собрала десять миллионов предзаказов\",\"fact_kind\":\"estimate\",\"attribution\":\"Sensor Tower\",\"evidence\":\"Десять миллионов копий новой части криминального боевика уже забронировали игроки.\",\"must_keep\":[\"GTA VI\",\"десять миллионов предзаказов\",\"Sensor Tower\"],\"has_number\":false}",
+        "json": true,
+        "valid": true
+      }
+    ],
+    "analysis": {
+      "main_fact": "GTA VI собрала десять миллионов предзаказов",
+      "fact_kind": "estimate",
+      "attribution": "Sensor Tower",
+      "evidence": "Десять миллионов копий новой части криминального боевика уже забронировали игроки.",
+      "must_keep": [
+        "GTA VI",
+        "десять миллионов предзаказов",
+        "Sensor Tower"
+      ]
+    }
+  },
+  {
+    "id": "581790",
+    "mode": "schema",
+    "status": "validated",
+    "attempts": [
+      {
+        "seconds": 1.492,
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "tokens": 781,
+        "input": 685,
+        "output": 96,
+        "raw": "{\"main_fact\": \"GTA VI собрала десять миллионов предзаказов\", \"fact_kind\": \"estimate\", \"attribution\": \"Sensor Tower\", \"evidence\": \"Десять миллионов копий новой части криминального боевика уже забронировали игроки.\", \"must_keep\": [\"GTA VI\", \"десять миллионов предзаказов\", \"Sensor Tower\"], \"has_number\": true}",
+        "json": true,
+        "valid": false,
+        "error": "1 validation error for Fact\n  Value error, has_number должен отражать наличие цифр в evidence [type=value_error, input_value={'main_fact': 'GTA VI с...r'], 'has_number': True}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error"
+      },
+      {
+        "seconds": 0.9974,
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "tokens": 959,
+        "input": 875,
+        "output": 84,
+        "raw": "{\"attribution\": \"Sensor Tower\", \"evidence\": \"Такие подсчеты приводит аналитическая компания Sensor Tower.\", \"must_keep\": [\"GTA VI\", \"десять миллионов предзаказов\", \"Sensor Tower\"], \"has_number\": false, \"main_fact\": \"GTA VI собрала десять миллионов предзаказов\", \"fact_kind\": \"estimate\"}",
+        "json": true,
+        "valid": true
+      }
+    ],
+    "analysis": {
+      "main_fact": "GTA VI собрала десять миллионов предзаказов",
+      "fact_kind": "estimate",
+      "attribution": "Sensor Tower",
+      "evidence": "Такие подсчеты приводит аналитическая компания Sensor Tower.",
+      "must_keep": [
+        "GTA VI",
+        "десять миллионов предзаказов",
+        "Sensor Tower"
+      ]
+    }
+  },
+  {
+    "id": "581792",
+    "mode": "prompt",
+    "status": "validated",
+    "attempts": [
+      {
+        "seconds": 0.9845,
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "tokens": 524,
+        "input": 405,
+        "output": 119,
+        "raw": "{\"main_fact\":\"Intergalactic: The Heretic Prophet от Naughty Dog выйдет в середине 2027 года эксклюзивно на PS5\",\"fact_kind\":\"plan\",\"attribution\":\"Naughty Dog\",\"evidence\":\"Релиз экшена запланирован на середину 2027 года эксклюзивно на PS5.\",\"must_keep\":[\"Intergalactic: The Heretic Prophet\",\"середина 2027 года\",\"эксклюзивно на PS5\"],\"has_number\":true}",
+        "json": true,
+        "valid": true
+      }
+    ],
+    "analysis": {
+      "main_fact": "Intergalactic: The Heretic Prophet от Naughty Dog выйдет в середине 2027 года эксклюзивно на PS5",
+      "fact_kind": "plan",
+      "attribution": "Naughty Dog",
+      "evidence": "Релиз экшена запланирован на середину 2027 года эксклюзивно на PS5.",
+      "must_keep": [
+        "Intergalactic: The Heretic Prophet",
+        "середина 2027 года",
+        "эксклюзивно на PS5"
+      ]
+    }
+  },
+  {
+    "id": "581792",
+    "mode": "schema",
+    "status": "validated",
+    "attempts": [
+      {
+        "seconds": 1.1168,
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "tokens": 828,
+        "input": 696,
+        "output": 132,
+        "raw": "{\"main_fact\":\"Naughty Dog перевела Intergalactic: The Heretic Prophet на финальный этап, релиз запланирован на середину 2027 года эксклюзивно на PS5.\",\"fact_kind\":\"plan\",\"attribution\":\"Naughty Dog\",\"evidence\":\"Релиз экшена запланирован на середину 2027 года эксклюзивно на PS5.\",\"must_keep\":[\"Intergalactic: The Heretic Prophet\",\"середина 2027 года\",\"эксклюзивно на PS5\"],\"has_number\":true}",
+        "json": true,
+        "valid": true
+      }
+    ],
+    "analysis": {
+      "main_fact": "Naughty Dog перевела Intergalactic: The Heretic Prophet на финальный этап, релиз запланирован на середину 2027 года эксклюзивно на PS5.",
+      "fact_kind": "plan",
+      "attribution": "Naughty Dog",
+      "evidence": "Релиз экшена запланирован на середину 2027 года эксклюзивно на PS5.",
+      "must_keep": [
+        "Intergalactic: The Heretic Prophet",
+        "середина 2027 года",
+        "эксклюзивно на PS5"
+      ]
+    }
+  },
+  {
+    "id": "581795",
+    "mode": "prompt",
+    "status": "validated",
+    "attempts": [
+      {
+        "seconds": 1.6092,
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "tokens": 585,
+        "input": 450,
+        "output": 135,
+        "raw": "{\"main_fact\":\"Rockstar лайкнула и репостнула в сторис ролик GTA VI, снятый на камеру внутриигрового смартфона.\",\"fact_kind\":\"event\",\"attribution\":\"Rockstar\",\"evidence\":\"студия лайкнула ролик и репостнула его к себе в сторис\",\"must_keep\":[\"Rockstar лайкнула ролик\",\"репост в сторис\",\"ролик GTA VI снят на камеру внутриигрового смартфона\"],\"has_number\":false}",
+        "json": true,
+        "valid": true
+      }
+    ],
+    "analysis": {
+      "main_fact": "Rockstar лайкнула и репостнула в сторис ролик GTA VI, снятый на камеру внутриигрового смартфона.",
+      "fact_kind": "event",
+      "attribution": "Rockstar",
+      "evidence": "студия лайкнула ролик и репостнула его к себе в сторис",
+      "must_keep": [
+        "Rockstar лайкнула ролик",
+        "репост в сторис",
+        "ролик GTA VI снят на камеру внутриигрового смартфона"
+      ]
+    }
+  },
+  {
+    "id": "581795",
+    "mode": "schema",
+    "status": "validated",
+    "attempts": [
+      {
+        "seconds": 1.2484,
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "tokens": 897,
+        "input": 741,
+        "output": 156,
+        "raw": "{\"main_fact\": \"Rockstar отреагировала на ролик GTA VI, снятый на камеру внутриигрового смартфона, лайкнув и репостнув его в сторис.\", \"fact_kind\": \"event\", \"attribution\": \"Rockstar\", \"evidence\": \"студия лайкнула ролик и репостнула его к себе в сторис\", \"must_keep\": [\"GTA VI\", \"ролик снят на камеру внутриигрового смартфона\", \"Rockstar лайкнула и репостнула ролик в сторис\"], \"has_number\": false}",
+        "json": true,
+        "valid": true
+      }
+    ],
+    "analysis": {
+      "main_fact": "Rockstar отреагировала на ролик GTA VI, снятый на камеру внутриигрового смартфона, лайкнув и репостнув его в сторис.",
+      "fact_kind": "event",
+      "attribution": "Rockstar",
+      "evidence": "студия лайкнула ролик и репостнула его к себе в сторис",
+      "must_keep": [
+        "GTA VI",
+        "ролик снят на камеру внутриигрового смартфона",
+        "Rockstar лайкнула и репостнула ролик в сторис"
+      ]
+    }
+  }
+]
