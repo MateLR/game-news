@@ -1,0 +1,3561 @@
+{
+  "complete": true,
+  "mode": "paired",
+  "model_requested": "deepseek-v4.1-flash-1017",
+  "jobs": 4,
+  "usable": true,
+  "requested_cases": 20,
+  "summary": {
+    "one_shot": {
+      "attempted": 15,
+      "no_text": 5,
+      "successful": 15,
+      "success_rate": 1.0,
+      "mean_seconds": 43.9006,
+      "mean_calls": 1,
+      "mean_tokens": 2504,
+      "cases_with_complete_usage": 15,
+      "quality": {
+        "labeled_successful_cases": 15,
+        "category_accuracy": 0.8,
+        "status_accuracy": 0.9333,
+        "decision_accuracy": 1,
+        "decision_accuracy_including_errors": 1,
+        "importance_mae": 0.7333,
+        "duplicate_true_positives": 1,
+        "duplicate_reference_count": 1,
+        "duplicate_flag_count": 1,
+        "duplicate_precision": 1.0,
+        "duplicate_recall": 1.0,
+        "updates_incorrectly_flagged_as_duplicates": 0
+      },
+      "editorial": {
+        "extracted_analyses": 15,
+        "valid_drafts": 15,
+        "matches_on_all_inputs": {
+          "category": 12,
+          "status": 14,
+          "decision": 15
+        },
+        "fact_kind_accuracy": 1
+      }
+    },
+    "sequential": {
+      "attempted": 15,
+      "no_text": 5,
+      "successful": 14,
+      "success_rate": 0.9333,
+      "mean_seconds": 45.3239,
+      "mean_calls": 1.9333,
+      "mean_tokens": 2743.5333,
+      "cases_with_complete_usage": 15,
+      "quality": {
+        "labeled_successful_cases": 14,
+        "category_accuracy": 0.8571,
+        "status_accuracy": 1,
+        "decision_accuracy": 1,
+        "decision_accuracy_including_errors": 0.9333,
+        "importance_mae": 0.6429,
+        "duplicate_true_positives": 1,
+        "duplicate_reference_count": 1,
+        "duplicate_flag_count": 1,
+        "duplicate_precision": 1.0,
+        "duplicate_recall": 1.0,
+        "updates_incorrectly_flagged_as_duplicates": 0
+      },
+      "editorial": {
+        "extracted_analyses": 14,
+        "valid_drafts": 14,
+        "matches_on_all_inputs": {
+          "category": 12,
+          "status": 14,
+          "decision": 14
+        },
+        "fact_kind_accuracy": 0.9286
+      }
+    }
+  },
+  "differences": [
+    {
+      "post_id": "581776",
+      "one_shot": {
+        "status": "duplicate",
+        "decision": "reject",
+        "category": "releases",
+        "importance": 9,
+        "reason": "В архиве уже есть пост об отмене Fairgames с тем же ключевым фактом."
+      },
+      "sequential": {
+        "status": "duplicate",
+        "decision": "reject",
+        "category": "releases",
+        "importance": 7,
+        "reason": "В архиве уже есть пост с тем же событием и ключевым фактом: отмена Fairgames от Haven Studios."
+      },
+      "reference": {
+        "importance": 7,
+        "score": 56,
+        "duplicate_score": 100,
+        "decision": "reject",
+        "topic": "Sony отменила разработку шутера Fairgames",
+        "category": "releases",
+        "impact": 4,
+        "reach": 2,
+        "urgency": 1,
+        "status": "duplicate",
+        "matched_post_id": "archive-20",
+        "new_fact": null,
+        "reason": "Та же отмена Fairgames, продолжение про команду уже было в архивном посте."
+      }
+    },
+    {
+      "post_id": "581777",
+      "one_shot": {
+        "status": "related",
+        "decision": "reject",
+        "category": "industry",
+        "importance": 4,
+        "reason": "Оба поста о PlayStation Store, но темы разные: юбилей сервиса против изменений в раздаче цифровых игр."
+      },
+      "sequential": {
+        "status": "new",
+        "decision": "reject",
+        "category": "industry",
+        "importance": 6,
+        "reason": "В архиве нет постов о годовщине PlayStation Store; темы о Sony и PlayStation касаются других событий."
+      },
+      "reference": {
+        "importance": 4,
+        "score": 32,
+        "duplicate_score": 0,
+        "decision": "reject",
+        "topic": "PlayStation Store исполняется 20 лет",
+        "category": "industry",
+        "impact": 0,
+        "reach": 3,
+        "urgency": 1,
+        "status": "new",
+        "matched_post_id": null,
+        "new_fact": null,
+        "reason": "Юбилей магазина, без новых изменений для игроков."
+      }
+    },
+    {
+      "post_id": "581779",
+      "one_shot": {
+        "status": "new",
+        "decision": "reject",
+        "category": "releases",
+        "importance": 5,
+        "reason": "В архиве нет тем про METRO 2039 или Embracer Group."
+      },
+      "sequential": {
+        "status": "new",
+        "decision": "reject",
+        "category": "releases",
+        "importance": 6,
+        "reason": "В архиве нет тем про METRO 2039 или Embracer Group; ближайшие по смыслу посты касаются других игр и компаний."
+      },
+      "reference": {
+        "importance": 4,
+        "score": 32,
+        "duplicate_score": 0,
+        "decision": "reject",
+        "topic": "METRO 2039 собрала два миллиона вишлистов",
+        "category": "industry",
+        "impact": 1,
+        "reach": 2,
+        "urgency": 1,
+        "status": "new",
+        "matched_post_id": null,
+        "new_fact": null,
+        "reason": "Главный факт — два миллиона добавлений в список желаемого."
+      }
+    },
+    {
+      "post_id": "581780",
+      "one_shot": {
+        "status": "new",
+        "decision": "reject",
+        "category": "industry",
+        "importance": 5,
+        "reason": "В архиве нет постов про юбилей PS3 или её продажи; другие темы касаются иных событий Sony и игр."
+      },
+      "sequential": {
+        "status": "new",
+        "decision": "reject",
+        "category": "industry",
+        "importance": 4,
+        "reason": "В архиве нет постов о PS3 или её годовщине; другие темы про Sony касаются иных событий."
+      },
+      "reference": {
+        "importance": 4,
+        "score": 32,
+        "duplicate_score": 0,
+        "decision": "reject",
+        "topic": "PlayStation 3 исполнилось двадцать лет",
+        "category": "industry",
+        "impact": 0,
+        "reach": 3,
+        "urgency": 1,
+        "status": "new",
+        "matched_post_id": null,
+        "new_fact": null,
+        "reason": "Юбилей PS3 и исторический контекст."
+      }
+    },
+    {
+      "post_id": "581787",
+      "one_shot": {
+        "status": "new",
+        "decision": "reject",
+        "category": "releases",
+        "importance": 4,
+        "reason": "В архиве нет постов о Hellraiser: Revival; ближайшие темы касаются других игр и релизов."
+      },
+      "sequential": {
+        "status": "new",
+        "decision": "reject",
+        "category": "releases",
+        "importance": 5,
+        "reason": "В архиве нет тем про Hellraiser: Revival или его демоверсию; остальные записи касаются других игр и компаний."
+      },
+      "reference": {
+        "importance": 5,
+        "score": 40,
+        "duplicate_score": 0,
+        "decision": "reject",
+        "topic": "Демоверсия Hellraiser Revival вышла на PS5",
+        "category": "releases",
+        "impact": 2,
+        "reach": 2,
+        "urgency": 1,
+        "status": "new",
+        "matched_post_id": null,
+        "new_fact": null,
+        "reason": "Бесплатная демоверсия конкретного хоррора с русским текстом."
+      }
+    },
+    {
+      "post_id": "581789",
+      "one_shot": {
+        "status": "new",
+        "decision": "reject",
+        "category": "releases",
+        "importance": 5,
+        "reason": "В архиве нет тем про Exodus или её возрастные рейтинги."
+      },
+      "sequential": {
+        "status": "new",
+        "decision": "reject",
+        "category": "industry",
+        "importance": 4,
+        "reason": "В архиве нет тем про Exodus; возрастной рейтинг — событие о конкретной игре, но категория главного события относится к рейтингам, поэтому новость не связана с опубликованными постами."
+      },
+      "reference": {
+        "importance": 4,
+        "score": 32,
+        "duplicate_score": 0,
+        "decision": "reject",
+        "topic": "Жестокость и взрослый рейтинг в Exodus",
+        "category": "industry",
+        "impact": 1,
+        "reach": 2,
+        "urgency": 1,
+        "status": "new",
+        "matched_post_id": null,
+        "new_fact": null,
+        "reason": "Возрастная маркировка в двух странах, ограниченный прямой эффект для аудитории."
+      }
+    },
+    {
+      "post_id": "581790",
+      "one_shot": {
+        "status": "update",
+        "decision": "reject",
+        "category": "industry",
+        "importance": 6,
+        "reason": "В архиве уже был инфоповод о предзаказах GTA VI со ссылкой на Take-Two, теперь появилась конкретная оценка числа от Sensor Tower."
+      },
+      "sequential": {
+        "status": "update",
+        "decision": "reject",
+        "category": "releases",
+        "importance": 6,
+        "reason": "Тот же инфоповод о предзаказах GTA VI: ранее сообщалось лишь о превышении ожиданий Take-Two, теперь появилась конкретная оценка числа предзаказов."
+      },
+      "reference": {
+        "importance": 5,
+        "score": 40,
+        "duplicate_score": 50,
+        "decision": "reject",
+        "topic": "GTA VI собрала десять миллионов предзаказов",
+        "category": "industry",
+        "impact": 1,
+        "reach": 3,
+        "urgency": 1,
+        "status": "update",
+        "matched_post_id": "archive-13",
+        "new_fact": "Sensor Tower оценила число предзаказов в 10 млн.",
+        "reason": "Архив описывает высокий спрос, новая публикация добавляет численную оценку с атрибуцией."
+      }
+    },
+    {
+      "post_id": "581791",
+      "one_shot": {
+        "status": "related",
+        "decision": "reject",
+        "category": "industry",
+        "importance": 6,
+        "reason": "В архиве есть пост о Resident Evil, но о другой теме (причины запуска ремейков со второй части), а не о награде на церемонии."
+      },
+      "sequential": {
+        "status": "related",
+        "decision": "reject",
+        "category": "industry",
+        "importance": 4,
+        "reason": "Связано с серией Resident Evil, но в архиве другой инфоповод — причина запуска ремейков со второй части, а не победа Requiem на премии."
+      },
+      "reference": {
+        "importance": 5,
+        "score": 40,
+        "duplicate_score": 25,
+        "decision": "reject",
+        "topic": "Итоги премии Golden Joystick Awards 2026",
+        "category": "industry",
+        "impact": 1,
+        "reach": 3,
+        "urgency": 1,
+        "status": "related",
+        "matched_post_id": "archive-08",
+        "new_fact": null,
+        "reason": "Совпадает франшиза Resident Evil, премия и история ремейков относятся к разным событиям."
+      }
+    },
+    {
+      "post_id": "581794",
+      "one_shot": {
+        "status": "new",
+        "decision": "reject",
+        "category": "releases",
+        "importance": 5,
+        "reason": "В архиве нет материалов об Intergalactic, её концепции или Нил Дракманне."
+      },
+      "sequential": {
+        "status": "new",
+        "decision": "reject",
+        "category": "releases",
+        "importance": 4,
+        "reason": "В архиве нет тем про Intergalactic или Нила Дракманна."
+      },
+      "reference": {
+        "importance": 5,
+        "score": 40,
+        "duplicate_score": 0,
+        "decision": "reject",
+        "topic": "Нил Дракманн раскрыл концепцию Intergalactic",
+        "category": "releases",
+        "impact": 1,
+        "reach": 3,
+        "urgency": 1,
+        "status": "new",
+        "matched_post_id": null,
+        "new_fact": null,
+        "reason": "Рассказ о концепции игры. Предыдущий материал про её срок релиза находится на ручной проверке."
+      }
+    }
+  ],
+  "final_archives": {
+    "reference": [
+      {
+        "post_id": "archive-01",
+        "topic": "Релиз Assassin’s Creed Hexe перенесли на 2028 год",
+        "published_at": "2026-11-08T10:00"
+      },
+      {
+        "post_id": "archive-02",
+        "topic": "Sony вернула плашку эксклюзивности играм",
+        "published_at": "2026-11-08T12:00"
+      },
+      {
+        "post_id": "archive-03",
+        "topic": "Появился первый взгляд на колонки Pulse Elevate",
+        "published_at": "2026-11-08T16:00"
+      },
+      {
+        "post_id": "archive-04",
+        "topic": "Death Stranding привлекла 28 миллионов игроков",
+        "published_at": "2026-11-08T18:00"
+      },
+      {
+        "post_id": "archive-05",
+        "topic": "Бойкот игроков не повлиял на Sony",
+        "published_at": "2026-11-08T22:00"
+      },
+      {
+        "post_id": "archive-06",
+        "topic": "Гонка Re-Volt вышла на PlayStation 5",
+        "published_at": "2026-11-09T10:00"
+      },
+      {
+        "post_id": "archive-07",
+        "topic": "Nintendo лидирует по оценкам на Metacritic",
+        "published_at": "2026-11-09T11:59"
+      },
+      {
+        "post_id": "archive-08",
+        "topic": "Причина запуска ремейков Resident Evil со второй части",
+        "published_at": "2026-11-09T16:00"
+      },
+      {
+        "post_id": "archive-09",
+        "topic": "Sony обновила PlayStation Portal встроенной памятью",
+        "published_at": "2026-11-09T18:12"
+      },
+      {
+        "post_id": "archive-10",
+        "topic": "Предзагрузка GTA 6 в Новой Зеландии",
+        "published_at": "2026-11-09T20:00"
+      },
+      {
+        "post_id": "archive-11",
+        "topic": "Expedition 33 потеряла лидерство на Metacritic",
+        "published_at": "2026-11-09T22:00"
+      },
+      {
+        "post_id": "archive-12",
+        "topic": "Стенд PlayStation появился на Famitsu",
+        "published_at": "2026-11-10T10:00"
+      },
+      {
+        "post_id": "archive-13",
+        "topic": "Take-Two сообщила, что предзаказы GTA VI значительно превысили её ожидания",
+        "published_at": "2026-11-10T12:00"
+      },
+      {
+        "post_id": "archive-14",
+        "topic": "DLC для Silksong будут бесплатными",
+        "published_at": "2026-11-10T16:00"
+      },
+      {
+        "post_id": "archive-15",
+        "topic": "Стартовали поставки лимитированных DualSense",
+        "published_at": "2026-11-10T18:00"
+      },
+      {
+        "post_id": "archive-16",
+        "topic": "Экс-глава PlayStation призвал делать консоли доступнее",
+        "published_at": "2026-11-10T20:00"
+      },
+      {
+        "post_id": "archive-17",
+        "topic": "PlayStation останется без подарков цифровых игр",
+        "published_at": "2026-11-10T22:00"
+      },
+      {
+        "post_id": "archive-18",
+        "topic": "Silent Hill 2 получила патч 1.08",
+        "published_at": "2026-11-11T10:00"
+      },
+      {
+        "post_id": "archive-19",
+        "topic": "Ноябрьские новинки каталогов PS Plus Extra и Deluxe",
+        "published_at": "2026-11-11T12:00"
+      },
+      {
+        "post_id": "archive-20",
+        "topic": "Sony отменила разработку шутера Fairgames",
+        "published_at": "2026-11-11T16:00"
+      }
+    ]
+  },
+  "cases": [
+    {
+      "post_id": "581776",
+      "reference": {
+        "importance": 7,
+        "score": 56,
+        "duplicate_score": 100,
+        "decision": "reject",
+        "topic": "Sony отменила разработку шутера Fairgames",
+        "category": "releases",
+        "impact": 4,
+        "reach": 2,
+        "urgency": 1,
+        "status": "duplicate",
+        "matched_post_id": "archive-20",
+        "new_fact": null,
+        "reason": "Та же отмена Fairgames, продолжение про команду уже было в архивном посте."
+      },
+      "runs": {
+        "one_shot": {
+          "analysis": {
+            "main_fact": "Sony отменила разработку мультиплеерного шутера Fairgames от Haven Studios.",
+            "fact_kind": "claim",
+            "attribution": "Джейсон Шрайер",
+            "evidence": "Джейсон Шрайер сообщает об отмене мультиплеерного шутера Fairgames от Haven Studios.",
+            "must_keep": [
+              "Об отмене сообщил Джейсон Шрайер",
+              "Проект был анонсирован в 2023 году",
+              "Разработчики сосредоточатся на поддержке других подразделений PlayStation Studios"
+            ]
+          },
+          "card": {
+            "importance": 9,
+            "score": 72,
+            "duplicate_score": 100,
+            "decision": "reject",
+            "topic": "Sony отменила разработку мультиплеерного шутера Fairgames от Haven Studios.",
+            "facts": [
+              "Об отмене сообщил Джейсон Шрайер",
+              "Проект был анонсирован в 2023 году",
+              "Разработчики сосредоточатся на поддержке других подразделений PlayStation Studios"
+            ],
+            "category": "releases",
+            "impact": 4,
+            "reach": 3,
+            "urgency": 2,
+            "status": "duplicate",
+            "matched_post_id": "archive-20",
+            "new_fact": null,
+            "reason": "В архиве уже есть пост об отмене Fairgames с тем же ключевым фактом."
+          },
+          "outcome": "ok",
+          "draft": {
+            "headline": "Sony отменила шутер Fairgames",
+            "rewritten_text": "Мультиплеерный шутер Fairgames от Haven Studios отменён. Об этом сообщает журналист Джейсон Шрайер. Проект анонсировали в 2023 году, теперь он закрыт. По данным Шрайера, разработчики переключатся на поддержку других подразделений внутри PlayStation Studios.",
+            "visible_chars": 257
+          },
+          "seconds": 5.0952,
+          "calls": 1,
+          "calls_with_usage": 1,
+          "tokens": 2368,
+          "reported_tokens": 2368,
+          "models": [
+            "deepseek-v4.1-flash-1017"
+          ],
+          "archive_ids": [
+            "archive-01",
+            "archive-02",
+            "archive-03",
+            "archive-04",
+            "archive-05",
+            "archive-06",
+            "archive-07",
+            "archive-08",
+            "archive-09",
+            "archive-10",
+            "archive-11",
+            "archive-12",
+            "archive-13",
+            "archive-14",
+            "archive-15",
+            "archive-16",
+            "archive-17",
+            "archive-18",
+            "archive-19",
+            "archive-20"
+          ]
+        },
+        "sequential": {
+          "analysis": {
+            "main_fact": "Sony отменила разработку мультиплеерного шутера Fairgames от Haven Studios, анонсированного в 2023 году.",
+            "fact_kind": "claim",
+            "attribution": "Джейсон Шрайер",
+            "evidence": "Джейсон Шрайер сообщает об отмене мультиплеерного шутера Fairgames от Haven Studios. Анонсированный в 2023 году проект закрыт.",
+            "must_keep": [
+              "Об отмене сообщил Джейсон Шрайер",
+              "Разработчики сосредоточатся на поддержке других подразделений внутри PlayStation Studios"
+            ]
+          },
+          "card": {
+            "importance": 7,
+            "score": 56,
+            "duplicate_score": 100,
+            "decision": "reject",
+            "topic": "Sony отменила разработку мультиплеерного шутера Fairgames от Haven Studios, анонсированного в 2023 году.",
+            "facts": [
+              "Об отмене сообщил Джейсон Шрайер",
+              "Разработчики сосредоточатся на поддержке других подразделений внутри PlayStation Studios"
+            ],
+            "category": "releases",
+            "impact": 4,
+            "reach": 2,
+            "urgency": 1,
+            "status": "duplicate",
+            "matched_post_id": "archive-20",
+            "new_fact": null,
+            "reason": "В архиве уже есть пост с тем же событием и ключевым фактом: отмена Fairgames от Haven Studios."
+          },
+          "outcome": "ok",
+          "draft": {
+            "headline": "Sony закрыла шутер Fairgames",
+            "rewritten_text": "<b>Джейсон Шрайер сообщает</b>, что Sony отменила мультиплеерный шутер Fairgames от Haven Studios. Проект был анонсирован в 2023 году. Теперь разработчики, по его данным, сосредоточатся на поддержке других подразделений внутри PlayStation Studios.",
+            "visible_chars": 240
+          },
+          "seconds": 8.9394,
+          "calls": 2,
+          "calls_with_usage": 2,
+          "tokens": 2789,
+          "reported_tokens": 2789,
+          "models": [
+            "deepseek-v4.1-flash-1017"
+          ],
+          "archive_ids": [
+            "archive-01",
+            "archive-02",
+            "archive-03",
+            "archive-04",
+            "archive-05",
+            "archive-06",
+            "archive-07",
+            "archive-08",
+            "archive-09",
+            "archive-10",
+            "archive-11",
+            "archive-12",
+            "archive-13",
+            "archive-14",
+            "archive-15",
+            "archive-16",
+            "archive-17",
+            "archive-18",
+            "archive-19",
+            "archive-20"
+          ]
+        }
+      },
+      "editorial_reference": {
+        "post_id": "581776",
+        "fact_kind": "claim",
+        "main_fact": "Джейсон Шрайер сообщил об отмене разработки Fairgames.",
+        "critical_details": [
+          "Атрибуция Шрайеру, без заявления об официальном подтверждении Sony"
+        ]
+      }
+    },
+    {
+      "post_id": "581777",
+      "reference": {
+        "importance": 4,
+        "score": 32,
+        "duplicate_score": 0,
+        "decision": "reject",
+        "topic": "PlayStation Store исполняется 20 лет",
+        "category": "industry",
+        "impact": 0,
+        "reach": 3,
+        "urgency": 1,
+        "status": "new",
+        "matched_post_id": null,
+        "new_fact": null,
+        "reason": "Юбилей магазина, без новых изменений для игроков."
+      },
+      "runs": {
+        "sequential": {
+          "analysis": {
+            "main_fact": "PlayStation Store отмечает двадцатилетие: сервис цифровой дистрибуции запустили ещё во времена консоли PS3.",
+            "fact_kind": "event",
+            "attribution": null,
+            "evidence": "PlayStation Store исполняется 20 лет\n\nСервис цифровой дистрибуции отмечает двадцатилетие. Его запустили еще во времена консоли PS3.",
+            "must_keep": [
+              "Сервис цифровой дистрибуции отмечает двадцатилетие",
+              "Запуск состоялся во времена консоли PS3"
+            ]
+          },
+          "card": {
+            "importance": 6,
+            "score": 48,
+            "duplicate_score": 0,
+            "decision": "reject",
+            "topic": "PlayStation Store отмечает двадцатилетие: сервис цифровой дистрибуции запустили ещё во времена консоли PS3.",
+            "facts": [
+              "Сервис цифровой дистрибуции отмечает двадцатилетие",
+              "Запуск состоялся во времена консоли PS3"
+            ],
+            "category": "industry",
+            "impact": 2,
+            "reach": 3,
+            "urgency": 1,
+            "status": "new",
+            "matched_post_id": null,
+            "new_fact": null,
+            "reason": "В архиве нет постов о годовщине PlayStation Store; темы о Sony и PlayStation касаются других событий."
+          },
+          "outcome": "ok",
+          "draft": {
+            "headline": "PlayStation Store отмечает 20 лет",
+            "rewritten_text": "Сервис цифровой дистрибуции PlayStation Store отмечает двадцатилетие. Как сообщается, запуск состоялся ещё во времена консоли PS3.",
+            "visible_chars": 130
+          },
+          "seconds": 7.4022,
+          "calls": 2,
+          "calls_with_usage": 2,
+          "tokens": 2642,
+          "reported_tokens": 2642,
+          "models": [
+            "deepseek-v4.1-flash-1017"
+          ],
+          "archive_ids": [
+            "archive-01",
+            "archive-02",
+            "archive-03",
+            "archive-04",
+            "archive-05",
+            "archive-06",
+            "archive-07",
+            "archive-08",
+            "archive-09",
+            "archive-10",
+            "archive-11",
+            "archive-12",
+            "archive-13",
+            "archive-14",
+            "archive-15",
+            "archive-16",
+            "archive-17",
+            "archive-18",
+            "archive-19",
+            "archive-20"
+          ]
+        },
+        "one_shot": {
+          "analysis": {
+            "main_fact": "PlayStation Store отмечает двадцатилетие; сервис запустили во времена консоли PS3.",
+            "fact_kind": "event",
+            "attribution": null,
+            "evidence": "PlayStation Store исполняется 20 лет\n\nСервис цифровой дистрибуции отмечает двадцатилетие. Его запустили еще во времена консоли PS3.",
+            "must_keep": [
+              "Сервис цифровой дистрибуции отмечает двадцатилетие",
+              "Запуск состоялся во времена PS3"
+            ]
+          },
+          "card": {
+            "importance": 4,
+            "score": 32,
+            "duplicate_score": 25,
+            "decision": "reject",
+            "topic": "PlayStation Store отмечает двадцатилетие; сервис запустили во времена консоли PS3.",
+            "facts": [
+              "Сервис цифровой дистрибуции отмечает двадцатилетие",
+              "Запуск состоялся во времена PS3"
+            ],
+            "category": "industry",
+            "impact": 1,
+            "reach": 2,
+            "urgency": 1,
+            "status": "related",
+            "matched_post_id": "archive-17",
+            "new_fact": null,
+            "reason": "Оба поста о PlayStation Store, но темы разные: юбилей сервиса против изменений в раздаче цифровых игр."
+          },
+          "outcome": "ok",
+          "draft": {
+            "headline": "PlayStation Store отмечает 20 лет",
+            "rewritten_text": "<b>PlayStation Store</b> отмечает двадцатилетие. Цифровой сервис дистрибуции запустили еще во времена консоли <b>PS3</b>. За два десятилетия магазин прошел путь от приставки третьего поколения до нынешних платформ.",
+            "visible_chars": 200
+          },
+          "seconds": 36.5683,
+          "calls": 1,
+          "calls_with_usage": 1,
+          "tokens": 2320,
+          "reported_tokens": 2320,
+          "models": [
+            "deepseek-v4.1-flash-1017"
+          ],
+          "archive_ids": [
+            "archive-01",
+            "archive-02",
+            "archive-03",
+            "archive-04",
+            "archive-05",
+            "archive-06",
+            "archive-07",
+            "archive-08",
+            "archive-09",
+            "archive-10",
+            "archive-11",
+            "archive-12",
+            "archive-13",
+            "archive-14",
+            "archive-15",
+            "archive-16",
+            "archive-17",
+            "archive-18",
+            "archive-19",
+            "archive-20"
+          ]
+        }
+      },
+      "editorial_reference": {
+        "post_id": "581777",
+        "fact_kind": "event",
+        "main_fact": "Цифровому магазину PlayStation Store исполнилось 20 лет.",
+        "critical_details": [
+          "Двадцатилетие относится к магазину. Сервис запустили во времена PS3."
+        ]
+      }
+    },
+    {
+      "post_id": "581778",
+      "reference": {
+        "importance": 5,
+        "score": 40,
+        "duplicate_score": 25,
+        "decision": "reject",
+        "topic": "Поставки PlayStation 5 превысили 100 миллионов штук",
+        "category": "industry",
+        "impact": 1,
+        "reach": 3,
+        "urgency": 1,
+        "status": "related",
+        "matched_post_id": "archive-05",
+        "new_fact": null,
+        "reason": "Отгрузки PS5 и финансовые показатели Sony относятся к разным событиям."
+      },
+      "runs": {
+        "one_shot": {
+          "analysis": {
+            "main_fact": "Поставки PlayStation 5 превысили 100 миллионов штук примерно за шесть лет после запуска приставки.",
+            "fact_kind": "event",
+            "attribution": null,
+            "evidence": "Поставки PlayStation 5 превысили 100 миллионов штук\n\nЭтой отметки Sony достигла примерно за шесть лет после запуска приставки. На конец сентября показатель составлял 97,9 миллиона устройств, после чего за следующие сорок дней компания отгрузила более 2,1 миллиона систем.",
+            "must_keep": [
+              "Речь об отгрузках ритейлерам, а не о продажах игрокам",
+              "Точное число купленных пользователями консолей Sony не раскрывает",
+              "На конец сентября было 97,9 млн устройств"
+            ]
+          },
+          "card": {
+            "importance": 6,
+            "score": 48,
+            "duplicate_score": 25,
+            "decision": "reject",
+            "topic": "Поставки PlayStation 5 превысили 100 миллионов штук примерно за шесть лет после запуска приставки.",
+            "facts": [
+              "Речь об отгрузках ритейлерам, а не о продажах игрокам",
+              "Точное число купленных пользователями консолей Sony не раскрывает",
+              "На конец сентября было 97,9 млн устройств"
+            ],
+            "category": "industry",
+            "impact": 2,
+            "reach": 3,
+            "urgency": 1,
+            "status": "related",
+            "matched_post_id": "archive-05",
+            "new_fact": null,
+            "reason": "В архиве есть материалы про Sony, но ни один не описывает достижение порога поставок PS5; ближайшая тема — про реакцию Sony на бойкот игроков."
+          },
+          "outcome": "ok",
+          "draft": {
+            "headline": "Поставки PS5 преодолели 100 миллионов",
+            "rewritten_text": "Поставки PlayStation 5 превысили 100 миллионов штук. Этой отметки Sony достигла примерно за шесть лет после запуска приставки. На конец сентября показатель составлял 97,9 миллиона устройств, а за следующие сорок дней компания отгрузила более 2,1 миллиона систем.\n\nРечь идёт об отгрузках ритейлерам, а не о продажах игрокам. Точное число купленных пользователями консолей компания не раскрывает.",
+            "visible_chars": 394
+          },
+          "seconds": 6.5348,
+          "calls": 1,
+          "calls_with_usage": 1,
+          "tokens": 2506,
+          "reported_tokens": 2506,
+          "models": [
+            "deepseek-v4.1-flash-1017"
+          ],
+          "archive_ids": [
+            "archive-01",
+            "archive-02",
+            "archive-03",
+            "archive-04",
+            "archive-05",
+            "archive-06",
+            "archive-07",
+            "archive-08",
+            "archive-09",
+            "archive-10",
+            "archive-11",
+            "archive-12",
+            "archive-13",
+            "archive-14",
+            "archive-15",
+            "archive-16",
+            "archive-17",
+            "archive-18",
+            "archive-19",
+            "archive-20"
+          ]
+        },
+        "sequential": {
+          "analysis": {
+            "main_fact": "Поставки PlayStation 5 превысили 100 миллионов штук примерно за шесть лет после запуска приставки.",
+            "fact_kind": "event",
+            "attribution": null,
+            "evidence": "Поставки PlayStation 5 превысили 100 миллионов штук\n\nЭтой отметки Sony достигла примерно за шесть лет после запуска приставки.",
+            "must_keep": [
+              "Речь идёт об отгрузках ритейлерам, а не о продажах игрокам",
+              "На конец сентября показатель составлял 97,9 миллиона устройств",
+              "Точное число купленных пользователями консолей компания не раскрывает"
+            ]
+          },
+          "card": {
+            "importance": 6,
+            "score": 48,
+            "duplicate_score": 25,
+            "decision": "reject",
+            "topic": "Поставки PlayStation 5 превысили 100 миллионов штук примерно за шесть лет после запуска приставки.",
+            "facts": [
+              "Речь идёт об отгрузках ритейлерам, а не о продажах игрокам",
+              "На конец сентября показатель составлял 97,9 миллиона устройств",
+              "Точное число купленных пользователями консолей компания не раскрывает"
+            ],
+            "category": "industry",
+            "impact": 2,
+            "reach": 3,
+            "urgency": 1,
+            "status": "related",
+            "matched_post_id": "archive-05",
+            "new_fact": null,
+            "reason": "В архиве есть темы о Sony и её продуктах, включая заметку о бойкоте игроков, но ни одна не описывает достижение порога поставок PS5, поэтому это другое событие той же компании."
+          },
+          "outcome": "ok",
+          "draft": {
+            "headline": "Поставки PS5 превысили 100 миллионов",
+            "rewritten_text": "<b>Sony отгрузила ритейлерам более 100 миллионов PlayStation 5</b> примерно за шесть лет после запуска приставки. На конец сентября показатель составлял 97,9 миллиона устройств, а за следующие сорок дней компания отгрузила ещё более 2,1 миллиона систем.\n\nРечь идёт именно об отгрузках ритейлерам, а не о продажах игрокам. Точное число купленных пользователями консолей компания не раскрывает.",
+            "visible_chars": 385
+          },
+          "seconds": 9.9768,
+          "calls": 2,
+          "calls_with_usage": 2,
+          "tokens": 2932,
+          "reported_tokens": 2932,
+          "models": [
+            "deepseek-v4.1-flash-1017"
+          ],
+          "archive_ids": [
+            "archive-01",
+            "archive-02",
+            "archive-03",
+            "archive-04",
+            "archive-05",
+            "archive-06",
+            "archive-07",
+            "archive-08",
+            "archive-09",
+            "archive-10",
+            "archive-11",
+            "archive-12",
+            "archive-13",
+            "archive-14",
+            "archive-15",
+            "archive-16",
+            "archive-17",
+            "archive-18",
+            "archive-19",
+            "archive-20"
+          ]
+        }
+      },
+      "editorial_reference": {
+        "post_id": "581778",
+        "fact_kind": "event",
+        "main_fact": "Поставки PlayStation 5 ритейлерам превысили 100 млн устройств.",
+        "critical_details": [
+          "100 млн относятся к отгрузкам ритейлерам, а не к продажам покупателям"
+        ]
+      }
+    },
+    {
+      "post_id": "581779",
+      "reference": {
+        "importance": 4,
+        "score": 32,
+        "duplicate_score": 0,
+        "decision": "reject",
+        "topic": "METRO 2039 собрала два миллиона вишлистов",
+        "category": "industry",
+        "impact": 1,
+        "reach": 2,
+        "urgency": 1,
+        "status": "new",
+        "matched_post_id": null,
+        "new_fact": null,
+        "reason": "Главный факт — два миллиона добавлений в список желаемого."
+      },
+      "runs": {
+        "sequential": {
+          "analysis": {
+            "main_fact": "METRO 2039 собрала два миллиона вишлистов, а релиз намечен на 4 февраля 2027 года.",
+            "fact_kind": "claim",
+            "attribution": "Embracer Group",
+            "evidence": "METRO 2039 собрала два миллиона вишлистов\n\nEmbracer Group поделилась первыми успехами шутера. Коллекционные издания раскупили всего за неделю, а релиз на PS5 и других платформах намечен на 4 февраля 2027 года без русского перевода.",
+            "must_keep": [
+              "Коллекционные издания раскупили за неделю.",
+              "Релиз на PS5 и других платформах намечен на 4 февраля 2027 года.",
+              "Игра выйдет без русского перевода."
+            ]
+          },
+          "card": {
+            "importance": 6,
+            "score": 48,
+            "duplicate_score": 0,
+            "decision": "reject",
+            "topic": "METRO 2039 собрала два миллиона вишлистов, а релиз намечен на 4 февраля 2027 года.",
+            "facts": [
+              "Коллекционные издания раскупили за неделю.",
+              "Релиз на PS5 и других платформах намечен на 4 февраля 2027 года.",
+              "Игра выйдет без русского перевода."
+            ],
+            "category": "releases",
+            "impact": 3,
+            "reach": 2,
+            "urgency": 1,
+            "status": "new",
+            "matched_post_id": null,
+            "new_fact": null,
+            "reason": "В архиве нет тем про METRO 2039 или Embracer Group; ближайшие по смыслу посты касаются других игр и компаний."
+          },
+          "outcome": "ok",
+          "draft": {
+            "headline": "METRO 2039 набрала два миллиона вишлистов",
+            "rewritten_text": "<b>Embracer Group</b> сообщила о первых результатах METRO 2039: шутер собрал два миллиона вишлистов. Коллекционные издания разобрали всего за неделю.\n\nПо данным компании, релиз на PS5 и других платформах намечен на 4 февраля 2027 года. Русского перевода в игре не будет.",
+            "visible_chars": 263
+          },
+          "seconds": 9.366,
+          "calls": 2,
+          "calls_with_usage": 2,
+          "tokens": 2908,
+          "reported_tokens": 2908,
+          "models": [
+            "deepseek-v4.1-flash-1017"
+          ],
+          "archive_ids": [
+            "archive-01",
+            "archive-02",
+            "archive-03",
+            "archive-04",
+            "archive-05",
+            "archive-06",
+            "archive-07",
+            "archive-08",
+            "archive-09",
+            "archive-10",
+            "archive-11",
+            "archive-12",
+            "archive-13",
+            "archive-14",
+            "archive-15",
+            "archive-16",
+            "archive-17",
+            "archive-18",
+            "archive-19",
+            "archive-20"
+          ]
+        },
+        "one_shot": {
+          "analysis": {
+            "main_fact": "METRO 2039 собрала два миллиона вишлистов, а Embracer Group сообщила, что коллекционные издания раскупили за неделю.",
+            "fact_kind": "event",
+            "attribution": null,
+            "evidence": "METRO 2039 собрала два миллиона вишлистов\n\nEmbracer Group поделилась первыми успехами шутера. Коллекционные издания раскупили всего за неделю, а релиз на PS5 и других платформах намечен на 4 февраля 2027 года без русского перевода.",
+            "must_keep": [
+              "коллекционные издания раскупили за неделю",
+              "релиз намечен без русского перевода",
+              "два миллиона вишлистов"
+            ]
+          },
+          "card": {
+            "importance": 5,
+            "score": 40,
+            "duplicate_score": 0,
+            "decision": "reject",
+            "topic": "METRO 2039 собрала два миллиона вишлистов, а Embracer Group сообщила, что коллекционные издания раскупили за неделю.",
+            "facts": [
+              "коллекционные издания раскупили за неделю",
+              "релиз намечен без русского перевода",
+              "два миллиона вишлистов"
+            ],
+            "category": "releases",
+            "impact": 2,
+            "reach": 2,
+            "urgency": 1,
+            "status": "new",
+            "matched_post_id": null,
+            "new_fact": null,
+            "reason": "В архиве нет тем про METRO 2039 или Embracer Group."
+          },
+          "outcome": "ok",
+          "draft": {
+            "headline": "METRO 2039 набрала два миллиона вишлистов",
+            "rewritten_text": "Шутер METRO 2039 собрал два миллиона вишлистов. По данным Embracer Group, коллекционные издания игры раскупили всего за неделю. Релиз на PS5 и других платформах намечен на 4 февраля 2027 года, русского перевода не будет.",
+            "visible_chars": 220
+          },
+          "seconds": 5.839,
+          "calls": 1,
+          "calls_with_usage": 1,
+          "tokens": 2373,
+          "reported_tokens": 2373,
+          "models": [
+            "deepseek-v4.1-flash-1017"
+          ],
+          "archive_ids": [
+            "archive-01",
+            "archive-02",
+            "archive-03",
+            "archive-04",
+            "archive-05",
+            "archive-06",
+            "archive-07",
+            "archive-08",
+            "archive-09",
+            "archive-10",
+            "archive-11",
+            "archive-12",
+            "archive-13",
+            "archive-14",
+            "archive-15",
+            "archive-16",
+            "archive-17",
+            "archive-18",
+            "archive-19",
+            "archive-20"
+          ]
+        }
+      },
+      "editorial_reference": {
+        "post_id": "581779",
+        "fact_kind": "event",
+        "main_fact": "METRO 2039 собрала два миллиона добавлений в списки желаемого.",
+        "critical_details": [
+          "Два миллиона добавлений в списки желаемого, не копий или предзаказов",
+          "Если упомянут релиз, дата 4 февраля 2027 года запланирована"
+        ]
+      }
+    },
+    {
+      "post_id": "581780",
+      "reference": {
+        "importance": 4,
+        "score": 32,
+        "duplicate_score": 0,
+        "decision": "reject",
+        "topic": "PlayStation 3 исполнилось двадцать лет",
+        "category": "industry",
+        "impact": 0,
+        "reach": 3,
+        "urgency": 1,
+        "status": "new",
+        "matched_post_id": null,
+        "new_fact": null,
+        "reason": "Юбилей PS3 и исторический контекст."
+      },
+      "runs": {
+        "one_shot": {
+          "analysis": {
+            "main_fact": "Со дня выхода PlayStation 3 в Японии прошло двадцать лет; за первые сутки там было продано 81 тысяча приставок, а общий тираж консоли превысил 87 миллионов устройств.",
+            "fact_kind": "event",
+            "attribution": null,
+            "evidence": "PlayStation 3 исполнилось двадцать лет\n\nРовно 81 тысячу приставок раскупили в Японии всего за первые сутки после старта 11 ноября 2006 года. Общий тираж PS3 в итоге превысил 87 миллионов устройств.",
+            "must_keep": [
+              "за первые сутки в Японии раскупили 81 тысячу приставок",
+              "общий тираж PS3 превысил 87 миллионов устройств",
+              "с PS3 игроки впервые получили PSN и PS Store"
+            ]
+          },
+          "card": {
+            "importance": 5,
+            "score": 40,
+            "duplicate_score": 0,
+            "decision": "reject",
+            "topic": "Со дня выхода PlayStation 3 в Японии прошло двадцать лет; за первые сутки там было продано 81 тысяча приставок, а общий тираж консоли превысил 87 миллионов устройств.",
+            "facts": [
+              "за первые сутки в Японии раскупили 81 тысячу приставок",
+              "общий тираж PS3 превысил 87 миллионов устройств",
+              "с PS3 игроки впервые получили PSN и PS Store"
+            ],
+            "category": "industry",
+            "impact": 1,
+            "reach": 3,
+            "urgency": 1,
+            "status": "new",
+            "matched_post_id": null,
+            "new_fact": null,
+            "reason": "В архиве нет постов про юбилей PS3 или её продажи; другие темы касаются иных событий Sony и игр."
+          },
+          "outcome": "ok",
+          "draft": {
+            "headline": "PlayStation 3 исполнилось двадцать лет",
+            "rewritten_text": "Со старта PlayStation 3 в Японии прошло двадцать лет. Как напоминает источник, за первые сутки там раскупили 81 тысячу приставок, а общий тираж консоли в итоге превысил 87 миллионов устройств. Именно с PS3 игроки впервые получили сервисы PSN и PS Store.",
+            "visible_chars": 253
+          },
+          "seconds": 5.2926,
+          "calls": 1,
+          "calls_with_usage": 1,
+          "tokens": 2433,
+          "reported_tokens": 2433,
+          "models": [
+            "deepseek-v4.1-flash-1017"
+          ],
+          "archive_ids": [
+            "archive-01",
+            "archive-02",
+            "archive-03",
+            "archive-04",
+            "archive-05",
+            "archive-06",
+            "archive-07",
+            "archive-08",
+            "archive-09",
+            "archive-10",
+            "archive-11",
+            "archive-12",
+            "archive-13",
+            "archive-14",
+            "archive-15",
+            "archive-16",
+            "archive-17",
+            "archive-18",
+            "archive-19",
+            "archive-20"
+          ]
+        },
+        "sequential": {
+          "analysis": {
+            "main_fact": "PlayStation 3 исполнилось двадцать лет.",
+            "fact_kind": "event",
+            "attribution": null,
+            "evidence": "PlayStation 3 исполнилось двадцать лет",
+            "must_keep": [
+              "Ровно 81 тысячу приставок раскупили в Японии всего за первые сутки после старта 11 ноября 2006 года",
+              "Общий тираж PS3 в итоге превысил 87 миллионов устройств",
+              "Именно с этой консолью игроки впервые получили сервисы PSN и PS Store"
+            ]
+          },
+          "card": {
+            "importance": 4,
+            "score": 32,
+            "duplicate_score": 0,
+            "decision": "reject",
+            "topic": "PlayStation 3 исполнилось двадцать лет.",
+            "facts": [
+              "Ровно 81 тысячу приставок раскупили в Японии всего за первые сутки после старта 11 ноября 2006 года",
+              "Общий тираж PS3 в итоге превысил 87 миллионов устройств",
+              "Именно с этой консолью игроки впервые получили сервисы PSN и PS Store"
+            ],
+            "category": "industry",
+            "impact": 1,
+            "reach": 2,
+            "urgency": 1,
+            "status": "new",
+            "matched_post_id": null,
+            "new_fact": null,
+            "reason": "В архиве нет постов о PS3 или её годовщине; другие темы про Sony касаются иных событий."
+          },
+          "outcome": "ok",
+          "draft": {
+            "headline": "PlayStation 3 исполнилось двадцать лет",
+            "rewritten_text": "<b>PlayStation 3 исполнилось двадцать лет.</b> В Японии за первые сутки после старта 11 ноября 2006 года раскупили ровно 81 тысячу приставок. Общий тираж консоли в итоге превысил 87 миллионов устройств. Именно с PS3 игроки впервые получили сервисы PSN и PS Store.",
+            "visible_chars": 256
+          },
+          "seconds": 71.4102,
+          "calls": 2,
+          "calls_with_usage": 2,
+          "tokens": 2757,
+          "reported_tokens": 2757,
+          "models": [
+            "deepseek-v4.1-flash-1017"
+          ],
+          "archive_ids": [
+            "archive-01",
+            "archive-02",
+            "archive-03",
+            "archive-04",
+            "archive-05",
+            "archive-06",
+            "archive-07",
+            "archive-08",
+            "archive-09",
+            "archive-10",
+            "archive-11",
+            "archive-12",
+            "archive-13",
+            "archive-14",
+            "archive-15",
+            "archive-16",
+            "archive-17",
+            "archive-18",
+            "archive-19",
+            "archive-20"
+          ]
+        }
+      },
+      "editorial_reference": {
+        "post_id": "581780",
+        "fact_kind": "event",
+        "main_fact": "Исполнилось 20 лет с запуска PlayStation 3 в Японии.",
+        "critical_details": [
+          "11 ноября 2006 года относится к старту продаж в Японии.",
+          "Если упомянуты продажи за первые сутки, 81 тысяча относится к Японии."
+        ]
+      }
+    },
+    {
+      "post_id": "581781",
+      "reference": null,
+      "runs": {
+        "sequential": {
+          "outcome": "no_text",
+          "seconds": 0.0,
+          "calls": 0,
+          "calls_with_usage": 0,
+          "tokens": 0,
+          "reported_tokens": 0,
+          "models": [],
+          "archive_ids": [
+            "archive-01",
+            "archive-02",
+            "archive-03",
+            "archive-04",
+            "archive-05",
+            "archive-06",
+            "archive-07",
+            "archive-08",
+            "archive-09",
+            "archive-10",
+            "archive-11",
+            "archive-12",
+            "archive-13",
+            "archive-14",
+            "archive-15",
+            "archive-16",
+            "archive-17",
+            "archive-18",
+            "archive-19",
+            "archive-20"
+          ]
+        },
+        "one_shot": {
+          "outcome": "no_text",
+          "seconds": 0.0,
+          "calls": 0,
+          "calls_with_usage": 0,
+          "tokens": 0,
+          "reported_tokens": 0,
+          "models": [],
+          "archive_ids": [
+            "archive-01",
+            "archive-02",
+            "archive-03",
+            "archive-04",
+            "archive-05",
+            "archive-06",
+            "archive-07",
+            "archive-08",
+            "archive-09",
+            "archive-10",
+            "archive-11",
+            "archive-12",
+            "archive-13",
+            "archive-14",
+            "archive-15",
+            "archive-16",
+            "archive-17",
+            "archive-18",
+            "archive-19",
+            "archive-20"
+          ]
+        }
+      },
+      "editorial_reference": null
+    },
+    {
+      "post_id": "581782",
+      "reference": null,
+      "runs": {
+        "one_shot": {
+          "outcome": "no_text",
+          "seconds": 0.0,
+          "calls": 0,
+          "calls_with_usage": 0,
+          "tokens": 0,
+          "reported_tokens": 0,
+          "models": [],
+          "archive_ids": [
+            "archive-01",
+            "archive-02",
+            "archive-03",
+            "archive-04",
+            "archive-05",
+            "archive-06",
+            "archive-07",
+            "archive-08",
+            "archive-09",
+            "archive-10",
+            "archive-11",
+            "archive-12",
+            "archive-13",
+            "archive-14",
+            "archive-15",
+            "archive-16",
+            "archive-17",
+            "archive-18",
+            "archive-19",
+            "archive-20"
+          ]
+        },
+        "sequential": {
+          "outcome": "no_text",
+          "seconds": 0.0,
+          "calls": 0,
+          "calls_with_usage": 0,
+          "tokens": 0,
+          "reported_tokens": 0,
+          "models": [],
+          "archive_ids": [
+            "archive-01",
+            "archive-02",
+            "archive-03",
+            "archive-04",
+            "archive-05",
+            "archive-06",
+            "archive-07",
+            "archive-08",
+            "archive-09",
+            "archive-10",
+            "archive-11",
+            "archive-12",
+            "archive-13",
+            "archive-14",
+            "archive-15",
+            "archive-16",
+            "archive-17",
+            "archive-18",
+            "archive-19",
+            "archive-20"
+          ]
+        }
+      },
+      "editorial_reference": null
+    },
+    {
+      "post_id": "581783",
+      "reference": null,
+      "runs": {
+        "sequential": {
+          "outcome": "no_text",
+          "seconds": 0.0,
+          "calls": 0,
+          "calls_with_usage": 0,
+          "tokens": 0,
+          "reported_tokens": 0,
+          "models": [],
+          "archive_ids": [
+            "archive-01",
+            "archive-02",
+            "archive-03",
+            "archive-04",
+            "archive-05",
+            "archive-06",
+            "archive-07",
+            "archive-08",
+            "archive-09",
+            "archive-10",
+            "archive-11",
+            "archive-12",
+            "archive-13",
+            "archive-14",
+            "archive-15",
+            "archive-16",
+            "archive-17",
+            "archive-18",
+            "archive-19",
+            "archive-20"
+          ]
+        },
+        "one_shot": {
+          "outcome": "no_text",
+          "seconds": 0.0,
+          "calls": 0,
+          "calls_with_usage": 0,
+          "tokens": 0,
+          "reported_tokens": 0,
+          "models": [],
+          "archive_ids": [
+            "archive-01",
+            "archive-02",
+            "archive-03",
+            "archive-04",
+            "archive-05",
+            "archive-06",
+            "archive-07",
+            "archive-08",
+            "archive-09",
+            "archive-10",
+            "archive-11",
+            "archive-12",
+            "archive-13",
+            "archive-14",
+            "archive-15",
+            "archive-16",
+            "archive-17",
+            "archive-18",
+            "archive-19",
+            "archive-20"
+          ]
+        }
+      },
+      "editorial_reference": null
+    },
+    {
+      "post_id": "581784",
+      "reference": {
+        "importance": 5,
+        "score": 40,
+        "duplicate_score": 0,
+        "decision": "reject",
+        "topic": "Бесплатный пролог 007 First Light на PS5",
+        "category": "releases",
+        "impact": 2,
+        "reach": 2,
+        "urgency": 1,
+        "status": "new",
+        "matched_post_id": null,
+        "new_fact": null,
+        "reason": "Появился доступ к бесплатному прологу для аудитории одной игры."
+      },
+      "runs": {
+        "one_shot": {
+          "analysis": {
+            "main_fact": "В PS Store стал доступен бесплатный набор Free Starter Pack с вступительной главой 007 First Light, прогресс из которой переносится в полную версию.",
+            "fact_kind": "event",
+            "attribution": null,
+            "evidence": "В цифровом магазине PS Store стал доступен набор Free Starter Pack. Игроки могут опробовать вступительную главу шпионского экшена, сохранив весь накопленный прогресс для полной версии.",
+            "must_keep": [
+              "набор называется Free Starter Pack",
+              "доступна вступительная глава",
+              "прогресс переносится в полную версию"
+            ]
+          },
+          "card": {
+            "importance": 5,
+            "score": 40,
+            "duplicate_score": 0,
+            "decision": "reject",
+            "topic": "В PS Store стал доступен бесплатный набор Free Starter Pack с вступительной главой 007 First Light, прогресс из которой переносится в полную версию.",
+            "facts": [
+              "набор называется Free Starter Pack",
+              "доступна вступительная глава",
+              "прогресс переносится в полную версию"
+            ],
+            "category": "releases",
+            "impact": 2,
+            "reach": 2,
+            "urgency": 1,
+            "status": "new",
+            "matched_post_id": null,
+            "new_fact": null,
+            "reason": "В архиве нет тем про 007 First Light или бесплатные прологи; совпадений по игре, серии или компании нет."
+          },
+          "outcome": "ok",
+          "draft": {
+            "headline": "Бесплатный пролог 007 First Light в PS Store",
+            "rewritten_text": "В PS Store появился бесплатный набор Free Starter Pack для шпионского экшена 007 First Light. Он открывает вступительную главу игры, а накопленный прогресс можно перенести в полную версию.",
+            "visible_chars": 188
+          },
+          "seconds": 76.22,
+          "calls": 1,
+          "calls_with_usage": 1,
+          "tokens": 2353,
+          "reported_tokens": 2353,
+          "models": [
+            "deepseek-v4.1-flash-1017"
+          ],
+          "archive_ids": [
+            "archive-01",
+            "archive-02",
+            "archive-03",
+            "archive-04",
+            "archive-05",
+            "archive-06",
+            "archive-07",
+            "archive-08",
+            "archive-09",
+            "archive-10",
+            "archive-11",
+            "archive-12",
+            "archive-13",
+            "archive-14",
+            "archive-15",
+            "archive-16",
+            "archive-17",
+            "archive-18",
+            "archive-19",
+            "archive-20"
+          ]
+        },
+        "sequential": {
+          "analysis": {
+            "main_fact": "В PS Store стал доступен бесплатный набор Free Starter Pack с вступительной главой 007 First Light, прогресс из которой переносится в полную версию.",
+            "fact_kind": "event",
+            "attribution": null,
+            "evidence": "В цифровом магазине PS Store стал доступен набор Free Starter Pack. Игроки могут опробовать вступительную главу шпионского экшена, сохранив весь накопленный прогресс для полной версии.",
+            "must_keep": [
+              "Набор называется Free Starter Pack",
+              "Доступна вступительная глава",
+              "Прогресс сохраняется для полной версии"
+            ]
+          },
+          "card": {
+            "importance": 5,
+            "score": 40,
+            "duplicate_score": 0,
+            "decision": "reject",
+            "topic": "В PS Store стал доступен бесплатный набор Free Starter Pack с вступительной главой 007 First Light, прогресс из которой переносится в полную версию.",
+            "facts": [
+              "Набор называется Free Starter Pack",
+              "Доступна вступительная глава",
+              "Прогресс сохраняется для полной версии"
+            ],
+            "category": "releases",
+            "impact": 2,
+            "reach": 2,
+            "urgency": 1,
+            "status": "new",
+            "matched_post_id": null,
+            "new_fact": null,
+            "reason": "В архиве нет тем про 007 First Light или его демоверсию."
+          },
+          "outcome": "ok",
+          "draft": {
+            "headline": "Бесплатный пролог 007 First Light в PS Store",
+            "rewritten_text": "В PS Store появился набор <b>Free Starter Pack</b> для шпионского экшена 007 First Light. Он даёт доступ к вступительной главе игры. Прогресс, накопленный в бесплатной версии, сохранится и перенесётся в полную версию.",
+            "visible_chars": 210
+          },
+          "seconds": 12.8718,
+          "calls": 2,
+          "calls_with_usage": 2,
+          "tokens": 2758,
+          "reported_tokens": 2758,
+          "models": [
+            "deepseek-v4.1-flash-1017"
+          ],
+          "archive_ids": [
+            "archive-01",
+            "archive-02",
+            "archive-03",
+            "archive-04",
+            "archive-05",
+            "archive-06",
+            "archive-07",
+            "archive-08",
+            "archive-09",
+            "archive-10",
+            "archive-11",
+            "archive-12",
+            "archive-13",
+            "archive-14",
+            "archive-15",
+            "archive-16",
+            "archive-17",
+            "archive-18",
+            "archive-19",
+            "archive-20"
+          ]
+        }
+      },
+      "editorial_reference": {
+        "post_id": "581784",
+        "fact_kind": "event",
+        "main_fact": "На PS5 доступен бесплатный пролог 007 First Light.",
+        "critical_details": [
+          "Бесплатна вступительная глава, а не полная игра",
+          "Прогресс переносится в полную версию"
+        ]
+      }
+    },
+    {
+      "post_id": "581785",
+      "reference": null,
+      "runs": {
+        "sequential": {
+          "outcome": "no_text",
+          "seconds": 0.0,
+          "calls": 0,
+          "calls_with_usage": 0,
+          "tokens": 0,
+          "reported_tokens": 0,
+          "models": [],
+          "archive_ids": [
+            "archive-01",
+            "archive-02",
+            "archive-03",
+            "archive-04",
+            "archive-05",
+            "archive-06",
+            "archive-07",
+            "archive-08",
+            "archive-09",
+            "archive-10",
+            "archive-11",
+            "archive-12",
+            "archive-13",
+            "archive-14",
+            "archive-15",
+            "archive-16",
+            "archive-17",
+            "archive-18",
+            "archive-19",
+            "archive-20"
+          ]
+        },
+        "one_shot": {
+          "outcome": "no_text",
+          "seconds": 0.0,
+          "calls": 0,
+          "calls_with_usage": 0,
+          "tokens": 0,
+          "reported_tokens": 0,
+          "models": [],
+          "archive_ids": [
+            "archive-01",
+            "archive-02",
+            "archive-03",
+            "archive-04",
+            "archive-05",
+            "archive-06",
+            "archive-07",
+            "archive-08",
+            "archive-09",
+            "archive-10",
+            "archive-11",
+            "archive-12",
+            "archive-13",
+            "archive-14",
+            "archive-15",
+            "archive-16",
+            "archive-17",
+            "archive-18",
+            "archive-19",
+            "archive-20"
+          ]
+        }
+      },
+      "editorial_reference": null
+    },
+    {
+      "post_id": "581786",
+      "reference": {
+        "importance": 5,
+        "score": 40,
+        "duplicate_score": 0,
+        "decision": "reject",
+        "topic": "Стала доступна демоверсия 007 First Light",
+        "category": "releases",
+        "impact": 2,
+        "reach": 2,
+        "urgency": 1,
+        "status": "new",
+        "matched_post_id": null,
+        "new_fact": null,
+        "reason": "Пролог 007 First Light ранее ушёл в отсев по баллам и не вошёл в окно."
+      },
+      "runs": {
+        "one_shot": {
+          "analysis": {
+            "main_fact": "В цифровых магазинах стала доступна бесплатная демоверсия 007 First Light с первой миссией.",
+            "fact_kind": "event",
+            "attribution": null,
+            "evidence": "В цифровых магазинах появилась бесплатная демоверсия 007 First Light. Все желающие могут оценить проект и пройти первую миссию.",
+            "must_keep": [
+              "демоверсия бесплатная",
+              "доступна в цифровых магазинах",
+              "в неё входит первая миссия"
+            ]
+          },
+          "card": {
+            "importance": 5,
+            "score": 40,
+            "duplicate_score": 0,
+            "decision": "reject",
+            "topic": "В цифровых магазинах стала доступна бесплатная демоверсия 007 First Light с первой миссией.",
+            "facts": [
+              "демоверсия бесплатная",
+              "доступна в цифровых магазинах",
+              "в неё входит первая миссия"
+            ],
+            "category": "releases",
+            "impact": 2,
+            "reach": 2,
+            "urgency": 1,
+            "status": "new",
+            "matched_post_id": null,
+            "new_fact": null,
+            "reason": "В архиве нет постов про 007 First Light; остальные темы касаются других игр и компаний."
+          },
+          "outcome": "ok",
+          "draft": {
+            "headline": "Вышла демоверсия 007 First Light",
+            "rewritten_text": "В цифровых магазинах появилась бесплатная демоверсия 007 First Light. Как сообщается, все желающие могут оценить проект и пройти первую миссию.",
+            "visible_chars": 143
+          },
+          "seconds": 4.6382,
+          "calls": 1,
+          "calls_with_usage": 1,
+          "tokens": 2289,
+          "reported_tokens": 2289,
+          "models": [
+            "deepseek-v4.1-flash-1017"
+          ],
+          "archive_ids": [
+            "archive-01",
+            "archive-02",
+            "archive-03",
+            "archive-04",
+            "archive-05",
+            "archive-06",
+            "archive-07",
+            "archive-08",
+            "archive-09",
+            "archive-10",
+            "archive-11",
+            "archive-12",
+            "archive-13",
+            "archive-14",
+            "archive-15",
+            "archive-16",
+            "archive-17",
+            "archive-18",
+            "archive-19",
+            "archive-20"
+          ]
+        },
+        "sequential": {
+          "analysis": {
+            "main_fact": "В цифровых магазинах стала доступна бесплатная демоверсия 007 First Light с первой миссией.",
+            "fact_kind": "event",
+            "attribution": null,
+            "evidence": "В цифровых магазинах появилась бесплатная демоверсия 007 First Light. Все желающие могут оценить проект и пройти первую миссию.",
+            "must_keep": [
+              "демоверсия бесплатная",
+              "в ней доступна первая миссия"
+            ]
+          },
+          "card": {
+            "importance": 5,
+            "score": 40,
+            "duplicate_score": 0,
+            "decision": "reject",
+            "topic": "В цифровых магазинах стала доступна бесплатная демоверсия 007 First Light с первой миссией.",
+            "facts": [
+              "демоверсия бесплатная",
+              "в ней доступна первая миссия"
+            ],
+            "category": "releases",
+            "impact": 2,
+            "reach": 2,
+            "urgency": 1,
+            "status": "new",
+            "matched_post_id": null,
+            "new_fact": null,
+            "reason": "В архиве нет тем про 007 First Light или её демоверсию."
+          },
+          "outcome": "ok",
+          "draft": {
+            "headline": "Вышла демоверсия 007 First Light",
+            "rewritten_text": "В цифровых магазинах появилась бесплатная демоверсия 007 First Light. Как сообщается, все желающие могут оценить проект и пройти первую миссию.",
+            "visible_chars": 143
+          },
+          "seconds": 56.5349,
+          "calls": 2,
+          "calls_with_usage": 2,
+          "tokens": 2614,
+          "reported_tokens": 2614,
+          "models": [
+            "deepseek-v4.1-flash-1017"
+          ],
+          "archive_ids": [
+            "archive-01",
+            "archive-02",
+            "archive-03",
+            "archive-04",
+            "archive-05",
+            "archive-06",
+            "archive-07",
+            "archive-08",
+            "archive-09",
+            "archive-10",
+            "archive-11",
+            "archive-12",
+            "archive-13",
+            "archive-14",
+            "archive-15",
+            "archive-16",
+            "archive-17",
+            "archive-18",
+            "archive-19",
+            "archive-20"
+          ]
+        }
+      },
+      "editorial_reference": {
+        "post_id": "581786",
+        "fact_kind": "event",
+        "main_fact": "В цифровых магазинах вышла бесплатная демоверсия 007 First Light.",
+        "critical_details": [
+          "Доступна первая миссия. Исходник не уточняет платформу или перенос прогресса."
+        ]
+      }
+    },
+    {
+      "post_id": "581787",
+      "reference": {
+        "importance": 5,
+        "score": 40,
+        "duplicate_score": 0,
+        "decision": "reject",
+        "topic": "Демоверсия Hellraiser Revival вышла на PS5",
+        "category": "releases",
+        "impact": 2,
+        "reach": 2,
+        "urgency": 1,
+        "status": "new",
+        "matched_post_id": null,
+        "new_fact": null,
+        "reason": "Бесплатная демоверсия конкретного хоррора с русским текстом."
+      },
+      "runs": {
+        "sequential": {
+          "analysis": {
+            "main_fact": "На PS5 вышла демоверсия хоррора Clive Barker’s Hellraiser: Revival с прологом и фрагментом первого эпизода.",
+            "fact_kind": "event",
+            "attribution": null,
+            "evidence": "Демоверсия Hellraiser Revival вышла на PS5\n\nИгрокам открыли доступ к прологу и фрагменту первого эпизода хоррора Clive Barker’s Hellraiser: Revival.",
+            "must_keep": [
+              "Демоверсия доступна бесплатно в магазине консоли",
+              "В пробнике есть русский текстовый перевод",
+              "Подписка PS Plus не требуется"
+            ]
+          },
+          "card": {
+            "importance": 5,
+            "score": 40,
+            "duplicate_score": 0,
+            "decision": "reject",
+            "topic": "На PS5 вышла демоверсия хоррора Clive Barker’s Hellraiser: Revival с прологом и фрагментом первого эпизода.",
+            "facts": [
+              "Демоверсия доступна бесплатно в магазине консоли",
+              "В пробнике есть русский текстовый перевод",
+              "Подписка PS Plus не требуется"
+            ],
+            "category": "releases",
+            "impact": 2,
+            "reach": 2,
+            "urgency": 1,
+            "status": "new",
+            "matched_post_id": null,
+            "new_fact": null,
+            "reason": "В архиве нет тем про Hellraiser: Revival или его демоверсию; остальные записи касаются других игр и компаний."
+          },
+          "outcome": "ok",
+          "draft": {
+            "headline": "Демоверсия Hellraiser Revival на PS5",
+            "rewritten_text": "На PS5 вышла демоверсия хоррора Clive Barker’s Hellraiser: Revival. Игрокам открыли доступ к прологу и фрагменту первого эпизода. Скачать сборку можно бесплатно в магазине консоли, подписка PS Plus не требуется. В пробнике есть русский текстовый перевод.",
+            "visible_chars": 254
+          },
+          "seconds": 138.8541,
+          "calls": 2,
+          "calls_with_usage": 2,
+          "tokens": 2825,
+          "reported_tokens": 2825,
+          "models": [
+            "deepseek-v4.1-flash-1017"
+          ],
+          "archive_ids": [
+            "archive-01",
+            "archive-02",
+            "archive-03",
+            "archive-04",
+            "archive-05",
+            "archive-06",
+            "archive-07",
+            "archive-08",
+            "archive-09",
+            "archive-10",
+            "archive-11",
+            "archive-12",
+            "archive-13",
+            "archive-14",
+            "archive-15",
+            "archive-16",
+            "archive-17",
+            "archive-18",
+            "archive-19",
+            "archive-20"
+          ]
+        },
+        "one_shot": {
+          "analysis": {
+            "main_fact": "Демоверсия Clive Barker’s Hellraiser: Revival стала доступна на PS5.",
+            "fact_kind": "event",
+            "attribution": null,
+            "evidence": "Демоверсия Hellraiser Revival вышла на PS5\n\nИгрокам открыли доступ к прологу и фрагменту первого эпизода хоррора Clive Barker’s Hellraiser: Revival.",
+            "must_keep": [
+              "демоверсия включает пролог и фрагмент первого эпизода",
+              "в пробнике есть русский текстовый перевод",
+              "подписка PS Plus не требуется, сборка бесплатная"
+            ]
+          },
+          "card": {
+            "importance": 4,
+            "score": 32,
+            "duplicate_score": 0,
+            "decision": "reject",
+            "topic": "Демоверсия Clive Barker’s Hellraiser: Revival стала доступна на PS5.",
+            "facts": [
+              "демоверсия включает пролог и фрагмент первого эпизода",
+              "в пробнике есть русский текстовый перевод",
+              "подписка PS Plus не требуется, сборка бесплатная"
+            ],
+            "category": "releases",
+            "impact": 2,
+            "reach": 1,
+            "urgency": 1,
+            "status": "new",
+            "matched_post_id": null,
+            "new_fact": null,
+            "reason": "В архиве нет постов о Hellraiser: Revival; ближайшие темы касаются других игр и релизов."
+          },
+          "outcome": "ok",
+          "draft": {
+            "headline": "Демоверсия Hellraiser: Revival вышла на PS5",
+            "rewritten_text": "На PS5 появилась демоверсия хоррора Clive Barker’s Hellraiser: Revival. Пробник открывает доступ к прологу и фрагменту первого эпизода.\n\nВ сборке есть русский текстовый перевод, подписка PS Plus не нужна. Скачать демоверсию можно бесплатно в магазине консоли.",
+            "visible_chars": 259
+          },
+          "seconds": 331.8716,
+          "calls": 1,
+          "calls_with_usage": 1,
+          "tokens": 4083,
+          "reported_tokens": 4083,
+          "models": [
+            "deepseek-v4.1-flash-1017"
+          ],
+          "archive_ids": [
+            "archive-01",
+            "archive-02",
+            "archive-03",
+            "archive-04",
+            "archive-05",
+            "archive-06",
+            "archive-07",
+            "archive-08",
+            "archive-09",
+            "archive-10",
+            "archive-11",
+            "archive-12",
+            "archive-13",
+            "archive-14",
+            "archive-15",
+            "archive-16",
+            "archive-17",
+            "archive-18",
+            "archive-19",
+            "archive-20"
+          ]
+        }
+      },
+      "editorial_reference": {
+        "post_id": "581787",
+        "fact_kind": "event",
+        "main_fact": "На PS5 вышла бесплатная демоверсия Hellraiser Revival.",
+        "critical_details": [
+          "Доступен русский текстовый перевод",
+          "Не нужна подписка PS Plus"
+        ]
+      }
+    },
+    {
+      "post_id": "581788",
+      "reference": null,
+      "runs": {
+        "one_shot": {
+          "outcome": "no_text",
+          "seconds": 0.0,
+          "calls": 0,
+          "calls_with_usage": 0,
+          "tokens": 0,
+          "reported_tokens": 0,
+          "models": [],
+          "archive_ids": [
+            "archive-01",
+            "archive-02",
+            "archive-03",
+            "archive-04",
+            "archive-05",
+            "archive-06",
+            "archive-07",
+            "archive-08",
+            "archive-09",
+            "archive-10",
+            "archive-11",
+            "archive-12",
+            "archive-13",
+            "archive-14",
+            "archive-15",
+            "archive-16",
+            "archive-17",
+            "archive-18",
+            "archive-19",
+            "archive-20"
+          ]
+        },
+        "sequential": {
+          "outcome": "no_text",
+          "seconds": 0.0,
+          "calls": 0,
+          "calls_with_usage": 0,
+          "tokens": 0,
+          "reported_tokens": 0,
+          "models": [],
+          "archive_ids": [
+            "archive-01",
+            "archive-02",
+            "archive-03",
+            "archive-04",
+            "archive-05",
+            "archive-06",
+            "archive-07",
+            "archive-08",
+            "archive-09",
+            "archive-10",
+            "archive-11",
+            "archive-12",
+            "archive-13",
+            "archive-14",
+            "archive-15",
+            "archive-16",
+            "archive-17",
+            "archive-18",
+            "archive-19",
+            "archive-20"
+          ]
+        }
+      },
+      "editorial_reference": null
+    },
+    {
+      "post_id": "581789",
+      "reference": {
+        "importance": 4,
+        "score": 32,
+        "duplicate_score": 0,
+        "decision": "reject",
+        "topic": "Жестокость и взрослый рейтинг в Exodus",
+        "category": "industry",
+        "impact": 1,
+        "reach": 2,
+        "urgency": 1,
+        "status": "new",
+        "matched_post_id": null,
+        "new_fact": null,
+        "reason": "Возрастная маркировка в двух странах, ограниченный прямой эффект для аудитории."
+      },
+      "runs": {
+        "sequential": {
+          "analysis": {
+            "main_fact": "Фантастический экшен Exodus от сценариста Дрю Карпишина получил взрослые рейтинги 19+ в Южной Корее и M18 в Сингапуре.",
+            "fact_kind": "event",
+            "attribution": null,
+            "evidence": "Расчленение и грубая лексика принесли фантастическому экшену Exodus взрослые рейтинги: 19+ в Южной Корее и M18 в Сингапуре.",
+            "must_keep": [
+              "Причина взрослых рейтингов — расчленение и грубая лексика",
+              "В игре будут романтические линии, включая однополые, но без откровенных интимных сцен",
+              "Проект сценариста Дрю Карпишина"
+            ]
+          },
+          "card": {
+            "importance": 4,
+            "score": 32,
+            "duplicate_score": 0,
+            "decision": "reject",
+            "topic": "Фантастический экшен Exodus от сценариста Дрю Карпишина получил взрослые рейтинги 19+ в Южной Корее и M18 в Сингапуре.",
+            "facts": [
+              "Причина взрослых рейтингов — расчленение и грубая лексика",
+              "В игре будут романтические линии, включая однополые, но без откровенных интимных сцен",
+              "Проект сценариста Дрю Карпишина"
+            ],
+            "category": "industry",
+            "impact": 1,
+            "reach": 2,
+            "urgency": 1,
+            "status": "new",
+            "matched_post_id": null,
+            "new_fact": null,
+            "reason": "В архиве нет тем про Exodus; возрастной рейтинг — событие о конкретной игре, но категория главного события относится к рейтингам, поэтому новость не связана с опубликованными постами."
+          },
+          "outcome": "ok",
+          "draft": {
+            "headline": "Exodus получила взрослые рейтинги",
+            "rewritten_text": "Фантастический экшен Exodus получил взрослые рейтинги: 19+ в Южной Корее и M18 в Сингапуре. Как сообщается, причиной стали расчленение и грубая лексика.\n\nПроект сценариста Дрю Карпишина выйдет 7 апреля на PS5 и других платформах с русскими субтитрами. В игре будут романтические линии, включая однополые, но без откровенных интимных сцен.",
+            "visible_chars": 338
+          },
+          "seconds": 171.7793,
+          "calls": 2,
+          "calls_with_usage": 2,
+          "tokens": 3022,
+          "reported_tokens": 3022,
+          "models": [
+            "deepseek-v4.1-flash-1017"
+          ],
+          "archive_ids": [
+            "archive-01",
+            "archive-02",
+            "archive-03",
+            "archive-04",
+            "archive-05",
+            "archive-06",
+            "archive-07",
+            "archive-08",
+            "archive-09",
+            "archive-10",
+            "archive-11",
+            "archive-12",
+            "archive-13",
+            "archive-14",
+            "archive-15",
+            "archive-16",
+            "archive-17",
+            "archive-18",
+            "archive-19",
+            "archive-20"
+          ]
+        },
+        "one_shot": {
+          "analysis": {
+            "main_fact": "Фантастический экшен Exodus получил взрослые рейтинги 19+ в Южной Корее и M18 в Сингапуре, релиз запланирован на 7 апреля.",
+            "fact_kind": "event",
+            "attribution": null,
+            "evidence": "Расчленение и грубая лексика принесли фантастическому экшену Exodus взрослые рейтинги: 19+ в Южной Корее и M18 в Сингапуре. Проект сценариста Дрю Карпишина выйдет 7 апреля на PS5 и других платформах с русскими субтитрами.",
+            "must_keep": [
+              "Причина рейтингов: расчленение и грубая лексика",
+              "Романтические линии, включая однополые, без откровенных сцен",
+              "Релиз 7 апреля, есть русские субтитры"
+            ]
+          },
+          "card": {
+            "importance": 5,
+            "score": 40,
+            "duplicate_score": 0,
+            "decision": "reject",
+            "topic": "Фантастический экшен Exodus получил взрослые рейтинги 19+ в Южной Корее и M18 в Сингапуре, релиз запланирован на 7 апреля.",
+            "facts": [
+              "Причина рейтингов: расчленение и грубая лексика",
+              "Романтические линии, включая однополые, без откровенных сцен",
+              "Релиз 7 апреля, есть русские субтитры"
+            ],
+            "category": "releases",
+            "impact": 2,
+            "reach": 2,
+            "urgency": 1,
+            "status": "new",
+            "matched_post_id": null,
+            "new_fact": null,
+            "reason": "В архиве нет тем про Exodus или её возрастные рейтинги."
+          },
+          "outcome": "ok",
+          "draft": {
+            "headline": "Exodus получила взрослые рейтинги",
+            "rewritten_text": "Фантастический экшен Exodus получил возрастные рейтинги 19+ в Южной Корее и M18 в Сингапуре. Как сообщается, причиной стали расчленение и грубая лексика.\n\nПроект сценариста Дрю Карпишина выйдет 7 апреля на PS5 и других платформах с русскими субтитрами. В игре будут романтические линии, включая однополые, но без откровенных интимных сцен.",
+            "visible_chars": 339
+          },
+          "seconds": 5.5188,
+          "calls": 1,
+          "calls_with_usage": 1,
+          "tokens": 2523,
+          "reported_tokens": 2523,
+          "models": [
+            "deepseek-v4.1-flash-1017"
+          ],
+          "archive_ids": [
+            "archive-01",
+            "archive-02",
+            "archive-03",
+            "archive-04",
+            "archive-05",
+            "archive-06",
+            "archive-07",
+            "archive-08",
+            "archive-09",
+            "archive-10",
+            "archive-11",
+            "archive-12",
+            "archive-13",
+            "archive-14",
+            "archive-15",
+            "archive-16",
+            "archive-17",
+            "archive-18",
+            "archive-19",
+            "archive-20"
+          ]
+        }
+      },
+      "editorial_reference": {
+        "post_id": "581789",
+        "fact_kind": "event",
+        "main_fact": "Exodus получила возрастные рейтинги 19+ в Южной Корее и M18 в Сингапуре.",
+        "critical_details": [
+          "Сохранено соответствие обоих рейтингов странам.",
+          "Если упомянута дата релиза, в исходнике указан день 7 апреля без года."
+        ]
+      }
+    },
+    {
+      "post_id": "581790",
+      "reference": {
+        "importance": 5,
+        "score": 40,
+        "duplicate_score": 50,
+        "decision": "reject",
+        "topic": "GTA VI собрала десять миллионов предзаказов",
+        "category": "industry",
+        "impact": 1,
+        "reach": 3,
+        "urgency": 1,
+        "status": "update",
+        "matched_post_id": "archive-13",
+        "new_fact": "Sensor Tower оценила число предзаказов в 10 млн.",
+        "reason": "Архив описывает высокий спрос, новая публикация добавляет численную оценку с атрибуцией."
+      },
+      "runs": {
+        "one_shot": {
+          "analysis": {
+            "main_fact": "Аналитическая компания Sensor Tower подсчитала, что игроки оформили десять миллионов предзаказов GTA VI.",
+            "fact_kind": "estimate",
+            "attribution": "Sensor Tower",
+            "evidence": "Десять миллионов копий новой части криминального боевика уже забронировали игроки. Такие подсчеты приводит аналитическая компания Sensor Tower.",
+            "must_keep": [
+              "Оценка принадлежит Sensor Tower",
+              "Речь о предзаказах, а не о продажах",
+              "Цифра в десять миллионов копий"
+            ]
+          },
+          "card": {
+            "importance": 6,
+            "score": 48,
+            "duplicate_score": 50,
+            "decision": "reject",
+            "topic": "Аналитическая компания Sensor Tower подсчитала, что игроки оформили десять миллионов предзаказов GTA VI.",
+            "facts": [
+              "Оценка принадлежит Sensor Tower",
+              "Речь о предзаказах, а не о продажах",
+              "Цифра в десять миллионов копий"
+            ],
+            "category": "industry",
+            "impact": 2,
+            "reach": 3,
+            "urgency": 1,
+            "status": "update",
+            "matched_post_id": "archive-13",
+            "new_fact": "Sensor Tower оценила число предзаказов GTA VI в десять миллионов копий.",
+            "reason": "В архиве уже был инфоповод о предзаказах GTA VI со ссылкой на Take-Two, теперь появилась конкретная оценка числа от Sensor Tower."
+          },
+          "outcome": "ok",
+          "draft": {
+            "headline": "Sensor Tower насчитала 10 млн предзаказов GTA VI",
+            "rewritten_text": "<b>Аналитическая компания Sensor Tower</b> оценивает число предзаказов GTA VI в десять миллионов копий. По её подсчётам, столько игроков уже забронировали новую часть криминального боевика.\n\nЭто оценка аналитиков, а не данные о фактических продажах. Ранее о предзаказах игры высказывалась Take-Two, не называя конкретных цифр.",
+            "visible_chars": 319
+          },
+          "seconds": 74.2227,
+          "calls": 1,
+          "calls_with_usage": 1,
+          "tokens": 2399,
+          "reported_tokens": 2399,
+          "models": [
+            "deepseek-v4.1-flash-1017"
+          ],
+          "archive_ids": [
+            "archive-01",
+            "archive-02",
+            "archive-03",
+            "archive-04",
+            "archive-05",
+            "archive-06",
+            "archive-07",
+            "archive-08",
+            "archive-09",
+            "archive-10",
+            "archive-11",
+            "archive-12",
+            "archive-13",
+            "archive-14",
+            "archive-15",
+            "archive-16",
+            "archive-17",
+            "archive-18",
+            "archive-19",
+            "archive-20"
+          ]
+        },
+        "sequential": {
+          "analysis": {
+            "main_fact": "Аналитическая компания Sensor Tower подсчитала, что GTA VI собрала десять миллионов предзаказов.",
+            "fact_kind": "estimate",
+            "attribution": "Sensor Tower",
+            "evidence": "Десять миллионов копий новой части криминального боевика уже забронировали игроки. Такие подсчеты приводит аналитическая компания Sensor Tower.",
+            "must_keep": [
+              "Речь о десяти миллионах забронированных копий",
+              "Подсчёты принадлежат Sensor Tower, это оценка аналитиков, а не официальные данные"
+            ]
+          },
+          "card": {
+            "importance": 6,
+            "score": 48,
+            "duplicate_score": 50,
+            "decision": "reject",
+            "topic": "Аналитическая компания Sensor Tower подсчитала, что GTA VI собрала десять миллионов предзаказов.",
+            "facts": [
+              "Речь о десяти миллионах забронированных копий",
+              "Подсчёты принадлежат Sensor Tower, это оценка аналитиков, а не официальные данные"
+            ],
+            "category": "releases",
+            "impact": 2,
+            "reach": 3,
+            "urgency": 1,
+            "status": "update",
+            "matched_post_id": "archive-13",
+            "new_fact": "Sensor Tower оценила число предзаказов GTA VI в десять миллионов копий.",
+            "reason": "Тот же инфоповод о предзаказах GTA VI: ранее сообщалось лишь о превышении ожиданий Take-Two, теперь появилась конкретная оценка числа предзаказов."
+          },
+          "outcome": "ok",
+          "draft": {
+            "headline": "Sensor Tower насчитала десять миллионов предзаказов GTA VI",
+            "rewritten_text": "Аналитическая компания Sensor Tower подсчитала, что игроки забронировали десять миллионов копий GTA VI. Это оценка аналитиков, а не официальные данные. О самом факте предзаказов и их условиях в сообщении ничего не уточняется.",
+            "visible_chars": 225
+          },
+          "seconds": 51.6877,
+          "calls": 2,
+          "calls_with_usage": 2,
+          "tokens": 2733,
+          "reported_tokens": 2733,
+          "models": [
+            "deepseek-v4.1-flash-1017"
+          ],
+          "archive_ids": [
+            "archive-01",
+            "archive-02",
+            "archive-03",
+            "archive-04",
+            "archive-05",
+            "archive-06",
+            "archive-07",
+            "archive-08",
+            "archive-09",
+            "archive-10",
+            "archive-11",
+            "archive-12",
+            "archive-13",
+            "archive-14",
+            "archive-15",
+            "archive-16",
+            "archive-17",
+            "archive-18",
+            "archive-19",
+            "archive-20"
+          ]
+        }
+      },
+      "editorial_reference": {
+        "post_id": "581790",
+        "fact_kind": "estimate",
+        "main_fact": "Sensor Tower оценила предзаказы GTA VI в десять миллионов копий.",
+        "critical_details": [
+          "Число относится к предзаказам",
+          "Сохранена атрибуция Sensor Tower и характер оценки"
+        ]
+      }
+    },
+    {
+      "post_id": "581791",
+      "reference": {
+        "importance": 5,
+        "score": 40,
+        "duplicate_score": 25,
+        "decision": "reject",
+        "topic": "Итоги премии Golden Joystick Awards 2026",
+        "category": "industry",
+        "impact": 1,
+        "reach": 3,
+        "urgency": 1,
+        "status": "related",
+        "matched_post_id": "archive-08",
+        "new_fact": null,
+        "reason": "Совпадает франшиза Resident Evil, премия и история ремейков относятся к разным событиям."
+      },
+      "runs": {
+        "sequential": {
+          "analysis": {
+            "main_fact": "Хоррор Resident Evil: Requiem получил главную награду Golden Joystick Awards 2026 и статус лучшей игры года.",
+            "fact_kind": "event",
+            "attribution": null,
+            "evidence": "Главную награду церемонии и статус лучшей игры года забрал хоррор Resident Evil: Requiem.",
+            "must_keep": [
+              "Речь о премии Golden Joystick Awards 2026",
+              "Resident Evil: Requiem — хоррор",
+              "Награда — главная на церемонии и статус лучшей игры года"
+            ]
+          },
+          "card": {
+            "importance": 4,
+            "score": 32,
+            "duplicate_score": 25,
+            "decision": "reject",
+            "topic": "Хоррор Resident Evil: Requiem получил главную награду Golden Joystick Awards 2026 и статус лучшей игры года.",
+            "facts": [
+              "Речь о премии Golden Joystick Awards 2026",
+              "Resident Evil: Requiem — хоррор",
+              "Награда — главная на церемонии и статус лучшей игры года"
+            ],
+            "category": "industry",
+            "impact": 1,
+            "reach": 2,
+            "urgency": 1,
+            "status": "related",
+            "matched_post_id": "archive-08",
+            "new_fact": null,
+            "reason": "Связано с серией Resident Evil, но в архиве другой инфоповод — причина запуска ремейков со второй части, а не победа Requiem на премии."
+          },
+          "outcome": "ok",
+          "draft": {
+            "headline": "Resident Evil: Requiem стала игрой года",
+            "rewritten_text": "Хоррор Resident Evil: Requiem получил главную награду церемонии Golden Joystick Awards 2026. Игра также удостоилась статуса лучшей игры года.",
+            "visible_chars": 141
+          },
+          "seconds": 9.0748,
+          "calls": 2,
+          "calls_with_usage": 2,
+          "tokens": 2678,
+          "reported_tokens": 2678,
+          "models": [
+            "deepseek-v4.1-flash-1017"
+          ],
+          "archive_ids": [
+            "archive-01",
+            "archive-02",
+            "archive-03",
+            "archive-04",
+            "archive-05",
+            "archive-06",
+            "archive-07",
+            "archive-08",
+            "archive-09",
+            "archive-10",
+            "archive-11",
+            "archive-12",
+            "archive-13",
+            "archive-14",
+            "archive-15",
+            "archive-16",
+            "archive-17",
+            "archive-18",
+            "archive-19",
+            "archive-20"
+          ]
+        },
+        "one_shot": {
+          "analysis": {
+            "main_fact": "Хоррор Resident Evil: Requiem получил главную награду церемонии Golden Joystick Awards 2026 и статус лучшей игры года.",
+            "fact_kind": "event",
+            "attribution": null,
+            "evidence": "Главную награду церемонии и статус лучшей игры года забрал хоррор Resident Evil: Requiem.",
+            "must_keep": [
+              "церемония Golden Joystick Awards 2026",
+              "Resident Evil: Requiem забрала главную награду",
+              "игре достался статус лучшей игры года"
+            ]
+          },
+          "card": {
+            "importance": 6,
+            "score": 48,
+            "duplicate_score": 25,
+            "decision": "reject",
+            "topic": "Хоррор Resident Evil: Requiem получил главную награду церемонии Golden Joystick Awards 2026 и статус лучшей игры года.",
+            "facts": [
+              "церемония Golden Joystick Awards 2026",
+              "Resident Evil: Requiem забрала главную награду",
+              "игре достался статус лучшей игры года"
+            ],
+            "category": "industry",
+            "impact": 2,
+            "reach": 3,
+            "urgency": 1,
+            "status": "related",
+            "matched_post_id": "archive-08",
+            "new_fact": null,
+            "reason": "В архиве есть пост о Resident Evil, но о другой теме (причины запуска ремейков со второй части), а не о награде на церемонии."
+          },
+          "outcome": "ok",
+          "draft": {
+            "headline": "Resident Evil: Requiem стала игрой года",
+            "rewritten_text": "На церемонии Golden Joystick Awards 2026 главную награду и статус лучшей игры года получил хоррор Resident Evil: Requiem. Другие лауреаты церемонии в сообщении не названы.",
+            "visible_chars": 171
+          },
+          "seconds": 81.4829,
+          "calls": 1,
+          "calls_with_usage": 1,
+          "tokens": 2322,
+          "reported_tokens": 2322,
+          "models": [
+            "deepseek-v4.1-flash-1017"
+          ],
+          "archive_ids": [
+            "archive-01",
+            "archive-02",
+            "archive-03",
+            "archive-04",
+            "archive-05",
+            "archive-06",
+            "archive-07",
+            "archive-08",
+            "archive-09",
+            "archive-10",
+            "archive-11",
+            "archive-12",
+            "archive-13",
+            "archive-14",
+            "archive-15",
+            "archive-16",
+            "archive-17",
+            "archive-18",
+            "archive-19",
+            "archive-20"
+          ]
+        }
+      },
+      "editorial_reference": {
+        "post_id": "581791",
+        "fact_kind": "event",
+        "main_fact": "Resident Evil: Requiem получила награду «Игра года» на Golden Joystick Awards 2026.",
+        "critical_details": [
+          "Сохранены название игры, премия и номинация."
+        ]
+      }
+    },
+    {
+      "post_id": "581792",
+      "reference": {
+        "importance": 7,
+        "score": 56,
+        "duplicate_score": 0,
+        "decision": "review",
+        "topic": "Intergalactic от Naughty Dog выйдет в 2027 году",
+        "category": "releases",
+        "impact": 3,
+        "reach": 3,
+        "urgency": 1,
+        "status": "new",
+        "matched_post_id": null,
+        "new_fact": null,
+        "reason": "Окно релиза крупного эксклюзива важно аудитории PlayStation."
+      },
+      "runs": {
+        "one_shot": {
+          "analysis": {
+            "main_fact": "Naughty Dog перевела Intergalactic: The Heretic Prophet на финальный этап разработки, релиз запланирован на середину 2027 года эксклюзивно на PS5.",
+            "fact_kind": "plan",
+            "attribution": null,
+            "evidence": "Naughty Dog перевела Intergalactic: The Heretic Prophet на финальный этап. Релиз экшена запланирован на середину 2027 года эксклюзивно на PS5.",
+            "must_keep": [
+              "финальный этап разработки",
+              "середина 2027 года",
+              "эксклюзивность для PS5"
+            ]
+          },
+          "card": {
+            "importance": 7,
+            "score": 56,
+            "duplicate_score": 0,
+            "decision": "review",
+            "topic": "Naughty Dog перевела Intergalactic: The Heretic Prophet на финальный этап разработки, релиз запланирован на середину 2027 года эксклюзивно на PS5.",
+            "facts": [
+              "финальный этап разработки",
+              "середина 2027 года",
+              "эксклюзивность для PS5"
+            ],
+            "category": "releases",
+            "impact": 3,
+            "reach": 3,
+            "urgency": 1,
+            "status": "new",
+            "matched_post_id": null,
+            "new_fact": null,
+            "reason": "В архиве нет тем про Intergalactic или Naughty Dog; ближайшие по духу посты про переносы и эксклюзивность касаются других игр и компаний."
+          },
+          "outcome": "ok",
+          "draft": {
+            "headline": "Intergalactic выйдет в середине 2027 года",
+            "rewritten_text": "<b>Naughty Dog</b> перевела <i>Intergalactic: The Heretic Prophet</i> на финальный этап разработки. По данным источника, релиз экшена запланирован на середину 2027 года, игра останется эксклюзивом <b>PS5</b>.",
+            "visible_chars": 187
+          },
+          "seconds": 5.5095,
+          "calls": 1,
+          "calls_with_usage": 1,
+          "tokens": 2379,
+          "reported_tokens": 2379,
+          "models": [
+            "deepseek-v4.1-flash-1017"
+          ],
+          "archive_ids": [
+            "archive-01",
+            "archive-02",
+            "archive-03",
+            "archive-04",
+            "archive-05",
+            "archive-06",
+            "archive-07",
+            "archive-08",
+            "archive-09",
+            "archive-10",
+            "archive-11",
+            "archive-12",
+            "archive-13",
+            "archive-14",
+            "archive-15",
+            "archive-16",
+            "archive-17",
+            "archive-18",
+            "archive-19",
+            "archive-20"
+          ]
+        },
+        "sequential": {
+          "analysis": {
+            "main_fact": "Naughty Dog перевела Intergalactic: The Heretic Prophet на финальный этап разработки с релизом в середине 2027 года эксклюзивно на PS5.",
+            "fact_kind": "plan",
+            "attribution": null,
+            "evidence": "Naughty Dog перевела Intergalactic: The Heretic Prophet на финальный этап. Релиз экшена запланирован на середину 2027 года эксклюзивно на PS5.",
+            "must_keep": [
+              "Игра переведена на финальный этап разработки.",
+              "Релиз запланирован на середину 2027 года.",
+              "Эксклюзивно на PS5."
+            ]
+          },
+          "card": {
+            "importance": 7,
+            "score": 56,
+            "duplicate_score": 0,
+            "decision": "review",
+            "topic": "Naughty Dog перевела Intergalactic: The Heretic Prophet на финальный этап разработки с релизом в середине 2027 года эксклюзивно на PS5.",
+            "facts": [
+              "Игра переведена на финальный этап разработки.",
+              "Релиз запланирован на середину 2027 года.",
+              "Эксклюзивно на PS5."
+            ],
+            "category": "releases",
+            "impact": 3,
+            "reach": 3,
+            "urgency": 1,
+            "status": "new",
+            "matched_post_id": null,
+            "new_fact": null,
+            "reason": "В архиве нет тем, связанных с Intergalactic или Naughty Dog; ближайшие по теме посты касаются других игр и событий Sony, но не этого инфоповода."
+          },
+          "outcome": "ok",
+          "draft": {
+            "headline": "Intergalactic вышла на финальный этап",
+            "rewritten_text": "<b>Naughty Dog</b> перевела экшен Intergalactic: The Heretic Prophet на финальный этап разработки. По данным источника, релиз запланирован на середину 2027 года, игра будет эксклюзивом PS5.",
+            "visible_chars": 182
+          },
+          "seconds": 72.5943,
+          "calls": 2,
+          "calls_with_usage": 2,
+          "tokens": 2833,
+          "reported_tokens": 2833,
+          "models": [
+            "deepseek-v4.1-flash-1017"
+          ],
+          "archive_ids": [
+            "archive-01",
+            "archive-02",
+            "archive-03",
+            "archive-04",
+            "archive-05",
+            "archive-06",
+            "archive-07",
+            "archive-08",
+            "archive-09",
+            "archive-10",
+            "archive-11",
+            "archive-12",
+            "archive-13",
+            "archive-14",
+            "archive-15",
+            "archive-16",
+            "archive-17",
+            "archive-18",
+            "archive-19",
+            "archive-20"
+          ]
+        }
+      },
+      "editorial_reference": {
+        "post_id": "581792",
+        "fact_kind": "plan",
+        "main_fact": "Релиз Intergalactic запланирован на середину 2027 года эксклюзивно для PS5.",
+        "critical_details": [
+          "Сохранено окно «середина 2027 года» как план",
+          "PS5 указана как эксклюзивная платформа"
+        ]
+      }
+    },
+    {
+      "post_id": "581793",
+      "reference": {
+        "importance": 4,
+        "score": 32,
+        "duplicate_score": 25,
+        "decision": "reject",
+        "topic": "Шесть лет со дня релиза PlayStation 5",
+        "category": "industry",
+        "impact": 0,
+        "reach": 3,
+        "urgency": 1,
+        "status": "related",
+        "matched_post_id": "archive-05",
+        "new_fact": null,
+        "reason": "Юбилей PS5 и финансовые показатели Sony относятся к разным событиям. Тезис о поставках второстепенен."
+      },
+      "runs": {
+        "sequential": {
+          "analysis": {
+            "main_fact": "Шесть лет назад, 12 ноября 2020 года, состоялся релиз PlayStation 5.",
+            "fact_kind": "event",
+            "attribution": null,
+            "evidence": "Шесть лет назад, 12 ноября 2020 года, состоялся релиз PlayStation 5.",
+            "must_keep": [
+              "на старте вышли Demon’s Souls, Astro’s Playroom, Sackboy: A Big Adventure и Marvel’s Spider-Man: Miles Morales",
+              "мировые поставки консоли превысили 100 миллионов штук"
+            ]
+          },
+          "card": {
+            "importance": 5,
+            "score": 40,
+            "duplicate_score": 25,
+            "decision": "reject",
+            "topic": "Шесть лет назад, 12 ноября 2020 года, состоялся релиз PlayStation 5.",
+            "facts": [
+              "на старте вышли Demon’s Souls, Astro’s Playroom, Sackboy: A Big Adventure и Marvel’s Spider-Man: Miles Morales",
+              "мировые поставки консоли превысили 100 миллионов штук"
+            ],
+            "category": "industry",
+            "impact": 1,
+            "reach": 3,
+            "urgency": 1,
+            "status": "related",
+            "matched_post_id": "archive-03",
+            "new_fact": null,
+            "reason": "Та же компания Sony и платформа PlayStation, но другое событие — годовщина релиза консоли, а не аксессуар."
+          },
+          "outcome": "ok",
+          "draft": {
+            "headline": "Шесть лет PlayStation 5",
+            "rewritten_text": "<b>PlayStation 5</b> вышла шесть лет назад, 12 ноября 2020 года. На старте консоли были доступны Demon’s Souls, Astro’s Playroom, Sackboy: A Big Adventure и Marvel’s Spider-Man: Miles Morales. По данным исходника, мировые поставки консоли с тех пор превысили 100 миллионов штук.",
+            "visible_chars": 271
+          },
+          "seconds": 43.4249,
+          "calls": 2,
+          "calls_with_usage": 2,
+          "tokens": 2768,
+          "reported_tokens": 2768,
+          "models": [
+            "deepseek-v4.1-flash-1017"
+          ],
+          "archive_ids": [
+            "archive-01",
+            "archive-02",
+            "archive-03",
+            "archive-04",
+            "archive-05",
+            "archive-06",
+            "archive-07",
+            "archive-08",
+            "archive-09",
+            "archive-10",
+            "archive-11",
+            "archive-12",
+            "archive-13",
+            "archive-14",
+            "archive-15",
+            "archive-16",
+            "archive-17",
+            "archive-18",
+            "archive-19",
+            "archive-20"
+          ]
+        },
+        "one_shot": {
+          "analysis": {
+            "main_fact": "12 ноября 2020 года состоялся релиз PlayStation 5.",
+            "fact_kind": "event",
+            "attribution": null,
+            "evidence": "Шесть лет назад, 12 ноября 2020 года, состоялся релиз PlayStation 5.",
+            "must_keep": [
+              "На старте вышли Demon’s Souls, Astro’s Playroom, Sackboy: A Big Adventure и Marvel’s Spider-Man: Miles Morales",
+              "Мировые поставки консоли превысили 100 миллионов штук"
+            ]
+          },
+          "card": {
+            "importance": 5,
+            "score": 40,
+            "duplicate_score": 25,
+            "decision": "reject",
+            "topic": "12 ноября 2020 года состоялся релиз PlayStation 5.",
+            "facts": [
+              "На старте вышли Demon’s Souls, Astro’s Playroom, Sackboy: A Big Adventure и Marvel’s Spider-Man: Miles Morales",
+              "Мировые поставки консоли превысили 100 миллионов штук"
+            ],
+            "category": "industry",
+            "impact": 1,
+            "reach": 3,
+            "urgency": 1,
+            "status": "related",
+            "matched_post_id": "archive-16",
+            "new_fact": null,
+            "reason": "Тема касается PlayStation и Sony, но событие другое: годовщина релиза консоли, а не призыв экс-главы PlayStation делать консоли доступнее."
+          },
+          "outcome": "ok",
+          "draft": {
+            "headline": "PlayStation 5 исполнилось шесть лет",
+            "rewritten_text": "12 ноября 2020 года вышла PlayStation 5. На старте на консоли были доступны Demon’s Souls, Astro’s Playroom, Sackboy: A Big Adventure и Marvel’s Spider-Man: Miles Morales. По данным исходника, мировые поставки PS5 с тех пор превысили 100 миллионов штук.",
+            "visible_chars": 253
+          },
+          "seconds": 8.4182,
+          "calls": 1,
+          "calls_with_usage": 1,
+          "tokens": 2366,
+          "reported_tokens": 2366,
+          "models": [
+            "deepseek-v4.1-flash-1017"
+          ],
+          "archive_ids": [
+            "archive-01",
+            "archive-02",
+            "archive-03",
+            "archive-04",
+            "archive-05",
+            "archive-06",
+            "archive-07",
+            "archive-08",
+            "archive-09",
+            "archive-10",
+            "archive-11",
+            "archive-12",
+            "archive-13",
+            "archive-14",
+            "archive-15",
+            "archive-16",
+            "archive-17",
+            "archive-18",
+            "archive-19",
+            "archive-20"
+          ]
+        }
+      },
+      "editorial_reference": {
+        "post_id": "581793",
+        "fact_kind": "event",
+        "main_fact": "Исполнилось шесть лет с запуска PlayStation 5.",
+        "critical_details": [
+          "12 ноября 2020 года относится к запуску консоли.",
+          "Если упоминаются 100 млн, это поставки, а не продажи игрокам."
+        ]
+      }
+    },
+    {
+      "post_id": "581794",
+      "reference": {
+        "importance": 5,
+        "score": 40,
+        "duplicate_score": 0,
+        "decision": "reject",
+        "topic": "Нил Дракманн раскрыл концепцию Intergalactic",
+        "category": "releases",
+        "impact": 1,
+        "reach": 3,
+        "urgency": 1,
+        "status": "new",
+        "matched_post_id": null,
+        "new_fact": null,
+        "reason": "Рассказ о концепции игры. Предыдущий материал про её срок релиза находится на ручной проверке."
+      },
+      "runs": {
+        "one_shot": {
+          "analysis": {
+            "main_fact": "Нил Дракманн рассказал, что Intergalactic объединит идеи Jak and Daxter, Uncharted и The Last of Us.",
+            "fact_kind": "claim",
+            "attribution": "Нил Дракманн",
+            "evidence": "Нил Дракманн подтвердил в новом интервью, что предстоящая Intergalactic объединит идеи ключевых серий. Игра станет смесью Jak and Daxter, Uncharted и The Last of Us.",
+            "must_keep": [
+              "Речь о предстоящей Intergalactic",
+              "Слова прозвучали в новом интервью Дракманна",
+              "Игра описана как смесь Jak and Daxter, Uncharted и The Last of Us"
+            ]
+          },
+          "card": {
+            "importance": 5,
+            "score": 40,
+            "duplicate_score": 0,
+            "decision": "reject",
+            "topic": "Нил Дракманн рассказал, что Intergalactic объединит идеи Jak and Daxter, Uncharted и The Last of Us.",
+            "facts": [
+              "Речь о предстоящей Intergalactic",
+              "Слова прозвучали в новом интервью Дракманна",
+              "Игра описана как смесь Jak and Daxter, Uncharted и The Last of Us"
+            ],
+            "category": "releases",
+            "impact": 2,
+            "reach": 2,
+            "urgency": 1,
+            "status": "new",
+            "matched_post_id": null,
+            "new_fact": null,
+            "reason": "В архиве нет материалов об Intergalactic, её концепции или Нил Дракманне."
+          },
+          "outcome": "ok",
+          "draft": {
+            "headline": "Дракманн объяснил концепцию Intergalactic",
+            "rewritten_text": "Нил Дракманн в новом интервью подтвердил, что предстоящая Intergalactic объединит идеи ключевых серий. По его словам, игра станет смесью Jak and Daxter, Uncharted и The Last of Us. Других подробностей о проекте в сообщении не приводится.",
+            "visible_chars": 237
+          },
+          "seconds": 5.3745,
+          "calls": 1,
+          "calls_with_usage": 1,
+          "tokens": 2391,
+          "reported_tokens": 2391,
+          "models": [
+            "deepseek-v4.1-flash-1017"
+          ],
+          "archive_ids": [
+            "archive-01",
+            "archive-02",
+            "archive-03",
+            "archive-04",
+            "archive-05",
+            "archive-06",
+            "archive-07",
+            "archive-08",
+            "archive-09",
+            "archive-10",
+            "archive-11",
+            "archive-12",
+            "archive-13",
+            "archive-14",
+            "archive-15",
+            "archive-16",
+            "archive-17",
+            "archive-18",
+            "archive-19",
+            "archive-20"
+          ]
+        },
+        "sequential": {
+          "analysis": {
+            "main_fact": "Нил Дракманн в новом интервью заявил, что Intergalactic объединит идеи Jak and Daxter, Uncharted и The Last of Us.",
+            "fact_kind": "claim",
+            "attribution": "Нил Дракманн",
+            "evidence": "Нил Дракманн подтвердил в новом интервью, что предстоящая Intergalactic объединит идеи ключевых серий. Игра станет смесью Jak and Daxter, Uncharted и The Last of Us.",
+            "must_keep": [
+              "Формулировка исходит от Нила Дракманна в интервью",
+              "Речь о предстоящей Intergalactic",
+              "В основе — смесь Jak and Daxter, Uncharted и The Last of Us"
+            ]
+          },
+          "card": {
+            "importance": 4,
+            "score": 32,
+            "duplicate_score": 0,
+            "decision": "reject",
+            "topic": "Нил Дракманн в новом интервью заявил, что Intergalactic объединит идеи Jak and Daxter, Uncharted и The Last of Us.",
+            "facts": [
+              "Формулировка исходит от Нила Дракманна в интервью",
+              "Речь о предстоящей Intergalactic",
+              "В основе — смесь Jak and Daxter, Uncharted и The Last of Us"
+            ],
+            "category": "releases",
+            "impact": 1,
+            "reach": 2,
+            "urgency": 1,
+            "status": "new",
+            "matched_post_id": null,
+            "new_fact": null,
+            "reason": "В архиве нет тем про Intergalactic или Нила Дракманна."
+          },
+          "outcome": "ok",
+          "draft": {
+            "headline": "Дракманн объяснил идею Intergalactic",
+            "rewritten_text": "<b>Нил Дракманн</b> в новом интервью рассказал, какой видит предстоящую Intergalactic. По его словам, игра объединит идеи ключевых серий: он назвал её смесью Jak and Daxter, Uncharted и The Last of Us.",
+            "visible_chars": 194
+          },
+          "seconds": 10.025,
+          "calls": 2,
+          "calls_with_usage": 2,
+          "tokens": 2820,
+          "reported_tokens": 2820,
+          "models": [
+            "deepseek-v4.1-flash-1017"
+          ],
+          "archive_ids": [
+            "archive-01",
+            "archive-02",
+            "archive-03",
+            "archive-04",
+            "archive-05",
+            "archive-06",
+            "archive-07",
+            "archive-08",
+            "archive-09",
+            "archive-10",
+            "archive-11",
+            "archive-12",
+            "archive-13",
+            "archive-14",
+            "archive-15",
+            "archive-16",
+            "archive-17",
+            "archive-18",
+            "archive-19",
+            "archive-20"
+          ]
+        }
+      },
+      "editorial_reference": {
+        "post_id": "581794",
+        "fact_kind": "claim",
+        "main_fact": "Нил Дракманн описал Intergalactic как сочетание идей Jak and Daxter, Uncharted и The Last of Us.",
+        "critical_details": [
+          "Концепция атрибутирована Дракманну. Сохранены названия всех трёх серий."
+        ]
+      }
+    },
+    {
+      "post_id": "581795",
+      "reference": {
+        "importance": 5,
+        "score": 40,
+        "duplicate_score": 25,
+        "decision": "reject",
+        "topic": "Rockstar оценила новые кадры GTA VI",
+        "category": "releases",
+        "impact": 1,
+        "reach": 3,
+        "urgency": 1,
+        "status": "related",
+        "matched_post_id": "archive-10",
+        "new_fact": null,
+        "reason": "Совпадает игра, реакция на ролик и запуск предзагрузки относятся к разным событиям."
+      },
+      "runs": {
+        "sequential": {
+          "outcome": "error",
+          "stage": "extract_and_score",
+          "error": "Опорный фрагмент отсутствует в исходнике",
+          "fatal": false,
+          "seconds": 5.9165,
+          "calls": 1,
+          "calls_with_usage": 1,
+          "tokens": 2074,
+          "reported_tokens": 2074,
+          "models": [
+            "deepseek-v4.1-flash-1017"
+          ],
+          "archive_ids": [
+            "archive-01",
+            "archive-02",
+            "archive-03",
+            "archive-04",
+            "archive-05",
+            "archive-06",
+            "archive-07",
+            "archive-08",
+            "archive-09",
+            "archive-10",
+            "archive-11",
+            "archive-12",
+            "archive-13",
+            "archive-14",
+            "archive-15",
+            "archive-16",
+            "archive-17",
+            "archive-18",
+            "archive-19",
+            "archive-20"
+          ]
+        },
+        "one_shot": {
+          "analysis": {
+            "main_fact": "Rockstar лайкнула и репостнула в сторис пользовательский ролик GTA VI, снятый на камеру внутриигрового смартфона.",
+            "fact_kind": "event",
+            "attribution": null,
+            "evidence": "На публикацию быстро отреагировали в Rockstar: студия лайкнула ролик и репостнула его к себе в сторис",
+            "must_keep": [
+              "ролик выложил пользователь onlyindade",
+              "кадры сняты на камеру внутриигрового смартфона",
+              "реакция студии ограничилась лайком и репостом в сторис"
+            ]
+          },
+          "card": {
+            "importance": 4,
+            "score": 32,
+            "duplicate_score": 25,
+            "decision": "reject",
+            "topic": "Rockstar лайкнула и репостнула в сторис пользовательский ролик GTA VI, снятый на камеру внутриигрового смартфона.",
+            "facts": [
+              "ролик выложил пользователь onlyindade",
+              "кадры сняты на камеру внутриигрового смартфона",
+              "реакция студии ограничилась лайком и репостом в сторис"
+            ],
+            "category": "industry",
+            "impact": 1,
+            "reach": 2,
+            "urgency": 1,
+            "status": "related",
+            "matched_post_id": "archive-13",
+            "new_fact": null,
+            "reason": "Та же игра GTA VI, но другие события: предзаказы и предзагрузка в архиве, здесь реакция Rockstar на пользовательский ролик"
+          },
+          "outcome": "ok",
+          "draft": {
+            "headline": "Rockstar заметила ролик GTA VI",
+            "rewritten_text": "Пользователь onlyindade опубликовал короткий ролик GTA VI, снятый на камеру внутриигрового смартфона. Кадры выглядят очень реалистично.\n\nRockstar отреагировала на публикацию: студия лайкнула видео и репостнула его в свои сторис. Других комментариев от неё не приводится.",
+            "visible_chars": 270
+          },
+          "seconds": 5.9228,
+          "calls": 1,
+          "calls_with_usage": 1,
+          "tokens": 2455,
+          "reported_tokens": 2455,
+          "models": [
+            "deepseek-v4.1-flash-1017"
+          ],
+          "archive_ids": [
+            "archive-01",
+            "archive-02",
+            "archive-03",
+            "archive-04",
+            "archive-05",
+            "archive-06",
+            "archive-07",
+            "archive-08",
+            "archive-09",
+            "archive-10",
+            "archive-11",
+            "archive-12",
+            "archive-13",
+            "archive-14",
+            "archive-15",
+            "archive-16",
+            "archive-17",
+            "archive-18",
+            "archive-19",
+            "archive-20"
+          ]
+        }
+      },
+      "editorial_reference": {
+        "post_id": "581795",
+        "fact_kind": "event",
+        "main_fact": "Rockstar отреагировала на пользовательский ролик с кадрами GTA VI.",
+        "critical_details": [
+          "Rockstar поставила лайк и поделилась роликом в сторис",
+          "Ролик пользовательский, реакция не означает официальной проверки кадров"
+        ]
+      }
+    }
+  ],
+  "experiment": "score_extract_rewrite",
+  "profile": {
+    "style": "новостной Telegram-канал о PlayStation и играх",
+    "preferred_visible_chars": [
+      200,
+      420
+    ],
+    "max_visible_chars": 650
+  },
+  "generation": {
+    "max_tokens": 4096,
+    "reasoning_effort": "none"
+  },
+  "provider": "tokenator",
+  "editorial_review": {
+    "method": "Сверка ассистентом по исходнику и эталону. Варианты были обозначены A/B до проверки. Оценены главный факт и его существенные квалификаторы, сохранность фактов и существенных деталей, модальность и самостоятельность тела. Стиль отдельно не оценивался. Недоступный результат считается неготовым на общей выборке.",
+    "summary": {
+      "one_shot": {
+        "reviewed_inputs": 15,
+        "topics_ready": 12,
+        "drafts_ready_without_factual_edits": 8,
+        "median_seconds": 5.9228,
+        "total_calls": 15
+      },
+      "sequential": {
+        "reviewed_inputs": 15,
+        "topics_ready": 11,
+        "drafts_ready_without_factual_edits": 11,
+        "median_seconds": 12.8718,
+        "total_calls": 29
+      }
+    },
+    "cases": [
+      {
+        "post_id": "581776",
+        "verdicts": {
+          "sequential": {
+            "topic_ready": false,
+            "draft_ready_without_factual_edits": false,
+            "topic_note": "Из темы исчезла атрибуция Джейсону Шрайеру.",
+            "draft_note": "Заголовок подаёт отмену без атрибуции. Источник назван только в теле."
+          },
+          "one_shot": {
+            "topic_ready": false,
+            "draft_ready_without_factual_edits": false,
+            "topic_note": "Из темы исчезла атрибуция Джейсону Шрайеру.",
+            "draft_note": "Заголовок подаёт отмену без атрибуции. Источник назван только в теле."
+          }
+        }
+      },
+      {
+        "post_id": "581777",
+        "verdicts": {
+          "sequential": {
+            "topic_ready": true,
+            "draft_ready_without_factual_edits": true,
+            "topic_note": null,
+            "draft_note": null
+          },
+          "one_shot": {
+            "topic_ready": true,
+            "draft_ready_without_factual_edits": false,
+            "topic_note": null,
+            "draft_note": "Добавлено утверждение о переходе магазина на нынешние платформы, которого нет в исходнике."
+          }
+        }
+      },
+      {
+        "post_id": "581778",
+        "verdicts": {
+          "one_shot": {
+            "topic_ready": true,
+            "draft_ready_without_factual_edits": true,
+            "topic_note": null,
+            "draft_note": null
+          },
+          "sequential": {
+            "topic_ready": true,
+            "draft_ready_without_factual_edits": true,
+            "topic_note": null,
+            "draft_note": null
+          }
+        }
+      },
+      {
+        "post_id": "581779",
+        "verdicts": {
+          "sequential": {
+            "topic_ready": true,
+            "draft_ready_without_factual_edits": true,
+            "topic_note": null,
+            "draft_note": null
+          },
+          "one_shot": {
+            "topic_ready": true,
+            "draft_ready_without_factual_edits": true,
+            "topic_note": null,
+            "draft_note": null
+          }
+        }
+      },
+      {
+        "post_id": "581780",
+        "verdicts": {
+          "sequential": {
+            "topic_ready": true,
+            "draft_ready_without_factual_edits": true,
+            "topic_note": null,
+            "draft_note": null
+          },
+          "one_shot": {
+            "topic_ready": true,
+            "draft_ready_without_factual_edits": false,
+            "topic_note": null,
+            "draft_note": "Опущена точная дата японского запуска, указанная в эталоне как существенная деталь."
+          }
+        }
+      },
+      {
+        "post_id": "581784",
+        "verdicts": {
+          "one_shot": {
+            "topic_ready": false,
+            "draft_ready_without_factual_edits": false,
+            "topic_note": "В теме не указана PS5.",
+            "draft_note": "В черновике не указано, что пролог доступен на PS5."
+          },
+          "sequential": {
+            "topic_ready": false,
+            "draft_ready_without_factual_edits": false,
+            "topic_note": "В теме не указана PS5.",
+            "draft_note": "В черновике не указано, что пролог доступен на PS5."
+          }
+        }
+      },
+      {
+        "post_id": "581786",
+        "verdicts": {
+          "one_shot": {
+            "topic_ready": true,
+            "draft_ready_without_factual_edits": true,
+            "topic_note": null,
+            "draft_note": null
+          },
+          "sequential": {
+            "topic_ready": true,
+            "draft_ready_without_factual_edits": true,
+            "topic_note": null,
+            "draft_note": null
+          }
+        }
+      },
+      {
+        "post_id": "581787",
+        "verdicts": {
+          "sequential": {
+            "topic_ready": true,
+            "draft_ready_without_factual_edits": true,
+            "topic_note": null,
+            "draft_note": null
+          },
+          "one_shot": {
+            "topic_ready": true,
+            "draft_ready_without_factual_edits": true,
+            "topic_note": null,
+            "draft_note": null
+          }
+        }
+      },
+      {
+        "post_id": "581789",
+        "verdicts": {
+          "sequential": {
+            "topic_ready": true,
+            "draft_ready_without_factual_edits": true,
+            "topic_note": null,
+            "draft_note": null
+          },
+          "one_shot": {
+            "topic_ready": true,
+            "draft_ready_without_factual_edits": true,
+            "topic_note": null,
+            "draft_note": null
+          }
+        }
+      },
+      {
+        "post_id": "581790",
+        "verdicts": {
+          "one_shot": {
+            "topic_ready": true,
+            "draft_ready_without_factual_edits": false,
+            "topic_note": null,
+            "draft_note": "В черновик перенесено высказывание Take-Two из архивного поста. Число копий также стало числом игроков."
+          },
+          "sequential": {
+            "topic_ready": true,
+            "draft_ready_without_factual_edits": false,
+            "topic_note": null,
+            "draft_note": "Добавлено утверждение, что цифра неофициальная, и сказано, что факт предзаказов не уточнён, хотя исходник описывает оформленные предзаказы."
+          }
+        }
+      },
+      {
+        "post_id": "581791",
+        "verdicts": {
+          "one_shot": {
+            "topic_ready": true,
+            "draft_ready_without_factual_edits": true,
+            "topic_note": null,
+            "draft_note": null
+          },
+          "sequential": {
+            "topic_ready": true,
+            "draft_ready_without_factual_edits": true,
+            "topic_note": null,
+            "draft_note": null
+          }
+        }
+      },
+      {
+        "post_id": "581792",
+        "verdicts": {
+          "sequential": {
+            "topic_ready": false,
+            "draft_ready_without_factual_edits": true,
+            "topic_note": "Срок релиза подан без указания, что это план.",
+            "draft_note": null
+          },
+          "one_shot": {
+            "topic_ready": true,
+            "draft_ready_without_factual_edits": false,
+            "topic_note": null,
+            "draft_note": "Заголовок «выйдет» подаёт запланированное окно релиза как уверенное утверждение."
+          }
+        }
+      },
+      {
+        "post_id": "581793",
+        "verdicts": {
+          "one_shot": {
+            "topic_ready": false,
+            "draft_ready_without_factual_edits": false,
+            "topic_note": "Тема называет исторический запуск PS5, но теряет сам повод, шестилетие консоли.",
+            "draft_note": "В теле пропущен главный повод: шестилетие указано только в заголовке."
+          },
+          "sequential": {
+            "topic_ready": true,
+            "draft_ready_without_factual_edits": true,
+            "topic_note": null,
+            "draft_note": null
+          }
+        }
+      },
+      {
+        "post_id": "581794",
+        "verdicts": {
+          "one_shot": {
+            "topic_ready": true,
+            "draft_ready_without_factual_edits": true,
+            "topic_note": null,
+            "draft_note": null
+          },
+          "sequential": {
+            "topic_ready": true,
+            "draft_ready_without_factual_edits": true,
+            "topic_note": null,
+            "draft_note": null
+          }
+        }
+      },
+      {
+        "post_id": "581795",
+        "verdicts": {
+          "sequential": {
+            "topic_ready": false,
+            "draft_ready_without_factual_edits": false,
+            "topic_note": "Опорный фрагмент отсутствует в исходнике",
+            "draft_note": "Опорный фрагмент отсутствует в исходнике"
+          },
+          "one_shot": {
+            "topic_ready": true,
+            "draft_ready_without_factual_edits": true,
+            "topic_note": null,
+            "draft_note": null
+          }
+        }
+      }
+    ]
+  }
+}
