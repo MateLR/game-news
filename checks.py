@@ -49,6 +49,44 @@ def controlled():
     assert workflow(" ", "prompt")["status"] == "no_text"
 
 
+
+def check_retry_contract():
+    """Проверить оба режима и каждый переход без платных запросов."""
+    source = "Сегодня вышла игра."
+    good = dict(main_fact=source, evidence=source, attribution=None, fact_kind="event",
+                must_keep=["Сегодня"], has_number=False)
+    for mode in ("prompt", "schema"):
+        for failures in range(4):
+            attempts = []
+            drafts = []
+
+            def ask(messages, **options):
+                if "limit" in options:
+                    payload = json.loads(messages[-1]["content"])
+                    assert payload["analysis"]["evidence"] == source
+                    drafts.append(payload)
+                    return {"content": json.dumps(dict(headline="Новая игра", rewritten_text=source))}, {}
+                if mode == "schema":
+                    assert options["response_format"]["type"] == "json_schema"
+                else:
+                    assert "response_format" not in options
+                if attempts:
+                    assert messages[-2]["content"] == attempts[-1]
+                    assert "has_number" in messages[-1]["content"]
+                invalid = len(attempts) < failures
+                attempts.append(json.dumps(dict(good, has_number=invalid)))
+                return {"content": attempts[-1]}, {}
+
+            result = workflow(source, mode, ask)
+            assert len(attempts) == min(failures+1, 3)
+            assert len(drafts) == int(failures < 3)
+            assert result["status"] == ("ok" if failures < 3 else "review")
+            if failures == 3:
+                assert "analysis" not in result and "draft" not in result
+            print(mode, "попыток", len(attempts), "черновиков", len(drafts), result["status"])
+
+
 if __name__ == "__main__":
     compare(read("structured.json"))
     controlled()
+    check_retry_contract()
