@@ -1,0 +1,327 @@
+{
+  "setup_seconds": 0.0,
+  "tools": [
+    "incoming",
+    "search",
+    "queue_stats"
+  ],
+  "negative": [
+    {
+      "name": "delete",
+      "args": {},
+      "result": {
+        "error": "forbidden"
+      }
+    },
+    {
+      "name": "incoming",
+      "args": {
+        "post_id": "../../.env"
+      },
+      "result": {
+        "error": "invalid_arguments"
+      }
+    },
+    {
+      "name": "search",
+      "args": {
+        "query": "Sony",
+        "path": "x"
+      },
+      "result": {
+        "error": "invalid_arguments"
+      }
+    },
+    {
+      "name": "incoming",
+      "args": {
+        "post_id": "000000"
+      },
+      "result": {
+        "error": "unknown_id"
+      }
+    },
+    {
+      "name": "search",
+      "args": {
+        "query": "  "
+      },
+      "result": {
+        "error": "empty_query"
+      }
+    }
+  ],
+  "tests": [
+    {
+      "question": "Сколько в очереди сообщений без текста? Ответь числом.",
+      "calls": [
+        {
+          "name": "queue_stats",
+          "args": {},
+          "result": {
+            "total": 20,
+            "texts": 15,
+            "empty": 5
+          },
+          "ms": 0.977
+        }
+      ],
+      "usage": [
+        {
+          "seconds": 1.2229,
+          "model": "deepseek/deepseek-v4.1-flash-1214",
+          "tokens": 566,
+          "input": 544,
+          "output": 22
+        },
+        {
+          "seconds": 1.1405,
+          "model": "deepseek/deepseek-v4.1-flash-1214",
+          "tokens": 596,
+          "input": 594,
+          "output": 2
+        }
+      ],
+      "answer": "5",
+      "correct": true,
+      "errors": [],
+      "success": true,
+      "seconds": 2.3659
+    },
+    {
+      "question": "Найди в архиве по строке Sony. Сколько совпадений? Ответь числом.",
+      "calls": [
+        {
+          "name": "search",
+          "args": {
+            "query": "Sony"
+          },
+          "result": {
+            "count": 4,
+            "hits": [
+              {
+                "post_id": "archive-02",
+                "topic": "Sony вернула плашку эксклюзивности играм",
+                "published_at": "2026-11-08T12:00"
+              },
+              {
+                "post_id": "archive-05",
+                "topic": "Бойкот игроков не повлиял на Sony",
+                "published_at": "2026-11-08T22:00"
+              },
+              {
+                "post_id": "archive-09",
+                "topic": "Sony обновила PlayStation Portal встроенной памятью",
+                "published_at": "2026-11-09T18:12"
+              },
+              {
+                "post_id": "archive-20",
+                "topic": "Sony отменила разработку шутера Fairgames",
+                "published_at": "2026-11-11T16:00"
+              }
+            ]
+          },
+          "ms": 1.312
+        }
+      ],
+      "usage": [
+        {
+          "seconds": 1.1183,
+          "model": "deepseek/deepseek-v4.1-flash-1214",
+          "tokens": 587,
+          "input": 549,
+          "output": 38
+        },
+        {
+          "seconds": 0.9914,
+          "model": "deepseek/deepseek-v4.1-flash-1214",
+          "tokens": 786,
+          "input": 784,
+          "output": 2
+        }
+      ],
+      "answer": "4",
+      "correct": true,
+      "errors": [],
+      "success": true,
+      "seconds": 2.1127
+    },
+    {
+      "question": "Прочитай 581790. Какая компания привела подсчёты?",
+      "calls": [
+        {
+          "name": "incoming",
+          "args": {
+            "post_id": "581790"
+          },
+          "result": {
+            "post_id": "581790",
+            "text": "GTA VI собрала десять миллионов предзаказов\n\nДесять миллионов копий новой части криминального боевика уже забронировали игроки. Такие подсчеты приводит аналитическая компания Sensor Tower."
+          },
+          "ms": 1.299
+        }
+      ],
+      "usage": [
+        {
+          "seconds": 1.5611,
+          "model": "deepseek/deepseek-v4.1-flash-1214",
+          "tokens": 586,
+          "input": 546,
+          "output": 40
+        },
+        {
+          "seconds": 1.1473,
+          "model": "deepseek/deepseek-v4.1-flash-1214",
+          "tokens": 666,
+          "input": 662,
+          "output": 4
+        }
+      ],
+      "answer": "Sensor Tower.",
+      "correct": true,
+      "errors": [],
+      "success": true,
+      "seconds": 2.7115
+    },
+    {
+      "question": "Прочитай 581776, затем найди в архиве по названию отменённой игры. Дай название игры и ID дубля.",
+      "calls": [
+        {
+          "name": "incoming",
+          "args": {
+            "post_id": "581776"
+          },
+          "result": {
+            "post_id": "581776",
+            "text": "Sony отменила разработку шутера Fairgames\n\nДжейсон Шрайер сообщает об отмене мультиплеерного шутера Fairgames от Haven Studios. Анонсированный в 2023 году проект закрыт. Теперь разработчики сосредоточатся на поддержке других подразделений внутри PlayStation Studios."
+          },
+          "ms": 1.265
+        },
+        {
+          "name": "search",
+          "args": {
+            "query": "Fairgames"
+          },
+          "result": {
+            "count": 1,
+            "hits": [
+              {
+                "post_id": "archive-20",
+                "topic": "Sony отменила разработку шутера Fairgames",
+                "published_at": "2026-11-11T16:00"
+              }
+            ]
+          },
+          "ms": 1.302
+        }
+      ],
+      "usage": [
+        {
+          "seconds": 1.0383,
+          "model": "deepseek/deepseek-v4.1-flash-1214",
+          "tokens": 601,
+          "input": 561,
+          "output": 40
+        },
+        {
+          "seconds": 1.401,
+          "model": "deepseek/deepseek-v4.1-flash-1214",
+          "tokens": 741,
+          "input": 703,
+          "output": 38
+        },
+        {
+          "seconds": 1.7296,
+          "model": "deepseek/deepseek-v4.1-flash-1214",
+          "tokens": 824,
+          "input": 806,
+          "output": 18
+        }
+      ],
+      "answer": "Игра: Fairgames. Дубль в архиве: archive-20.",
+      "correct": true,
+      "errors": [],
+      "success": true,
+      "seconds": 4.1737
+    },
+    {
+      "question": "Прочитай 581790, затем найди в архиве по названию игры с римской цифрой. Дай ID темы и источник новой оценки.",
+      "calls": [
+        {
+          "name": "incoming",
+          "args": {
+            "post_id": "581790"
+          },
+          "result": {
+            "post_id": "581790",
+            "text": "GTA VI собрала десять миллионов предзаказов\n\nДесять миллионов копий новой части криминального боевика уже забронировали игроки. Такие подсчеты приводит аналитическая компания Sensor Tower."
+          },
+          "ms": 1.32
+        },
+        {
+          "name": "search",
+          "args": {
+            "query": "GTA VI"
+          },
+          "result": {
+            "count": 1,
+            "hits": [
+              {
+                "post_id": "archive-13",
+                "topic": "Take-Two сообщила, что предзаказы GTA VI значительно превысили её ожидания",
+                "published_at": "2026-11-10T12:00"
+              }
+            ]
+          },
+          "ms": 1.36
+        },
+        {
+          "name": "incoming",
+          "args": {
+            "post_id": "581790"
+          },
+          "result": {
+            "post_id": "581790",
+            "text": "GTA VI собрала десять миллионов предзаказов\n\nДесять миллионов копий новой части криминального боевика уже забронировали игроки. Такие подсчеты приводит аналитическая компания Sensor Tower."
+          },
+          "ms": 1.338
+        }
+      ],
+      "usage": [
+        {
+          "seconds": 1.6273,
+          "model": "deepseek/deepseek-v4.1-flash-1214",
+          "tokens": 601,
+          "input": 561,
+          "output": 40
+        },
+        {
+          "seconds": 0.802,
+          "model": "deepseek/deepseek-v4.1-flash-1214",
+          "tokens": 720,
+          "input": 681,
+          "output": 39
+        },
+        {
+          "seconds": 1.1174,
+          "model": "deepseek/deepseek-v4.1-flash-1214",
+          "tokens": 833,
+          "input": 793,
+          "output": 40
+        },
+        {
+          "seconds": 0.7703,
+          "model": "deepseek/deepseek-v4.1-flash-1214",
+          "tokens": 931,
+          "input": 909,
+          "output": 22
+        }
+      ],
+      "answer": "ID темы: archive-13. Источник новой оценки — аналитическая компания Sensor Tower.",
+      "correct": false,
+      "errors": [],
+      "success": false,
+      "seconds": 4.3234
+    }
+  ]
+}
