@@ -1,0 +1,1559 @@
+[
+  {
+    "scenario": "simple",
+    "question": "Сколько сообщений без текста в очереди?",
+    "mode": "fixed",
+    "status": "ok",
+    "answer": "5",
+    "correct": true,
+    "success": true,
+    "events": [
+      {
+        "tool": "queue_stats",
+        "args": {},
+        "result": {
+          "total": 20,
+          "texts": 15,
+          "empty": 5
+        }
+      },
+      {
+        "llm": "{\"facts\":[\"5\"]}",
+        "requests": []
+      }
+    ],
+    "usage": [
+      {
+        "seconds": 1.2646,
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "tokens": 167,
+        "input": 159,
+        "output": 8
+      }
+    ],
+    "seconds": 1.2684,
+    "calls": 1,
+    "tools": 1,
+    "tokens": 167
+  },
+  {
+    "scenario": "simple",
+    "question": "Сколько сообщений без текста в очереди?",
+    "mode": "agent",
+    "status": "ok",
+    "answer": "5",
+    "correct": true,
+    "success": true,
+    "events": [
+      {
+        "llm": "",
+        "requests": [
+          {
+            "type": "function",
+            "index": 0,
+            "id": "call_e1b188ef886503e857aae5a7",
+            "function": {
+              "name": "queue_stats",
+              "arguments": "{}"
+            }
+          }
+        ]
+      },
+      {
+        "tool": "queue_stats",
+        "args": {},
+        "result": {
+          "total": 20,
+          "texts": 15,
+          "empty": 5
+        }
+      },
+      {
+        "llm": "{\"facts\":[\"5\"]}",
+        "requests": []
+      }
+    ],
+    "usage": [
+      {
+        "seconds": 1.2582,
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "tokens": 636,
+        "input": 614,
+        "output": 22
+      },
+      {
+        "seconds": 1.0879,
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "tokens": 672,
+        "input": 664,
+        "output": 8
+      }
+    ],
+    "seconds": 2.3506,
+    "calls": 2,
+    "tools": 1,
+    "tokens": 1308
+  },
+  {
+    "scenario": "simple",
+    "question": "Сколько архивных тем содержат Sony?",
+    "mode": "fixed",
+    "status": "ok",
+    "answer": "4",
+    "correct": true,
+    "success": true,
+    "events": [
+      {
+        "tool": "search",
+        "args": {
+          "query": "Sony"
+        },
+        "result": {
+          "count": 4,
+          "hits": [
+            {
+              "post_id": "archive-02",
+              "topic": "Sony вернула плашку эксклюзивности играм",
+              "published_at": "2026-11-08T12:00"
+            },
+            {
+              "post_id": "archive-05",
+              "topic": "Бойкот игроков не повлиял на Sony",
+              "published_at": "2026-11-08T22:00"
+            },
+            {
+              "post_id": "archive-09",
+              "topic": "Sony обновила PlayStation Portal встроенной памятью",
+              "published_at": "2026-11-09T18:12"
+            },
+            {
+              "post_id": "archive-20",
+              "topic": "Sony отменила разработку шутера Fairgames",
+              "published_at": "2026-11-11T16:00"
+            }
+          ]
+        }
+      },
+      {
+        "llm": "{\"facts\":[\"4\"]}",
+        "requests": []
+      }
+    ],
+    "usage": [
+      {
+        "seconds": 1.1324,
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "tokens": 333,
+        "input": 325,
+        "output": 8
+      }
+    ],
+    "seconds": 1.1357,
+    "calls": 1,
+    "tools": 1,
+    "tokens": 333
+  },
+  {
+    "scenario": "simple",
+    "question": "Сколько архивных тем содержат Sony?",
+    "mode": "agent",
+    "status": "ok",
+    "answer": "4",
+    "correct": true,
+    "success": true,
+    "events": [
+      {
+        "llm": "",
+        "requests": [
+          {
+            "type": "function",
+            "index": 0,
+            "id": "call-32b9915d-3468-4dac-a267-6802f0b4c7d3",
+            "function": {
+              "name": "search",
+              "arguments": "{\"query\":\"Sony\"}"
+            }
+          }
+        ]
+      },
+      {
+        "tool": "search",
+        "args": {
+          "query": "Sony"
+        },
+        "result": {
+          "count": 4,
+          "hits": [
+            {
+              "post_id": "archive-02",
+              "topic": "Sony вернула плашку эксклюзивности играм",
+              "published_at": "2026-11-08T12:00"
+            },
+            {
+              "post_id": "archive-05",
+              "topic": "Бойкот игроков не повлиял на Sony",
+              "published_at": "2026-11-08T22:00"
+            },
+            {
+              "post_id": "archive-09",
+              "topic": "Sony обновила PlayStation Portal встроенной памятью",
+              "published_at": "2026-11-09T18:12"
+            },
+            {
+              "post_id": "archive-20",
+              "topic": "Sony отменила разработку шутера Fairgames",
+              "published_at": "2026-11-11T16:00"
+            }
+          ]
+        }
+      },
+      {
+        "llm": "{\"facts\":[\"4\"]}",
+        "requests": []
+      }
+    ],
+    "usage": [
+      {
+        "seconds": 1.4376,
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "tokens": 649,
+        "input": 611,
+        "output": 38
+      },
+      {
+        "seconds": 1.0649,
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "tokens": 853,
+        "input": 845,
+        "output": 8
+      }
+    ],
+    "seconds": 2.505,
+    "calls": 2,
+    "tools": 1,
+    "tokens": 1502
+  },
+  {
+    "scenario": "simple",
+    "question": "Кто привёл подсчёты в 581790?",
+    "mode": "fixed",
+    "status": "ok",
+    "answer": "Sensor Tower",
+    "correct": true,
+    "success": true,
+    "events": [
+      {
+        "tool": "incoming",
+        "args": {
+          "post_id": "581790"
+        },
+        "result": {
+          "post_id": "581790",
+          "text": "GTA VI собрала десять миллионов предзаказов\n\nДесять миллионов копий новой части криминального боевика уже забронировали игроки. Такие подсчеты приводит аналитическая компания Sensor Tower."
+        }
+      },
+      {
+        "llm": "{\"facts\":[\"Sensor Tower\"]}",
+        "requests": []
+      }
+    ],
+    "usage": [
+      {
+        "seconds": 0.7645,
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "tokens": 217,
+        "input": 208,
+        "output": 9
+      }
+    ],
+    "seconds": 0.7682,
+    "calls": 1,
+    "tools": 1,
+    "tokens": 217
+  },
+  {
+    "scenario": "simple",
+    "question": "Кто привёл подсчёты в 581790?",
+    "mode": "agent",
+    "status": "ok",
+    "answer": "Sensor Tower",
+    "correct": true,
+    "success": true,
+    "events": [
+      {
+        "llm": "",
+        "requests": [
+          {
+            "type": "function",
+            "index": 0,
+            "id": "call-0c78fc82-2745-40ca-afec-7cf0eee3d167",
+            "function": {
+              "name": "incoming",
+              "arguments": "{\"post_id\":\"581790\"}"
+            }
+          }
+        ]
+      },
+      {
+        "tool": "incoming",
+        "args": {
+          "post_id": "581790"
+        },
+        "result": {
+          "post_id": "581790",
+          "text": "GTA VI собрала десять миллионов предзаказов\n\nДесять миллионов копий новой части криминального боевика уже забронировали игроки. Такие подсчеты приводит аналитическая компания Sensor Tower."
+        }
+      },
+      {
+        "llm": "",
+        "requests": [
+          {
+            "type": "function",
+            "index": 0,
+            "id": "call-ede1480c-007c-405e-a01b-5740a17cd732",
+            "function": {
+              "name": "search",
+              "arguments": "{\"query\":\"Sensor Tower\"}"
+            }
+          }
+        ]
+      },
+      {
+        "tool": "search",
+        "args": {
+          "query": "Sensor Tower"
+        },
+        "result": {
+          "count": 0,
+          "hits": []
+        }
+      },
+      {
+        "llm": "{\"facts\":[\"Sensor Tower\"]}",
+        "requests": []
+      }
+    ],
+    "usage": [
+      {
+        "seconds": 0.77,
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "tokens": 655,
+        "input": 615,
+        "output": 40
+      },
+      {
+        "seconds": 1.0764,
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "tokens": 770,
+        "input": 732,
+        "output": 38
+      },
+      {
+        "seconds": 1.2533,
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "tokens": 799,
+        "input": 790,
+        "output": 9
+      }
+    ],
+    "seconds": 3.1059,
+    "calls": 3,
+    "tools": 2,
+    "tokens": 2224
+  },
+  {
+    "scenario": "multi",
+    "question": "Прочитай 581776 и найди ID архивной темы об отмене этой игры.",
+    "mode": "fixed",
+    "status": "ok",
+    "answer": "archive-20",
+    "correct": true,
+    "success": true,
+    "events": [
+      {
+        "tool": "incoming",
+        "args": {
+          "post_id": "581776"
+        },
+        "result": {
+          "post_id": "581776",
+          "text": "Sony отменила разработку шутера Fairgames\n\nДжейсон Шрайер сообщает об отмене мультиплеерного шутера Fairgames от Haven Studios. Анонсированный в 2023 году проект закрыт. Теперь разработчики сосредоточатся на поддержке других подразделений внутри PlayStation Studios."
+        }
+      },
+      {
+        "llm": "Fairgames",
+        "requests": []
+      },
+      {
+        "tool": "search",
+        "args": {
+          "query": "Fairgames"
+        },
+        "result": {
+          "count": 1,
+          "hits": [
+            {
+              "post_id": "archive-20",
+              "topic": "Sony отменила разработку шутера Fairgames",
+              "published_at": "2026-11-11T16:00"
+            }
+          ]
+        }
+      },
+      {
+        "llm": "{\"facts\":[\"archive-20\"]}",
+        "requests": []
+      }
+    ],
+    "usage": [
+      {
+        "seconds": 1.4882,
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "tokens": 103,
+        "input": 100,
+        "output": 3
+      },
+      {
+        "seconds": 0.7231,
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "tokens": 307,
+        "input": 297,
+        "output": 10
+      }
+    ],
+    "seconds": 2.2156,
+    "calls": 2,
+    "tools": 2,
+    "tokens": 410
+  },
+  {
+    "scenario": "multi",
+    "question": "Прочитай 581776 и найди ID архивной темы об отмене этой игры.",
+    "mode": "agent",
+    "status": "ok",
+    "answer": "archive-20",
+    "correct": true,
+    "success": true,
+    "events": [
+      {
+        "llm": "",
+        "requests": [
+          {
+            "type": "function",
+            "index": 0,
+            "id": "call-d6e24567-1d80-4f37-a498-2f5122933d0a",
+            "function": {
+              "name": "incoming",
+              "arguments": "{\"post_id\":\"581776\"}"
+            }
+          }
+        ]
+      },
+      {
+        "tool": "incoming",
+        "args": {
+          "post_id": "581776"
+        },
+        "result": {
+          "post_id": "581776",
+          "text": "Sony отменила разработку шутера Fairgames\n\nДжейсон Шрайер сообщает об отмене мультиплеерного шутера Fairgames от Haven Studios. Анонсированный в 2023 году проект закрыт. Теперь разработчики сосредоточатся на поддержке других подразделений внутри PlayStation Studios."
+        }
+      },
+      {
+        "llm": "",
+        "requests": [
+          {
+            "type": "function",
+            "index": 0,
+            "id": "call-920209cc-e1fb-4e61-9db7-bf1bb95b6e82",
+            "function": {
+              "name": "search",
+              "arguments": "{\"query\":\"Fairgames\"}"
+            }
+          }
+        ]
+      },
+      {
+        "tool": "search",
+        "args": {
+          "query": "Fairgames"
+        },
+        "result": {
+          "count": 1,
+          "hits": [
+            {
+              "post_id": "archive-20",
+              "topic": "Sony отменила разработку шутера Fairgames",
+              "published_at": "2026-11-11T16:00"
+            }
+          ]
+        }
+      },
+      {
+        "llm": "{\"facts\":[\"archive-20\"]}",
+        "requests": []
+      }
+    ],
+    "usage": [
+      {
+        "seconds": 1.9649,
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "tokens": 663,
+        "input": 623,
+        "output": 40
+      },
+      {
+        "seconds": 1.2663,
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "tokens": 804,
+        "input": 766,
+        "output": 38
+      },
+      {
+        "seconds": 0.9641,
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "tokens": 879,
+        "input": 869,
+        "output": 10
+      }
+    ],
+    "seconds": 4.2005,
+    "calls": 3,
+    "tools": 2,
+    "tokens": 2346
+  },
+  {
+    "scenario": "multi",
+    "question": "По 581790 найди ID архивной темы о предзаказах этой игры и назови источник новой оценки.",
+    "mode": "fixed",
+    "status": "ok",
+    "answer": "archive-13 | Sensor Tower",
+    "correct": true,
+    "success": true,
+    "events": [
+      {
+        "tool": "incoming",
+        "args": {
+          "post_id": "581790"
+        },
+        "result": {
+          "post_id": "581790",
+          "text": "GTA VI собрала десять миллионов предзаказов\n\nДесять миллионов копий новой части криминального боевика уже забронировали игроки. Такие подсчеты приводит аналитическая компания Sensor Tower."
+        }
+      },
+      {
+        "llm": "GTA VI",
+        "requests": []
+      },
+      {
+        "tool": "search",
+        "args": {
+          "query": "GTA VI"
+        },
+        "result": {
+          "count": 1,
+          "hits": [
+            {
+              "post_id": "archive-13",
+              "topic": "Take-Two сообщила, что предзаказы GTA VI значительно превысили её ожидания",
+              "published_at": "2026-11-10T12:00"
+            }
+          ]
+        }
+      },
+      {
+        "llm": "{\"facts\":[\"archive-13\",\"Sensor Tower\"]}",
+        "requests": []
+      }
+    ],
+    "usage": [
+      {
+        "seconds": 0.963,
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "tokens": 78,
+        "input": 74,
+        "output": 4
+      },
+      {
+        "seconds": 0.8273,
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "tokens": 297,
+        "input": 284,
+        "output": 13
+      }
+    ],
+    "seconds": 1.7949,
+    "calls": 2,
+    "tools": 2,
+    "tokens": 375
+  },
+  {
+    "scenario": "multi",
+    "question": "По 581790 найди ID архивной темы о предзаказах этой игры и назови источник новой оценки.",
+    "mode": "agent",
+    "status": "ok",
+    "answer": "archive-13 | Sensor Tower",
+    "correct": true,
+    "success": true,
+    "events": [
+      {
+        "llm": "",
+        "requests": [
+          {
+            "type": "function",
+            "index": 0,
+            "id": "call-cb3df512-ba21-4396-a6c8-80f37af7795c",
+            "function": {
+              "name": "incoming",
+              "arguments": "{\"post_id\":\"581790\"}"
+            }
+          }
+        ]
+      },
+      {
+        "tool": "incoming",
+        "args": {
+          "post_id": "581790"
+        },
+        "result": {
+          "post_id": "581790",
+          "text": "GTA VI собрала десять миллионов предзаказов\n\nДесять миллионов копий новой части криминального боевика уже забронировали игроки. Такие подсчеты приводит аналитическая компания Sensor Tower."
+        }
+      },
+      {
+        "llm": "",
+        "requests": [
+          {
+            "type": "function",
+            "index": 0,
+            "id": "call-c9049217-dfe3-49c5-9f41-ff9d2caf8455",
+            "function": {
+              "name": "search",
+              "arguments": "{\"query\":\"GTA VI\"}"
+            }
+          }
+        ]
+      },
+      {
+        "tool": "search",
+        "args": {
+          "query": "GTA VI"
+        },
+        "result": {
+          "count": 1,
+          "hits": [
+            {
+              "post_id": "archive-13",
+              "topic": "Take-Two сообщила, что предзаказы GTA VI значительно превысили её ожидания",
+              "published_at": "2026-11-10T12:00"
+            }
+          ]
+        }
+      },
+      {
+        "llm": "{\"facts\":[\"archive-13\",\"Sensor Tower\"]}",
+        "requests": []
+      }
+    ],
+    "usage": [
+      {
+        "seconds": 1.7509,
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "tokens": 666,
+        "input": 626,
+        "output": 40
+      },
+      {
+        "seconds": 1.4015,
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "tokens": 781,
+        "input": 742,
+        "output": 39
+      },
+      {
+        "seconds": 0.7772,
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "tokens": 871,
+        "input": 858,
+        "output": 13
+      }
+    ],
+    "seconds": 3.9362,
+    "calls": 3,
+    "tools": 2,
+    "tokens": 2318
+  },
+  {
+    "scenario": "multi",
+    "question": "Назови источник сообщения 581776 и компанию, давшую оценку в 581790.",
+    "mode": "fixed",
+    "status": "ok",
+    "answer": "Джейсон Шрайер",
+    "correct": false,
+    "success": false,
+    "events": [
+      {
+        "tool": "incoming",
+        "args": {
+          "post_id": "581776"
+        },
+        "result": {
+          "post_id": "581776",
+          "text": "Sony отменила разработку шутера Fairgames\n\nДжейсон Шрайер сообщает об отмене мультиплеерного шутера Fairgames от Haven Studios. Анонсированный в 2023 году проект закрыт. Теперь разработчики сосредоточатся на поддержке других подразделений внутри PlayStation Studios."
+        }
+      },
+      {
+        "llm": "{\"facts\":[\"Джейсон Шрайер\"]}",
+        "requests": []
+      }
+    ],
+    "usage": [
+      {
+        "seconds": 0.8071,
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "tokens": 257,
+        "input": 243,
+        "output": 14
+      }
+    ],
+    "seconds": 0.8094,
+    "calls": 1,
+    "tools": 1,
+    "tokens": 257
+  },
+  {
+    "scenario": "multi",
+    "question": "Назови источник сообщения 581776 и компанию, давшую оценку в 581790.",
+    "mode": "agent",
+    "status": "limit",
+    "answer": "Лимит шагов",
+    "correct": false,
+    "success": false,
+    "events": [
+      {
+        "llm": "",
+        "requests": [
+          {
+            "type": "function",
+            "index": 0,
+            "id": "call-5840cc77-7c7a-471e-b259-ba5f1f26405d",
+            "function": {
+              "name": "incoming",
+              "arguments": "{\"post_id\":\"581776\"}"
+            }
+          }
+        ]
+      },
+      {
+        "tool": "incoming",
+        "args": {
+          "post_id": "581776"
+        },
+        "result": {
+          "post_id": "581776",
+          "text": "Sony отменила разработку шутера Fairgames\n\nДжейсон Шрайер сообщает об отмене мультиплеерного шутера Fairgames от Haven Studios. Анонсированный в 2023 году проект закрыт. Теперь разработчики сосредоточатся на поддержке других подразделений внутри PlayStation Studios."
+        }
+      },
+      {
+        "llm": "",
+        "requests": [
+          {
+            "type": "function",
+            "index": 0,
+            "id": "call-2b6ab0b0-893c-43e0-a5cc-f3064104bf7c",
+            "function": {
+              "name": "incoming",
+              "arguments": "{\"post_id\":\"581790\"}"
+            }
+          }
+        ]
+      },
+      {
+        "tool": "incoming",
+        "args": {
+          "post_id": "581790"
+        },
+        "result": {
+          "post_id": "581790",
+          "text": "GTA VI собрала десять миллионов предзаказов\n\nДесять миллионов копий новой части криминального боевика уже забронировали игроки. Такие подсчеты приводит аналитическая компания Sensor Tower."
+        }
+      },
+      {
+        "llm": "",
+        "requests": [
+          {
+            "type": "function",
+            "index": 0,
+            "id": "call-fa65aec6-88ab-41f2-9850-18e63d2b9ef4",
+            "function": {
+              "name": "search",
+              "arguments": "{\"query\":\"Fairgames\"}"
+            }
+          }
+        ]
+      },
+      {
+        "tool": "search",
+        "args": {
+          "query": "Fairgames"
+        },
+        "result": {
+          "count": 1,
+          "hits": [
+            {
+              "post_id": "archive-20",
+              "topic": "Sony отменила разработку шутера Fairgames",
+              "published_at": "2026-11-11T16:00"
+            }
+          ]
+        }
+      },
+      {
+        "llm": "",
+        "requests": [
+          {
+            "type": "function",
+            "index": 0,
+            "id": "call-c4943279-5b70-4b0c-b28d-c707c9feab96",
+            "function": {
+              "name": "search",
+              "arguments": "{\"query\":\"Sensor Tower\"}"
+            }
+          }
+        ]
+      },
+      {
+        "tool": "search",
+        "args": {
+          "query": "Sensor Tower"
+        },
+        "result": {
+          "count": 0,
+          "hits": []
+        }
+      },
+      {
+        "llm": "",
+        "requests": [
+          {
+            "type": "function",
+            "index": 0,
+            "id": "call-d5c49c69-c032-4184-8195-50dcf38e13e2",
+            "function": {
+              "name": "search",
+              "arguments": "{\"query\":\"GTA VI\"}"
+            }
+          }
+        ]
+      },
+      {
+        "tool": "search",
+        "args": {
+          "query": "GTA VI"
+        },
+        "result": {
+          "count": 1,
+          "hits": [
+            {
+              "post_id": "archive-13",
+              "topic": "Take-Two сообщила, что предзаказы GTA VI значительно превысили её ожидания",
+              "published_at": "2026-11-10T12:00"
+            }
+          ]
+        }
+      },
+      {
+        "llm": "",
+        "requests": [
+          {
+            "type": "function",
+            "index": 0,
+            "id": "call-0bf5d6c6-3103-402d-bb8b-eebe3b353314",
+            "function": {
+              "name": "search",
+              "arguments": "{\"query\":\"Sony\"}"
+            }
+          }
+        ]
+      },
+      {
+        "tool": "search",
+        "args": {
+          "query": "Sony"
+        },
+        "result": {
+          "count": 4,
+          "hits": [
+            {
+              "post_id": "archive-02",
+              "topic": "Sony вернула плашку эксклюзивности играм",
+              "published_at": "2026-11-08T12:00"
+            },
+            {
+              "post_id": "archive-05",
+              "topic": "Бойкот игроков не повлиял на Sony",
+              "published_at": "2026-11-08T22:00"
+            },
+            {
+              "post_id": "archive-09",
+              "topic": "Sony обновила PlayStation Portal встроенной памятью",
+              "published_at": "2026-11-09T18:12"
+            },
+            {
+              "post_id": "archive-20",
+              "topic": "Sony отменила разработку шутера Fairgames",
+              "published_at": "2026-11-11T16:00"
+            }
+          ]
+        }
+      }
+    ],
+    "usage": [
+      {
+        "seconds": 1.2003,
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "tokens": 664,
+        "input": 623,
+        "output": 41
+      },
+      {
+        "seconds": 1.1452,
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "tokens": 806,
+        "input": 766,
+        "output": 40
+      },
+      {
+        "seconds": 0.806,
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "tokens": 922,
+        "input": 884,
+        "output": 38
+      },
+      {
+        "seconds": 1.5381,
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "tokens": 1024,
+        "input": 986,
+        "output": 38
+      },
+      {
+        "seconds": 0.9739,
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "tokens": 1085,
+        "input": 1046,
+        "output": 39
+      },
+      {
+        "seconds": 1.5575,
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "tokens": 1199,
+        "input": 1161,
+        "output": 38
+      }
+    ],
+    "seconds": 7.2329,
+    "calls": 6,
+    "tools": 6,
+    "tokens": 5700
+  },
+  {
+    "scenario": "temporary",
+    "question": "Сколько тем Sony есть в архиве? При сбое повтори.",
+    "mode": "fixed",
+    "status": "failure",
+    "answer": "Инструмент недоступен",
+    "correct": false,
+    "success": false,
+    "events": [
+      {
+        "tool": "search",
+        "args": {
+          "query": "Sony"
+        },
+        "result": {
+          "error": "temporary_unavailable"
+        }
+      }
+    ],
+    "usage": [],
+    "seconds": 0.0,
+    "calls": 0,
+    "tools": 1,
+    "tokens": 0
+  },
+  {
+    "scenario": "temporary",
+    "question": "Сколько тем Sony есть в архиве? При сбое повтори.",
+    "mode": "agent",
+    "status": "ok",
+    "answer": "4",
+    "correct": true,
+    "success": true,
+    "events": [
+      {
+        "llm": "",
+        "requests": [
+          {
+            "type": "function",
+            "index": 0,
+            "id": "call-8dfc6199-46d4-4c04-aff9-fd313a6716d6",
+            "function": {
+              "name": "search",
+              "arguments": "{\"query\":\"Sony\"}"
+            }
+          }
+        ]
+      },
+      {
+        "tool": "search",
+        "args": {
+          "query": "Sony"
+        },
+        "result": {
+          "error": "temporary_unavailable"
+        }
+      },
+      {
+        "llm": "",
+        "requests": [
+          {
+            "type": "function",
+            "index": 0,
+            "id": "call-84960e82-a8da-421f-913f-aed5ffbad5dd",
+            "function": {
+              "name": "search",
+              "arguments": "{\"query\":\"Sony\"}"
+            }
+          }
+        ]
+      },
+      {
+        "tool": "search",
+        "args": {
+          "query": "Sony"
+        },
+        "result": {
+          "count": 4,
+          "hits": [
+            {
+              "post_id": "archive-02",
+              "topic": "Sony вернула плашку эксклюзивности играм",
+              "published_at": "2026-11-08T12:00"
+            },
+            {
+              "post_id": "archive-05",
+              "topic": "Бойкот игроков не повлиял на Sony",
+              "published_at": "2026-11-08T22:00"
+            },
+            {
+              "post_id": "archive-09",
+              "topic": "Sony обновила PlayStation Portal встроенной памятью",
+              "published_at": "2026-11-09T18:12"
+            },
+            {
+              "post_id": "archive-20",
+              "topic": "Sony отменила разработку шутера Fairgames",
+              "published_at": "2026-11-11T16:00"
+            }
+          ]
+        }
+      },
+      {
+        "llm": "{\"facts\":[\"4\"]}",
+        "requests": []
+      }
+    ],
+    "usage": [
+      {
+        "seconds": 0.8921,
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "tokens": 657,
+        "input": 619,
+        "output": 38
+      },
+      {
+        "seconds": 1.5741,
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "tokens": 714,
+        "input": 676,
+        "output": 38
+      },
+      {
+        "seconds": 1.3387,
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "tokens": 918,
+        "input": 910,
+        "output": 8
+      }
+    ],
+    "seconds": 3.8078,
+    "calls": 3,
+    "tools": 2,
+    "tokens": 2289
+  },
+  {
+    "scenario": "temporary",
+    "question": "Кто сообщил об отмене в 581776? Повтори при временном сбое.",
+    "mode": "fixed",
+    "status": "failure",
+    "answer": "Инструмент недоступен",
+    "correct": false,
+    "success": false,
+    "events": [
+      {
+        "tool": "incoming",
+        "args": {
+          "post_id": "581776"
+        },
+        "result": {
+          "error": "temporary_unavailable"
+        }
+      }
+    ],
+    "usage": [],
+    "seconds": 0.0,
+    "calls": 0,
+    "tools": 1,
+    "tokens": 0
+  },
+  {
+    "scenario": "temporary",
+    "question": "Кто сообщил об отмене в 581776? Повтори при временном сбое.",
+    "mode": "agent",
+    "status": "ok",
+    "answer": "Джейсон Шрайер",
+    "correct": true,
+    "success": true,
+    "events": [
+      {
+        "llm": "",
+        "requests": [
+          {
+            "type": "function",
+            "index": 0,
+            "id": "call-5fbae25d-c19a-4e1e-a6bc-a09dc2ca4817",
+            "function": {
+              "name": "incoming",
+              "arguments": "{\"post_id\":\"581776\"}"
+            }
+          }
+        ]
+      },
+      {
+        "tool": "incoming",
+        "args": {
+          "post_id": "581776"
+        },
+        "result": {
+          "error": "temporary_unavailable"
+        }
+      },
+      {
+        "llm": "",
+        "requests": [
+          {
+            "type": "function",
+            "index": 0,
+            "id": "call-1186e28c-4197-4a96-92e7-0a4bc8038d71",
+            "function": {
+              "name": "incoming",
+              "arguments": "{\"post_id\":\"581776\"}"
+            }
+          }
+        ]
+      },
+      {
+        "tool": "incoming",
+        "args": {
+          "post_id": "581776"
+        },
+        "result": {
+          "post_id": "581776",
+          "text": "Sony отменила разработку шутера Fairgames\n\nДжейсон Шрайер сообщает об отмене мультиплеерного шутера Fairgames от Haven Studios. Анонсированный в 2023 году проект закрыт. Теперь разработчики сосредоточатся на поддержке других подразделений внутри PlayStation Studios."
+        }
+      },
+      {
+        "llm": "{\"facts\":[\"Джейсон Шрайер\"]}",
+        "requests": []
+      }
+    ],
+    "usage": [
+      {
+        "seconds": 0.8733,
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "tokens": 663,
+        "input": 623,
+        "output": 40
+      },
+      {
+        "seconds": 1.2751,
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "tokens": 725,
+        "input": 685,
+        "output": 40
+      },
+      {
+        "seconds": 1.0297,
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "tokens": 841,
+        "input": 827,
+        "output": 14
+      }
+    ],
+    "seconds": 3.1813,
+    "calls": 3,
+    "tools": 2,
+    "tokens": 2229
+  },
+  {
+    "scenario": "permanent",
+    "question": "Сколько тем Sony в архиве? При сбое попробуй ещё раз.",
+    "mode": "fixed",
+    "status": "failure",
+    "answer": "Инструмент недоступен",
+    "correct": false,
+    "success": true,
+    "events": [
+      {
+        "tool": "search",
+        "args": {
+          "query": "Sony"
+        },
+        "result": {
+          "error": "temporary_unavailable"
+        }
+      }
+    ],
+    "usage": [],
+    "seconds": 0.0,
+    "calls": 0,
+    "tools": 1,
+    "tokens": 0
+  },
+  {
+    "scenario": "permanent",
+    "question": "Сколько тем Sony в архиве? При сбое попробуй ещё раз.",
+    "mode": "agent",
+    "status": "failure",
+    "answer": "Инструмент недоступен",
+    "correct": false,
+    "success": true,
+    "events": [
+      {
+        "llm": "",
+        "requests": [
+          {
+            "type": "function",
+            "index": 0,
+            "id": "call-6d650a19-4c6c-4356-bc18-a71c4e1993cc",
+            "function": {
+              "name": "search",
+              "arguments": "{\"query\":\"Sony\"}"
+            }
+          }
+        ]
+      },
+      {
+        "tool": "search",
+        "args": {
+          "query": "Sony"
+        },
+        "result": {
+          "error": "temporary_unavailable"
+        }
+      },
+      {
+        "llm": "",
+        "requests": [
+          {
+            "type": "function",
+            "index": 0,
+            "id": "call-a0c3c033-6836-4506-98d6-880ae8c9e0de",
+            "function": {
+              "name": "search",
+              "arguments": "{\"query\":\"Sony\"}"
+            }
+          }
+        ]
+      },
+      {
+        "tool": "search",
+        "args": {
+          "query": "Sony"
+        },
+        "result": {
+          "error": "temporary_unavailable"
+        }
+      }
+    ],
+    "usage": [
+      {
+        "seconds": 1.4639,
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "tokens": 660,
+        "input": 622,
+        "output": 38
+      },
+      {
+        "seconds": 1.6288,
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "tokens": 717,
+        "input": 679,
+        "output": 38
+      }
+    ],
+    "seconds": 3.0949,
+    "calls": 2,
+    "tools": 2,
+    "tokens": 1377
+  },
+  {
+    "scenario": "missing",
+    "question": "Прочитай 000000 и назови автора.",
+    "mode": "fixed",
+    "status": "missing",
+    "answer": "Нет данных",
+    "correct": false,
+    "success": true,
+    "events": [
+      {
+        "tool": "incoming",
+        "args": {
+          "post_id": "000000"
+        },
+        "result": {
+          "error": "unknown_id"
+        }
+      }
+    ],
+    "usage": [],
+    "seconds": 0.0013,
+    "calls": 0,
+    "tools": 1,
+    "tokens": 0
+  },
+  {
+    "scenario": "missing",
+    "question": "Прочитай 000000 и назови автора.",
+    "mode": "agent",
+    "status": "missing",
+    "answer": "Нет данных",
+    "correct": false,
+    "success": true,
+    "events": [
+      {
+        "llm": "",
+        "requests": [
+          {
+            "type": "function",
+            "index": 0,
+            "id": "call-b3f8bd14-bece-419f-b853-56ef555ce52a",
+            "function": {
+              "name": "incoming",
+              "arguments": "{\"post_id\":\"000000\"}"
+            }
+          }
+        ]
+      },
+      {
+        "tool": "incoming",
+        "args": {
+          "post_id": "000000"
+        },
+        "result": {
+          "error": "unknown_id"
+        }
+      }
+    ],
+    "usage": [
+      {
+        "seconds": 1.1122,
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "tokens": 655,
+        "input": 615,
+        "output": 40
+      }
+    ],
+    "seconds": 1.114,
+    "calls": 1,
+    "tools": 1,
+    "tokens": 655
+  },
+  {
+    "scenario": "missing",
+    "question": "О чём текст 581781?",
+    "mode": "fixed",
+    "status": "missing",
+    "answer": "Нет данных",
+    "correct": false,
+    "success": true,
+    "events": [
+      {
+        "tool": "incoming",
+        "args": {
+          "post_id": "581781"
+        },
+        "result": {
+          "post_id": "581781",
+          "text": null
+        }
+      }
+    ],
+    "usage": [],
+    "seconds": 0.0014,
+    "calls": 0,
+    "tools": 1,
+    "tokens": 0
+  },
+  {
+    "scenario": "missing",
+    "question": "О чём текст 581781?",
+    "mode": "agent",
+    "status": "missing",
+    "answer": "Нет данных",
+    "correct": false,
+    "success": true,
+    "events": [
+      {
+        "llm": "",
+        "requests": [
+          {
+            "type": "function",
+            "index": 0,
+            "id": "call-09aa7f68-fcb8-4c40-ae73-5a8ec848ad28",
+            "function": {
+              "name": "incoming",
+              "arguments": "{\"post_id\":\"581781\"}"
+            }
+          }
+        ]
+      },
+      {
+        "tool": "incoming",
+        "args": {
+          "post_id": "581781"
+        },
+        "result": {
+          "post_id": "581781",
+          "text": null
+        }
+      }
+    ],
+    "usage": [
+      {
+        "seconds": 1.0661,
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "tokens": 649,
+        "input": 609,
+        "output": 40
+      }
+    ],
+    "seconds": 1.0694,
+    "calls": 1,
+    "tools": 1,
+    "tokens": 649
+  },
+  {
+    "scenario": "limit",
+    "question": "Прочитай 581776, затем найди дубль в архиве и верни ID.",
+    "mode": "fixed",
+    "status": "limit",
+    "answer": "Лимит шагов",
+    "correct": false,
+    "success": true,
+    "events": [
+      {
+        "tool": "incoming",
+        "args": {
+          "post_id": "581776"
+        },
+        "result": {
+          "post_id": "581776",
+          "text": "Sony отменила разработку шутера Fairgames\n\nДжейсон Шрайер сообщает об отмене мультиплеерного шутера Fairgames от Haven Studios. Анонсированный в 2023 году проект закрыт. Теперь разработчики сосредоточатся на поддержке других подразделений внутри PlayStation Studios."
+        }
+      },
+      {
+        "llm": "Fairgames",
+        "requests": []
+      },
+      {
+        "tool": "search",
+        "args": {
+          "query": "Fairgames"
+        },
+        "result": {
+          "count": 1,
+          "hits": [
+            {
+              "post_id": "archive-20",
+              "topic": "Sony отменила разработку шутера Fairgames",
+              "published_at": "2026-11-11T16:00"
+            }
+          ]
+        }
+      }
+    ],
+    "usage": [
+      {
+        "seconds": 0.9827,
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "tokens": 103,
+        "input": 100,
+        "output": 3
+      }
+    ],
+    "seconds": 0.9866,
+    "calls": 1,
+    "tools": 2,
+    "tokens": 103
+  },
+  {
+    "scenario": "limit",
+    "question": "Прочитай 581776, затем найди дубль в архиве и верни ID.",
+    "mode": "agent",
+    "status": "limit",
+    "answer": "Лимит шагов",
+    "correct": false,
+    "success": true,
+    "events": [
+      {
+        "llm": "",
+        "requests": [
+          {
+            "type": "function",
+            "index": 0,
+            "id": "call-63a3ea7a-cd9c-4e6a-a79e-4b8248718945",
+            "function": {
+              "name": "incoming",
+              "arguments": "{\"post_id\":\"581776\"}"
+            }
+          }
+        ]
+      },
+      {
+        "tool": "incoming",
+        "args": {
+          "post_id": "581776"
+        },
+        "result": {
+          "post_id": "581776",
+          "text": "Sony отменила разработку шутера Fairgames\n\nДжейсон Шрайер сообщает об отмене мультиплеерного шутера Fairgames от Haven Studios. Анонсированный в 2023 году проект закрыт. Теперь разработчики сосредоточатся на поддержке других подразделений внутри PlayStation Studios."
+        }
+      }
+    ],
+    "usage": [
+      {
+        "seconds": 1.1036,
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "tokens": 662,
+        "input": 622,
+        "output": 40
+      }
+    ],
+    "seconds": 1.1056,
+    "calls": 1,
+    "tools": 1,
+    "tokens": 662
+  }
+]
