@@ -1,0 +1,63 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "main_fact": {
+      "maxLength": 220,
+      "minLength": 4,
+      "title": "Main Fact",
+      "type": "string"
+    },
+    "fact_kind": {
+      "enum": [
+        "event",
+        "claim",
+        "estimate",
+        "plan"
+      ],
+      "title": "Fact Kind",
+      "type": "string"
+    },
+    "attribution": {
+      "anyOf": [
+        {
+          "minLength": 1,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Attribution"
+    },
+    "evidence": {
+      "maxLength": 300,
+      "minLength": 4,
+      "title": "Evidence",
+      "type": "string"
+    },
+    "must_keep": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "maxItems": 3,
+      "minItems": 1,
+      "title": "Must Keep",
+      "type": "array"
+    },
+    "has_number": {
+      "title": "Has Number",
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "main_fact",
+    "fact_kind",
+    "attribution",
+    "evidence",
+    "must_keep",
+    "has_number"
+  ],
+  "title": "Fact",
+  "type": "object"
+}
