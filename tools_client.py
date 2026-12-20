@@ -80,13 +80,31 @@ async def solve(test, session, specs):
                 seconds=round(time.perf_counter()-start,4))
 
 
+def failing_stats():
+    raise OSError('test')
+
+
 async def run(session, live, started):
     specs = {t.name:t for t in ((await session.list_tools()).tools if session else await server.list_tools())}
     assert set(specs) == set(FUNCTIONS)
     mode = "mcp" if session else "direct"
     report = dict(setup_seconds=round(time.perf_counter()-started,4), tools=list(specs))
     report["negative"] = [dict(name=n, args=a, result=await dispatch(session,specs,n,a)) for n,a in BAD]
-    assert all("error" in x["result"] for x in report["negative"])
+    expected = ["forbidden", "invalid_arguments", "invalid_arguments", "unknown_id", "empty_query"]
+    actual = [x["result"].get("error") for x in report["negative"]]
+    if actual != expected:
+        raise AssertionError((mode, actual, expected))
+    print(mode, "отклонённые запросы:", ", ".join(actual))
+    if not live:
+        # Изолированно имитируем сбой чтения или обрыв транспорта MCP.
+        from unittest.mock import patch
+        target = (patch.object(session, "call_tool", side_effect=ConnectionError("test"))
+                  if session else patch.dict(FUNCTIONS, {"queue_stats": failing_stats}))
+        with target:
+            failure = await dispatch(session, specs, "queue_stats", {})
+        assert failure == {"error": "execution_failed"}
+        print(mode, "сбой исполнения:", failure["error"])
+
     for _, plan, _ in TESTS:
         for name, args in plan:
             assert await dispatch(session,specs,name,args) == FUNCTIONS[name](**args)
@@ -108,3 +126,4 @@ async def main(live):
 
 if __name__ == "__main__":
     asyncio.run(main("--live" in sys.argv))
+
