@@ -1,0 +1,309 @@
+{
+  "setup_seconds": 0.6056,
+  "tools": [
+    "incoming",
+    "search",
+    "queue_stats"
+  ],
+  "negative": [
+    {
+      "name": "delete",
+      "args": {},
+      "result": {
+        "error": "forbidden"
+      }
+    },
+    {
+      "name": "incoming",
+      "args": {
+        "post_id": "../../.env"
+      },
+      "result": {
+        "error": "invalid_arguments"
+      }
+    },
+    {
+      "name": "search",
+      "args": {
+        "query": "Sony",
+        "path": "x"
+      },
+      "result": {
+        "error": "invalid_arguments"
+      }
+    },
+    {
+      "name": "incoming",
+      "args": {
+        "post_id": "000000"
+      },
+      "result": {
+        "error": "unknown_id"
+      }
+    },
+    {
+      "name": "search",
+      "args": {
+        "query": "  "
+      },
+      "result": {
+        "error": "empty_query"
+      }
+    }
+  ],
+  "tests": [
+    {
+      "question": "Сколько в очереди сообщений без текста? Ответь числом.",
+      "calls": [
+        {
+          "name": "queue_stats",
+          "args": {},
+          "result": {
+            "total": 20,
+            "texts": 15,
+            "empty": 5
+          },
+          "ms": 2.298
+        }
+      ],
+      "usage": [
+        {
+          "seconds": 1.0859,
+          "model": "deepseek/deepseek-v4.1-flash-1214",
+          "tokens": 564,
+          "input": 542,
+          "output": 22
+        },
+        {
+          "seconds": 1.0161,
+          "model": "deepseek/deepseek-v4.1-flash-1214",
+          "tokens": 597,
+          "input": 595,
+          "output": 2
+        }
+      ],
+      "answer": "5",
+      "correct": true,
+      "errors": [],
+      "success": true,
+      "seconds": 2.1054
+    },
+    {
+      "question": "Найди в архиве по строке Sony. Сколько совпадений? Ответь числом.",
+      "calls": [
+        {
+          "name": "search",
+          "args": {
+            "query": "Sony"
+          },
+          "result": {
+            "count": 4,
+            "hits": [
+              {
+                "post_id": "archive-02",
+                "topic": "Sony вернула плашку эксклюзивности играм",
+                "published_at": "2026-11-08T12:00"
+              },
+              {
+                "post_id": "archive-05",
+                "topic": "Бойкот игроков не повлиял на Sony",
+                "published_at": "2026-11-08T22:00"
+              },
+              {
+                "post_id": "archive-09",
+                "topic": "Sony обновила PlayStation Portal встроенной памятью",
+                "published_at": "2026-11-09T18:12"
+              },
+              {
+                "post_id": "archive-20",
+                "topic": "Sony отменила разработку шутера Fairgames",
+                "published_at": "2026-11-11T16:00"
+              }
+            ]
+          },
+          "ms": 2.903
+        }
+      ],
+      "usage": [
+        {
+          "seconds": 0.9113,
+          "model": "deepseek/deepseek-v4.1-flash-1214",
+          "tokens": 585,
+          "input": 547,
+          "output": 38
+        },
+        {
+          "seconds": 0.7252,
+          "model": "deepseek/deepseek-v4.1-flash-1214",
+          "tokens": 784,
+          "input": 782,
+          "output": 2
+        }
+      ],
+      "answer": "4",
+      "correct": true,
+      "errors": [],
+      "success": true,
+      "seconds": 1.6409
+    },
+    {
+      "question": "Прочитай 581790. Какая компания привела подсчёты?",
+      "calls": [
+        {
+          "name": "incoming",
+          "args": {
+            "post_id": "581790"
+          },
+          "result": {
+            "post_id": "581790",
+            "text": "GTA VI собрала десять миллионов предзаказов\n\nДесять миллионов копий новой части криминального боевика уже забронировали игроки. Такие подсчеты приводит аналитическая компания Sensor Tower."
+          },
+          "ms": 3.485
+        }
+      ],
+      "usage": [
+        {
+          "seconds": 0.9093,
+          "model": "deepseek/deepseek-v4.1-flash-1214",
+          "tokens": 587,
+          "input": 547,
+          "output": 40
+        },
+        {
+          "seconds": 0.7257,
+          "model": "deepseek/deepseek-v4.1-flash-1214",
+          "tokens": 677,
+          "input": 661,
+          "output": 16
+        }
+      ],
+      "answer": "Подсчёты привела аналитическая компания Sensor Tower.",
+      "correct": true,
+      "errors": [],
+      "success": true,
+      "seconds": 1.6403
+    },
+    {
+      "question": "Прочитай 581776, затем найди в архиве по названию отменённой игры. Дай название игры и ID дубля.",
+      "calls": [
+        {
+          "name": "incoming",
+          "args": {
+            "post_id": "581776"
+          },
+          "result": {
+            "post_id": "581776",
+            "text": "Sony отменила разработку шутера Fairgames\n\nДжейсон Шрайер сообщает об отмене мультиплеерного шутера Fairgames от Haven Studios. Анонсированный в 2023 году проект закрыт. Теперь разработчики сосредоточатся на поддержке других подразделений внутри PlayStation Studios."
+          },
+          "ms": 2.374
+        },
+        {
+          "name": "search",
+          "args": {
+            "query": "Fairgames"
+          },
+          "result": {
+            "count": 1,
+            "hits": [
+              {
+                "post_id": "archive-20",
+                "topic": "Sony отменила разработку шутера Fairgames",
+                "published_at": "2026-11-11T16:00"
+              }
+            ]
+          },
+          "ms": 3.242
+        }
+      ],
+      "usage": [
+        {
+          "seconds": 1.1203,
+          "model": "deepseek/deepseek-v4.1-flash-1214",
+          "tokens": 601,
+          "input": 561,
+          "output": 40
+        },
+        {
+          "seconds": 0.7808,
+          "model": "deepseek/deepseek-v4.1-flash-1214",
+          "tokens": 741,
+          "input": 703,
+          "output": 38
+        },
+        {
+          "seconds": 0.9613,
+          "model": "deepseek/deepseek-v4.1-flash-1214",
+          "tokens": 826,
+          "input": 808,
+          "output": 18
+        }
+      ],
+      "answer": "Игра: Fairgames. Дубль в архиве: archive-20.",
+      "correct": true,
+      "errors": [],
+      "success": true,
+      "seconds": 2.8708
+    },
+    {
+      "question": "Прочитай 581790, затем найди в архиве по названию игры с римской цифрой. Дай ID темы и источник новой оценки.",
+      "calls": [
+        {
+          "name": "incoming",
+          "args": {
+            "post_id": "581790"
+          },
+          "result": {
+            "post_id": "581790",
+            "text": "GTA VI собрала десять миллионов предзаказов\n\nДесять миллионов копий новой части криминального боевика уже забронировали игроки. Такие подсчеты приводит аналитическая компания Sensor Tower."
+          },
+          "ms": 2.817
+        },
+        {
+          "name": "search",
+          "args": {
+            "query": "GTA VI"
+          },
+          "result": {
+            "count": 1,
+            "hits": [
+              {
+                "post_id": "archive-13",
+                "topic": "Take-Two сообщила, что предзаказы GTA VI значительно превысили её ожидания",
+                "published_at": "2026-11-10T12:00"
+              }
+            ]
+          },
+          "ms": 2.858
+        }
+      ],
+      "usage": [
+        {
+          "seconds": 0.7579,
+          "model": "deepseek/deepseek-v4.1-flash-1214",
+          "tokens": 602,
+          "input": 562,
+          "output": 40
+        },
+        {
+          "seconds": 0.9157,
+          "model": "deepseek/deepseek-v4.1-flash-1214",
+          "tokens": 718,
+          "input": 679,
+          "output": 39
+        },
+        {
+          "seconds": 1.2369,
+          "model": "deepseek/deepseek-v4.1-flash-1214",
+          "tokens": 816,
+          "input": 791,
+          "output": 25
+        }
+      ],
+      "answer": "ID темы: archive-13. Источник новой оценки — Sensor Tower (по данным сообщения 581790).",
+      "correct": true,
+      "errors": [],
+      "success": true,
+      "seconds": 2.9185
+    }
+  ]
+}
