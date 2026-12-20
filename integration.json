@@ -1,0 +1,71 @@
+{
+  "scenario": "demo",
+  "question": "Используй knowledge. Кто оценил предзаказы GTA VI? Верни компанию и ID источника.",
+  "mode": "agent",
+  "status": "ok",
+  "answer": "Sensor Tower | 581790",
+  "correct": true,
+  "success": true,
+  "events": [
+    {
+      "llm": "",
+      "requests": [
+        {
+          "type": "function",
+          "index": 0,
+          "id": "call-065d67ac-970e-4a59-a197-766d4940f45c",
+          "function": {
+            "name": "knowledge",
+            "arguments": "{\"query\":\"Кто оценил предзаказы GTA VI? компания и ID источника\"}"
+          }
+        }
+      ]
+    },
+    {
+      "tool": "knowledge",
+      "args": {
+        "query": "Кто оценил предзаказы GTA VI? компания и ID источника"
+      },
+      "result": {
+        "sources": [
+          {
+            "id": "archive-13",
+            "text": "Take-Two сообщила, что предзаказы GTA VI значительно превысили её ожидания"
+          },
+          {
+            "id": "581790",
+            "text": "GTA VI собрала десять миллионов предзаказов\n\nДесять миллионов копий новой части криминального боевика уже забронировали игроки. Такие подсчеты приводит аналитическая компания Sensor Tower."
+          },
+          {
+            "id": "581795",
+            "text": "Rockstar оценила новые кадры GTA VI\n\nПользователь onlyindade выложил короткий ролик GTA VI, снятый прямо на камеру внутриигрового смартфона.\n\nВидео демонстрирует реальные кадры с очень высоким уровнем реализма.\n\nНа публикацию быстро отреагировали в Rockstar: студия лайкнула ролик и репостнула его к себе в сторис 📱"
+          }
+        ]
+      }
+    },
+    {
+      "llm": "{\"facts\":[\"Sensor Tower\",\"581790\"]}",
+      "requests": []
+    }
+  ],
+  "usage": [
+    {
+      "seconds": 0.9575,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "tokens": 779,
+      "input": 726,
+      "output": 53
+    },
+    {
+      "seconds": 0.9811,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "tokens": 1036,
+      "input": 1024,
+      "output": 12
+    }
+  ],
+  "seconds": 1.9463,
+  "calls": 2,
+  "tools": 1,
+  "tokens": 1815
+}
